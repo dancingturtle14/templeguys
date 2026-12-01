@@ -22,7 +22,7 @@ test('live sitemap lists official trailing-slash URLs including Sensō-ji locale
   assert.equal(localePaths.length, 42)
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((match) => match[1])
-  assert.equal(locs.length, 2200)
+  assert.equal(locs.length, 2242)
   assert.equal(locs.length, new Set(locs).size)
   for (const loc of locs) {
     assert.ok(loc.startsWith('https://sanctaway.com/'), loc)
@@ -200,5 +200,5 @@ test('locale overview and tour prerender with Walk href, chrome, and no Play/Ski
   assert.match(enOverview.html, new RegExp(fushimi.summary.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')))
   assert.match(enOverview.html, new RegExp(kiyomizu.summary.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')))
   assert.equal(parsePath('/temple/meiji-shrine/tour/', '').id, 'meiji-shrine')
-  assert.equal(parsePath('/ja/temple/meiji-shrine/', '').name, 'notfound')
+  assert.equal(parsePath('/ja/temple/meiji-shrine/', '').name, 'temple')
 })

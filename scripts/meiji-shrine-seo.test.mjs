@@ -27,8 +27,8 @@ const SHELL = `<!doctype html>
   </body>
 </html>`
 
-test('all 7 Meiji Shrine packs render exact title, description, and keywords', () => {
-  assert.equal(packs.length, 7, 'should have 7 packs')
+test('all 49 Meiji Shrine packs render exact title, description, and keywords', () => {
+  assert.equal(packs.length, 49, 'should have 49 packs')
   for (const pack of packs) {
     const rendered = render(pack.path)
     assert.equal(rendered.title, pack.title, `${pack.path} title`)
@@ -37,7 +37,7 @@ test('all 7 Meiji Shrine packs render exact title, description, and keywords', (
   }
 })
 
-test('applyShell emits exact escaped title, description, and keywords for all 7 packs', () => {
+test('applyShell emits exact escaped title, description, and keywords for all 49 packs', () => {
   for (const pack of packs) {
     const rendered = render(pack.path)
     const page = applyShell(SHELL, {

@@ -23,6 +23,7 @@ import {
 import { Link, useRouter } from '../lib/router'
 import { getFushimiI18n, localizeFushimiTemple, tourChromeFor } from '../lib/fushimi-i18n'
 import { getSensoJiI18n, localizeSensoJiTemple, sensoJiTourChromeFor } from '../lib/senso-ji-i18n'
+import { getMeijiShrineI18n, localizeMeijiTemple, meijiTourChromeFor } from '../lib/meiji-shrine-i18n'
 import { getTemple } from '../lib/temples'
 import { NotFoundPage } from './NotFound'
 import {
@@ -132,13 +133,17 @@ export function TempleTourPage({ id }: { id: string }) {
       ? getFushimiI18n(locale)
       : locale && id === 'senso-ji'
         ? getSensoJiI18n(locale)
-        : null
+        : locale && id === 'meiji-shrine'
+          ? getMeijiShrineI18n(locale)
+          : null
   const temple =
     locale && id === 'fushimi-inari'
       ? localizeFushimiTemple(found, locale)
       : locale && id === 'senso-ji'
         ? localizeSensoJiTemple(found, locale)
-        : found
+        : locale && id === 'meiji-shrine'
+          ? localizeMeijiTemple(found, locale)
+          : found
   const tour = i18n
     ? {
         ...base,
@@ -157,7 +162,9 @@ export function TempleTourPage({ id }: { id: string }) {
       ? tourChromeFor(locale)
       : locale && id === 'senso-ji'
         ? sensoJiTourChromeFor(locale)
-        : undefined
+        : locale && id === 'meiji-shrine'
+          ? meijiTourChromeFor(locale)
+          : undefined
   const walkKicker = i18n?.tour.walkKicker || i18n?.chrome.walk_kicker || 'Walk'
   const crumbHome = i18n?.chrome.crumb_home ?? 'Home'
   const crumbExplore = i18n?.chrome.crumb_explore ?? 'Explore'
@@ -213,7 +220,7 @@ function TourCard({ id }: { id: keyof typeof TOURS }) {
   const { route } = useRouter()
   const locale = (route.name === 'temple' || route.name === 'temple-tour') ? route.locale : undefined
   const base = TOURS[id]
-  const i18n = locale && id === 'fushimi-inari' ? getFushimiI18n(locale) : locale && id === 'senso-ji' ? getSensoJiI18n(locale) : null
+  const i18n = locale && id === 'fushimi-inari' ? getFushimiI18n(locale) : locale && id === 'senso-ji' ? getSensoJiI18n(locale) : locale && id === 'meiji-shrine' ? getMeijiShrineI18n(locale) : null
   const cardTitle = i18n?.tour.walkCardTitle ?? base.cardTitle
   const cardLede = i18n?.tour.walkCardLede ?? base.cardLede
   const walkKicker = i18n?.tour.walkKicker || i18n?.chrome.walk_kicker || 'Walk'

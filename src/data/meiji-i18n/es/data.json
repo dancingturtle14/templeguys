@@ -1,0 +1,634 @@
+{
+  "title": "Santuario Meiji (Meiji Jingū) · SanctaWay",
+  "meta": "Santuario Meiji (Meiji Jingū) en Tokio: recinto gratuito, bosque plantado, Jardín Interior ¥500 y Museo ¥1.000/¥900. Horarios, acceso y etiqueta para tu visita.",
+  "h1": "Santuario Meiji (Meiji Jingū)",
+  "locationLine": "Shibuya, Tokio · Japón",
+  "summary": "Un santuario sintoísta dentro de un bosque plantado en pleno Tokio, junto a Harajuku y el parque Yoyogi. El recinto es gratuito y abre con el amanecer; el Jardín Interior y el Museo tienen horario y precio propios. Seis paradas a pie, de la estación de Harajuku al santuario principal.",
+  "shortName": "Santuario Meiji (Meiji Jingū)",
+  "quickFacts": {
+    "founded": "1920 (consagración)",
+    "patron": "Emperador Meiji y emperatriz Shōken (santuario sintoísta)",
+    "unesco": "—",
+    "typicalVisit": "alrededor de 1 hora el santuario; unas 2 horas si añades el Jardín Interior y el Museo"
+  },
+  "overview": {
+    "body": [
+      "El Santuario Meiji (Meiji Jingū, 明治神宮) es un santuario sintoísta dentro de un bosque plantado, en Shibuya, en el centro de Tokio, junto a Harajuku y el parque Yoyogi. Está dedicado al emperador Meiji y a la emperatriz Shōken, y fue consagrado en 1920. El bosque importa tanto como los edificios: el enfoque está deliberadamente arbolado, y el ruido de la ciudad se va apagando a medida que caminas hacia dentro.",
+      "El recinto principal es gratuito y abre todos los días, del amanecer al ocaso. La hora de cierre se mueve con el mes —enero a las 16:20, diciembre a las 16:00, junio a las 18:30— y la tabla mensual completa está en la página oficial de visita, https://www.meijijingu.or.jp/en/visit/ . Algunos lugares e instalaciones del interior mantienen horarios más cortos, principalmente de 9:00 a 16:00.",
+      "Dos zonas de pago están dentro del recinto. El Jardín Interior (Gyoen), antigua propiedad imperial y muy vinculado a la emperatriz Shōken, cobra una contribución de mantenimiento de ¥500; sus horarios se fijan en la página japonesa del jardín, https://www.meijijingu.or.jp/midokoro/gyoen/ . El Museo Meiji Jingu, diseñado por Kengo Kuma y abierto en 2019, cobra ¥1.000 para adultos y ¥900 para estudiantes de secundaria o menores, de 10:00 a 16:30 con última entrada a las 16:00.",
+      "El Museo del Tesoro (宝物殿) es un asunto aparte. El mapa oficial inglés del recinto lo señala como cerrado actualmente. La página japonesa de 宝物殿 dice que el edificio solo se abre en periodos limitados, con fechas anunciadas en la web del santuario, y que los objetos relacionados con los kami consagrados se conservan y se exponen ahora en el Museo Meiji Jingu. Las páginas oficiales no publican horario fijo ni precio en yenes para el Museo del Tesoro. Confírmalo en la página de 宝物殿 y en el mapa del recinto antes de organizar una visita.",
+      "El acceso es corto, pero no instantáneo. Los tiempos del mapa oficial son de estación a la entrada —un minuto desde la estación de Harajuku o la de Meiji-jingumae— y después hacen falta al menos otros diez minutos a pie desde la entrada hasta los edificios del santuario principal. Las demás estaciones, puertas y normas de coche oficiales están en las páginas de acceso, https://www.meijijingu.or.jp/en/access/ y https://www.meijijingu.or.jp/access/ . SanctaWay es informativo y no vende entradas; consulta las páginas oficiales para todo lo que pueda cambiar."
+    ],
+    "highlights": [
+      "Un bosque plantado de unas 70 hectáreas como umbral del santuario, con 234 variedades de árboles.",
+      "Recinto y santuario principal gratuitos, abiertos todos los días del amanecer al ocaso.",
+      "El Ōtorii, el mayor torii de madera de estilo myōjin de su clase en Japón: 12 metros de alto.",
+      "Minami-sandō, el enfoque sur de grava, con barricas de sake y de vino borgoñón.",
+      "Jardín Interior de pago (¥500) con lirios en junio y el pozo de Kiyomasa.",
+      "Museo Meiji Jingu de Kengo Kuma (¥1.000 / ¥900), abierto en 2019."
+    ]
+  },
+  "visit": {
+    "intro": "La página oficial de visita afirma que Meiji Jingu está «abierto todos los días del año con entrada gratuita» («open every day throughout the year with free of charge»), y que abre con el amanecer y cierra con el ocaso, así que el reloj cambia mes a mes. Estos son los horarios oficiales en https://www.meijijingu.or.jp/en/visit/ (idénticos en https://www.meijijingu.or.jp/en/opening/):",
+    "hours": "Mes Apertura Cierre；Enero 6:40 16:20；Febrero 6:20 16:50；Marzo 5:40 17:20；Abril 5:10 17:50；Mayo 5:00 18:10；Junio 5:00 18:30；Julio 5:00 18:20；Agosto 5:00 18:00；Septiembre 5:20 17:20；Octubre 5:40 16:40；Noviembre 6:10 16:10；Diciembre 6:40 16:00 Ten en cuenta que algunos lugares e instalaciones del recinto pueden tener horario más corto, principalmente de 9:00 a 16:00. Planifica el Jardín Interior y el Museo a primera hora del día, y no en la última hora antes del ocaso.",
+    "tickets": "No hay tarifa de entrada para Meiji Jingu. La sección de preguntas frecuentes oficial lo dice sin rodeos: «There is no admission fee for Meiji Jingu. Fees are charged at some facilities such as the Museum in the precinct» (https://www.meijijingu.or.jp/en/qa/, Q1). Eso no significa que todo el conjunto sea gratis —el Jardín Interior y el Museo cobran por separado, como se describe abajo—.\n\n**Jardín Interior (Gyoen).** La página inglesa del jardín llama al cobro «Contribution for maintenance: ¥500» (https://www.meijijingu.or.jp/en/whattosee/garden/) y no imprime horarios; los horarios vienen de la página japonesa, https://www.meijijingu.or.jp/midokoro/gyoen/ :\n\n**Museo Meiji Jingu.** Usa las páginas dedicadas del museo como fuente de referencia. La página inglesa (https://www.meijijingu.or.jp/en/whattosee/museum/) da horario de 10:00 a 16:30 con última entrada a las 16:00, cierra los jueves, y cobra ¥1.000 para adultos y ¥900 para estudiantes de secundaria o menores. La página japonesa del museo (https://www.meijijingu.or.jp/museum/) añade detalles que la inglesa no recoge: el museo abre cuando el jueves cae en festivo nacional; también cierra durante los cambios de exposición; los grupos de 20 o más pagan ¥900; los menores de edad escolar primaria entran gratis; los de primaria o menos necesitan acompañante adulto; y los titulares de un carné de discapacidad entran gratis ellos mismos.\n\nUn conflicto que conviene señalar y no alisar: https://www.meijijingu.or.jp/en/opening/ todavía anuncia la entrada al Museo como 500 yenes bajo «Opening hours & Admission», lo que contradice las páginas del museo. La cifra que debes usar es ¥1.000 / ¥900 de las páginas del museo, y el visitante debería confirmarla en la página del museo antes de dar por buena cualquier cantidad.\n\n**Museo del Tesoro (宝物殿).** El mapa oficial inglés del recinto señala el Museo del Tesoro como cerrado actualmente. La página oficial japonesa de 宝物殿 dice que el edificio se abre solo en periodos limitados, con fechas anunciadas en la web del santuario, y que los objetos relacionados con los kami consagrados se conservan y exponen ahora en el Museo Meiji Jingu. Las páginas oficiales no publican horario fijo ni yenes de entrada para el Museo del Tesoro. Confírmalo en la página de 宝物殿 y en el mapa del recinto antes de planear una visita.\n\nMarzo–octubre: 9:00–16:30；Noviembre–febrero: 9:00–16:00；Abierto todos los días (年中無休)",
+    "dress": "Hay sillas de ruedas disponibles en la entrada. No salgas de los senderos y no te lleves nada del bosque.",
+    "duration": "**Cuánto tiempo dedicar.** Las preguntas frecuentes oficiales (Q2) sugieren alrededor de 1 hora para el santuario en sí, y unas 2 horas si añades el Jardín Interior y el Museo. Encaja con la escala del lugar: el enfoque, el santuario principal y los senderos del bosque son el núcleo, y las dos zonas de pago son extensiones opcionales.",
+    "access": "**Acceso.** Los minutos del mapa oficial son de estación a la entrada: un minuto desde Harajuku o Meiji-jingumae; tres desde Sangubashi; cinco desde Yoyogi y cinco desde Kita-sando. A eso hay que sumar al menos diez minutos más a pie hasta los edificios principales. Las puertas son la de Harajuku (原宿口＜南口＞), la de Yoyogi (代々木口＜北口＞) y la de Sangubashi (参宮橋口＜西口＞). En coche no se puede entrar por Harajuku ni por Sangubashi: solo por la puerta de Yoyogi (esto no afecta a los peatones). Bicicletas y motocicletas se quedan en el aparcamiento de la entrada, y hay sillas de ruedas disponibles allí.",
+    "tips": [
+      "No se ofrecen visitas guiadas oficiales (Q3).",
+      "No hay dónde dejar maletas ni equipaje dentro del recinto (Q4).",
+      "Los goshuin se consiguen en un mostrador cerca del edificio del santuario principal, y también se ofrecen goshuinchō (Q5). Las páginas oficiales no imprimen yenes, así que confirma el precio en el lugar.",
+      "Está permitido hacer fotos, salvo delante del santuario principal donde la gente reza; evita fotografiar la oficina de amuletos (Q12). Fotos y vídeos están prohibidos en la línea de oración del santuario principal.",
+      "Los restaurantes y la tienda de regalos aceptan tarjeta; la oficina de amuletos, el Kaguraden y el mostrador de goshuin no, así que lleva efectivo (Q8).",
+      "Hay wifi en los restaurantes y las tiendas de regalos (Q9).",
+      "Aparca la bicicleta en el aparcamiento junto a la entrada antes de entrar (Q11).",
+      "Hay sillas de ruedas disponibles en la entrada. No salgas de los senderos y no te lleves nada del bosque.",
+      "Los visitantes que no son creyentes sintoístas pueden entrar (Q14).",
+      "SanctaWay no vende entradas ni concede acceso. Cuando una página oficial y un listado de terceros no coinciden, sigue las páginas oficiales enlazadas arriba."
+    ],
+    "entryType": "free",
+    "ticketsUrl": "https://www.meijijingu.or.jp/en/visit/",
+    "ticketsLabel": "Meiji Jingū — visita (horarios y admisión)",
+    "ticketsNote": "Recinto gratuito. Jardín Interior ¥500; Museo ¥1.000/¥900 — confírmalo en las páginas oficiales de visita, jardín y museo."
+  },
+  "etiquette": {
+    "intro": "Meiji Jingu publica un conjunto breve de normas en su página inglesa de etiqueta (https://www.meijijingu.or.jp/en/etiquette/), y el efecto práctico es fácil de resumir: el recinto es un lugar sagrado en uso, no un parque, y las reglas existen para que siga siéndolo. Los avisos oficiales son:",
+    "bullets": [
+      "Preserva la dignidad de este lugar sagrado.",
+      "Come, bebe o fuma solo en las zonas designadas.",
+      "No hagas fotos ni vídeos en el santuario principal, donde la gente reza.",
+      "No grabes vídeos ni hagas fotografía promocional sin permiso.",
+      "No vueles drones.",
+      "No corras ni practiques deportes.",
+      "No te salgas del sendero en el bosque y no extraigas ni introduzcas seres vivos, flores, ramas, frutos secos y similares.",
+      "No adoptes comportamientos disruptivos en el recinto del santuario.",
+      "No realices ninguna otra actividad que Meiji Jingu considere inapropiada."
+    ]
+  },
+  "gettingThere": {
+    "intro": "Las páginas oficiales de acceso son https://www.meijijingu.or.jp/en/access/ (inglés) y https://www.meijijingu.or.jp/access/ (japonés). Algo que hay que leer con atención: los minutos del mapa oficial son de estación a la entrada del santuario, y después hace falta al menos diez minutos más a pie desde la entrada hasta los edificios del santuario principal. Cuenta con ese segundo tramo —el enfoque por el bosque es el motivo de la visita, pero sigue siendo distancia a pie—.",
+    "paragraphs": [
+      "Tiempos oficiales a pie hasta la entrada:",
+      "El servicio Fukutoshin en Meiji-jingumae aparece en el texto oficial japonés de acceso; el diagrama inglés etiqueta la línea Chiyoda en ese nudo y la Fukutoshin en Kita-sando, así que conviene comprobar ambas. Las páginas oficiales no imprimen un número de salida concreto para la entrada del santuario, así que sigue las indicaciones desde el andén.",
+      "Las tres puertas son la puerta de Harajuku (原宿口, sur), la puerta de Yoyogi (代々木口, norte) y la puerta de Sangubashi (参宮橋口, oeste).",
+      "Dirección: 1-1, Yoyogi Kamizono-cho, Shibuya-ku, Tokio 151-8557, Japón. Teléfono: 03-3379-5511.",
+      "En coche, la página oficial japonesa es explícita: el transporte público es preferible y el aparcamiento puede estar lleno. Los coches no pueden entrar por las puertas de Harajuku o Sangubashi; solo se entra por la puerta de Yoyogi. La dirección oficial es 代々木神園町1-1, pero para navegar en coche usa 代々木1-1-2. Conduce despacio: el bosque es el hogar de fauna, incluidos los tanuki. Las motocicletas y bicicletas no están permitidas dentro del recinto; déjalas en el aparcamiento de la entrada.",
+      "Hay sillas de ruedas disponibles en la entrada. No hay consigna de equipaje dentro del recinto, así que llega con maletas que puedas llevar o que puedas dejar en otro sitio. La página japonesa del museo da un paseo de 徒歩5分 desde JR Harajuku (salida oeste de Omotesando) y desde la salida 2 de Meiji-jingumae —ese es el camino al museo, no la cifra de un minuto hasta la entrada del santuario, así que no lo sustituyas—. El acceso al Meiji Kinenkan y al Gaien es otro asunto y no lo cubren estas indicaciones del santuario.",
+      "SanctaWay no vende entradas y no puede conceder acceso; para todo lo que pueda cambiar, consulta las páginas oficiales de acceso enlazadas arriba."
+    ],
+    "bullets": [
+      "Estación de Harajuku (JR Yamanote) — 1 minuto",
+      "Estación de Meiji-jingumae (Tokyo Metro Chiyoda, Fukutoshin) — 1 minuto",
+      "Estación de Sangubashi (Odakyu) — 3 minutos",
+      "Estación de Yoyogi (JR Yamanote, JR Chūō / Sōbu, Toei Ōedo) — 5 minutos",
+      "Estación de Kita-sando (Tokyo Metro Fukutoshin) — 5 minutos"
+    ]
+  },
+  "bestTime": {
+    "intro": "Meiji Jingu merece una visita en cualquier estación —esa es la posición oficial en las preguntas frecuentes (Q13)— y el propio ritmo del santuario es mejor guía que un único mes «óptimo». Como el recinto abre con el amanecer y cierra con el ocaso, el día útil es más corto en invierno: diciembre cierra a las 16:00 y enero a las 16:20, mientras que junio aguanta hasta las 18:30. Revisa la tabla mensual en https://www.meijijingu.or.jp/en/visit/ antes de salir, porque la hora de cierre se mueve más de dos horas a lo largo del año.",
+    "paragraphs": [
+      "Junio es temporada de lirios en el Jardín Interior, algo oficial tanto en la página inglesa del jardín como en la página japonesa del gyoen. Ese mes el jardín amplía horario, de 8:00 a 17:00 y hasta las 18:00 los sábados y domingos, con la contribución de mantenimiento de ¥500 sin cambios. Las páginas oficiales del jardín no imprimen hora de última entrada, así que deja margen antes del cierre.",
+      "Año Nuevo suele ser el tramo más concurrido, como en santuarios de todo Japón, y esa aglomeración es consejo general para visitantes, no un horario oficial. No des por supuestos horarios de hatsumōde ni calendarios de festivales a partir de una guía de visitantes. Para ritos y actos a lo largo del año, consulta las páginas oficiales de rituales y eventos en lugar de un calendario de terceros.",
+      "Sobre el momento del día, una mañana entre semana es una sugerencia general razonable: el santuario principal suele estar más tranquilo antes del mediodía, el jardín abre a las 9:00 la mayor parte del año (a las 8:00 en junio) y el museo abre a las 10:00. Es consejo de visitante, no una línea oficial. Reserva alrededor de 1 hora para el santuario y unas 2 horas si añades el Jardín Interior y el Museo (Q2). No se ofrecen visitas guiadas oficiales, así que el ritmo lo marcas tú."
+    ],
+    "bullets": []
+  },
+  "notes": {
+    "intro": "Una lista rápida de páginas oficiales que revisar antes de ir. Los horarios, las tarifas y los cierres pueden cambiar, y estas son las páginas que deciden.",
+    "bullets": [
+      "Horario del recinto y relojes mensuales amanecer–ocaso: https://www.meijijingu.or.jp/en/visit/",
+      "Resumen de horarios de apertura y admisión (ver la nota sobre la tarifa del museo más abajo): https://www.meijijingu.or.jp/en/opening/",
+      "Jardín Interior (inglés): https://www.meijijingu.or.jp/en/whattosee/garden/",
+      "Horario del Jardín Interior y contribución de mantenimiento (japonés, fuente de referencia de horarios): https://www.meijijingu.or.jp/midokoro/gyoen/",
+      "Museo Meiji Jingu (inglés): https://www.meijijingu.or.jp/en/whattosee/museum/",
+      "Museo Meiji Jingu (japonés — excepción del jueves festivo, cierres por cambio de exposición, concesiones): https://www.meijijingu.or.jp/museum/",
+      "Museo del Tesoro (宝物殿): https://www.meijijingu.or.jp/museum/houmotsuden/",
+      "Mapa del recinto: https://www.meijijingu.or.jp/en/map/",
+      "Acceso (inglés) / Acceso (japonés): https://www.meijijingu.or.jp/en/access/ — https://www.meijijingu.or.jp/access/",
+      "Etiqueta y normas: https://www.meijijingu.or.jp/en/etiquette/",
+      "Preguntas frecuentes: https://www.meijijingu.or.jp/en/qa/"
+    ]
+  },
+  "tour": {
+    "title": "Santuario Meiji a pie",
+    "documentTitle": "",
+    "lede": "Seis paradas como un reproductor paso a paso —una pantalla cada vez— desde la entrada de Harajuku, a lo largo de Minami-sandō, hasta el santuario principal, con el Jardín Interior como última parada de pago. Sigue el mapa de la ruta o abre las indicaciones a pie en Google Maps.",
+    "officialNote": "Los horarios, tarifas y accesos aquí siguen las páginas oficiales de Meiji Jingu. El recinto principal es gratuito; el Jardín Interior y el Museo tienen sus propios relojes y tarifas. Confirma los horarios de hoy en",
+    "officialLabel": "meijijingu.or.jp",
+    "officialHref": "https://www.meijijingu.or.jp/en/visit/",
+    "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Meiji+Jingu,+1-1+Yoyogi+Kamizono-cho,+Shibuya+City,+Tokyo&travelmode=walking",
+    "mapsCta": "Abrir indicaciones a pie en Google Maps",
+    "routeLabel": "Ruta",
+    "endCopy": "La puerta de Harajuku, Minami-sandō, el Ōtorii, el temizuya y el santuario principal son una visita completa para la mayoría de la gente —alrededor de una hora, según las preguntas frecuentes oficiales—. El Jardín Interior es un añadido de pago con su propio horario; el Museo es otro, y cierra los jueves. El Museo del Tesoro está cerrado actualmente.",
+    "walkCardTitle": "A pie, parada a parada →",
+    "walkCardLede": "Seis paradas desde la puerta de Harajuku, a lo largo de Minami-sandō, hasta el santuario principal. El Jardín Interior es un añadido de pago con su propio horario.",
+    "endHeading": "Fin del paseo",
+    "walkKicker": "Paseo",
+    "walkHref": "/es/temple/meiji-shrine/tour/"
+  },
+  "stops": [
+    {
+      "id": "harajuku-gate",
+      "index": "01",
+      "nav": "Puerta de Harajuku",
+      "plate": "De la estación al primer torii",
+      "caption": "La entrada de Harajuku está a un minuto a pie de las estaciones JR Harajuku y Meiji-jingumae.",
+      "sentences": [
+        "El diagrama oficial de acceso da estos paseos hasta la entrada del santuario: estación de Harajuku (JR Yamanote) y estación de Meiji-jingumae (Tokyo Metro Chiyoda), un minuto; estación de Sangubashi (Odakyu), tres minutos; estación de Yoyogi (JR Yamanote, JR Chūō-Sōbu y Toei Ōedo) y estación de Kita-sando (Tokyo Metro Fukutoshin), cinco minutos cada una.",
+        "Esos tiempos son solo hasta la entrada. El texto oficial inglés de acceso dice que se necesitan al menos diez minutos más desde la entrada hasta los edificios del santuario principal. La página japonesa de acceso dice unos diez minutos desde cada entrada hasta el honden.",
+        "El recinto principal es gratuito y abre todos los días del amanecer al ocaso. Los relojes exactos cambian por mes en la página oficial de visita. Algunos lugares e instalaciones del interior pueden tener horario más corto, principalmente de 09:00 a 16:00.",
+        "Preguntas frecuentes oficiales: alrededor de una hora para el santuario, y unas dos horas si además visitas el Jardín Interior y el Museo Meiji Jingu. No hay visitas guiadas oficiales y no hay dónde dejar maletas dentro del recinto."
+      ],
+      "chips": [
+        {
+          "label": "Harajuku / Meiji-jingumae ~1 min"
+        },
+        {
+          "label": "+10 min hasta los pabellones"
+        },
+        {
+          "label": "Recinto gratuito"
+        },
+        {
+          "label": "Cómo llegar → capítulo getting-there",
+          "to": {
+            "name": "temple",
+            "id": "meiji-shrine",
+            "chapter": "getting-there"
+          }
+        },
+        {
+          "label": "meijijingu.or.jp/en/access/ href=https://www.meijijingu.or.jp/en/access/",
+          "href": "https://www.meijijingu.or.jp/en/access/"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "harajuku-stations",
+          "kind": "must-see",
+          "title": "Estaciones y la entrada de Harajuku",
+          "sentences": [
+            "En qué fijarse:",
+            "La mayoría de visitantes usan la entrada sur, la puerta de Harajuku (原宿口), desde JR Harajuku o Tokyo Metro Meiji-jingumae. La nota oficial de acceso de Año Nuevo también agrupa los andenes de la línea Fukutoshin de Meiji-jingumae con ese paseo de un minuto hasta la misma puerta; el diagrama habitual de acceso sitúa la línea Fukutoshin en Kita-sando como un paseo de cinco minutos.",
+            "La dirección oficial es 1-1, Yoyogi Kamizono-cho, Shibuya-ku, Tokio 151-8557. Las motocicletas y bicicletas no están permitidas dentro del recinto; déjalas en el aparcamiento de la entrada. Hay sillas de ruedas disponibles en la entrada.",
+            "Indicaciones de «Harajuku Entrance / 原宿口» justo al salir de las estaciones. El mapa oficial de acceso marca esta puerta sur por separado de las entradas de Yoyogi y Sangubashi.",
+            "El primer torii al frente, al inicio de Minami-sandō. El texto del mapa oficial del recinto lo llama el primero de los tres torii del enfoque sur.",
+            "Aparcamiento de bicicletas y motocicletas al borde del recinto, no en el camino de grava. El texto oficial de acceso es explícito: los vehículos de ese tipo se quedan en la entrada."
+          ]
+        },
+        {
+          "id": "harajuku-first-torii",
+          "kind": "must-see",
+          "title": "El primer torii de Minami-sandō",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/The_entrance_to_Meiji_Jingu%2C_Tokyo%2C_Japan.jpg/1280px-The_entrance_to_Meiji_Jingu%2C_Tokyo%2C_Japan.jpg Alt: El primer torii de la entrada de Harajuku de Meiji Jingu, con el bosque del santuario detrás Crédito (no se traduce): Joli Rumi / Wikimedia Commons (CC BY-SA 4.0) Leyenda: El primer torii de la entrada de Harajuku. Pie: El primer torii de la entrada de Harajuku. Foto: Joli Rumi / Wikimedia Commons (CC BY-SA 4.0) Toca la foto para ampliarla.",
+            "Texto del mapa oficial del recinto: un torii marca la entrada a un santuario y separa el mundo sagrado del profano. Esta puerta es de estilo myōjin, con un dintel superior curvado, y tres escudos de crisantemo de dieciséis pétalos en ese dintel —el escudo de la Familia Imperial, usado por todo el recinto, también en los faroles—.",
+            "La misma página dice que verás a la gente inclinarse al pasar bajo un torii cuando entra y sale. Una página oficial de visitantes sobre la antigua puerta recoge que este primer torii cerca de la estación de Harajuku se reconstruyó en conmemoración del centenario de Meiji Jingu en 2020, y que la madera del torii anterior se reutiliza para amuletos.",
+            "El torii myōjin de madera sin pintar en la entrada sur, con tres escudos de crisantemo en el dintel superior.",
+            "Una breve reverencia al pasar por debajo, si sigues la costumbre que describe el mapa oficial. Aquí no hay torniquete: el recinto es gratuito.",
+            "Mantente en el camino de grava una vez que has pasado. La etiqueta oficial prohíbe salirse del sendero en el bosque."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/The_entrance_to_Meiji_Jingu%2C_Tokyo%2C_Japan.jpg/1280px-The_entrance_to_Meiji_Jingu%2C_Tokyo%2C_Japan.jpg",
+            "alt": "El primer torii de la entrada de Harajuku de Meiji Jingu, con el bosque del santuario detrás",
+            "credit": "Joli Rumi / Wikimedia Commons (CC BY-SA 4.0)",
+            "caption": "The first torii at the Harajuku entrance."
+          }
+        },
+        {
+          "id": "harajuku-hours",
+          "kind": "practice",
+          "title": "Horario de la puerta y qué es gratis",
+          "sentences": [
+            "Página oficial de visita: Meiji Jingu abre todos los días del año, con entrada gratuita, del amanecer al ocaso. La tabla publicada va de 06:40–16:20 en enero a 05:00–18:30 en junio, y 06:40–16:00 en diciembre —revisa siempre la tabla actualizada antes de una visita temprana o tardía—.",
+            "El Jardín Interior y el Museo no están cubiertos por esa regla de gratuidad de amanecer a ocaso. Tienen sus propias tarifas y relojes, que este paseo indica en la última parada. No trates la hora de cierre de un jardín o un museo como la hora de cierre del santuario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minami-sando",
+      "index": "02",
+      "nav": "Minami-sandō",
+      "plate": "El bosque plantado del enfoque sur",
+      "caption": "Minami-sandō atraviesa un bosque creado por el hombre de unas 70 hectáreas, desde el primer torii hacia los pabellones.",
+      "sentences": [
+        "La página inglesa oficial del bosque describe un bosque artificial que puede parecer natural, plantado por 110.000 voluntarios, que cubre 70 hectáreas, con 234 variedades de árboles. La página japonesa midokoro añade que, al fundarse el santuario, se donaron unos 100.000 árboles de todo el país.",
+        "La misma página japonesa da la cifra de fundación, incluidos los árboles que ya estaban en el terreno, como unos 120.000 árboles de 365 clases, y el segundo estudio del recinto (publicado en Heisei 25 / 2013) como unos 36.000 árboles de 234 clases, a medida que el dosel maduraba.",
+        "Etiqueta oficial: no te salgas del sendero en el bosque; no extraigas ni introduzcas seres vivos, flores, ramas o frutos secos; no corras ni practiques deportes; come, bebe o fuma solo en zonas designadas.",
+        "Texto oficial de acceso, otra vez: cuenta con al menos diez minutos más en este camino desde la entrada hasta los edificios del santuario principal."
+      ],
+      "chips": [
+        {
+          "label": "Unas 70 hectáreas"
+        },
+        {
+          "label": "No salgas del sendero"
+        },
+        {
+          "label": "Etiqueta → capítulo etiqueta",
+          "to": {
+            "name": "temple",
+            "id": "meiji-shrine",
+            "chapter": "etiquette"
+          }
+        },
+        {
+          "label": "meijijingu.or.jp/en/whattosee/forest/ href=https://www.meijijingu.or.jp/en/whattosee/forest/",
+          "href": "https://www.meijijingu.or.jp/en/whattosee/forest/"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "sando-path",
+          "kind": "must-see",
+          "title": "El camino de grava",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Meiji-jingu_Minamisando.jpg/1280px-Meiji-jingu_Minamisando.jpg Alt: El enfoque sur de grava de Meiji Jingu, a la sombra del bosque del santuario Crédito (no se traduce): KENPEI / Wikimedia Commons (CC BY-SA 3.0) Leyenda: Minami-sandō, el enfoque sur. Pie: Minami-sandō, el enfoque sur. Foto: KENPEI / Wikimedia Commons (CC BY-SA 3.0) Toca la foto para ampliarla.",
+            "Este ancho camino de grava es Minami-sandō, el enfoque sur. Las páginas oficiales tratan el bosque como el umbral del santuario, planificado como una masa arbolada que se regenera sola y no como un parque decorativo.",
+            "El parque Yoyogi, que el mapa oficial de acceso sitúa junto al santuario, no forma parte del recinto y no es una parada de este paseo.",
+            "Un camino de grava recto y sombreado, con alto dosel de hoja perenne a ambos lados. El texto oficial inglés dice que los árboles caídos se dejan para que vuelvan al suelo.",
+            "Solo por los bordes del sendero. Las notas oficiales japonesas para visitantes dicen 林内に立ち入らないでください —no entres en el bosque—.",
+            "El paseo hasta los pabellones lleva al menos diez minutos desde la entrada. No hay atajo entre los árboles."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Meiji-jingu_Minamisando.jpg/1280px-Meiji-jingu_Minamisando.jpg",
+            "alt": "El enfoque sur de grava de Meiji Jingu, a la sombra del bosque del santuario",
+            "credit": "KENPEI / Wikimedia Commons (CC BY-SA 3.0)",
+            "caption": "Minami-sandō, the south approach."
+          }
+        },
+        {
+          "id": "sando-barrels",
+          "kind": "object",
+          "title": "Barricas de sake y vino en el enfoque sur",
+          "sentences": [
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Meiji_Jingu_Sake_Barrels.jpg/1280px-Meiji_Jingu_Sake_Barrels.jpg Alt: Filas de barricas decorativas de sake cubiertas de paja apiladas a lo largo del enfoque sur de Meiji Jingu Crédito (no se traduce): Immanuelle / Wikimedia Commons (CC BY-SA 4.0) Leyenda: Barricas de sake ofrecidas en Minami-sandō. Pie: Barricas de sake ofrecidas en Minami-sandō. Foto: Immanuelle / Wikimedia Commons (CC BY-SA 4.0) Toca la foto para ampliarla.",
+            "El texto del mapa oficial del recinto sitúa barricas decorativas de sake a lo largo del enfoque sur. Las ofrecen cada año miembros de la Asociación Nacional de Cerveceros de Sake de Meiji Jingu, en respeto al emperador Meiji y a la emperatriz Shōken. Las barricas expuestas son decorativas y están vacías; el sake en botellas se ofrece junto a ellas.",
+            "La misma página recoge barricas de vino ofrecidas al santuario: bodegas de Borgoña, Francia, donaron las primeras barricas en 2006 en memoria del aprecio del emperador Meiji por el vino francés, y el vino de Borgoña se sigue ofreciendo cada año. Las páginas oficiales del santuario también incluyen estas barricas entre las cosas que ver en el enfoque sur."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Meiji_Jingu_Sake_Barrels.jpg/1280px-Meiji_Jingu_Sake_Barrels.jpg",
+            "alt": "Filas de barricas decorativas de sake cubiertas de paja apiladas a lo largo del enfoque sur de Meiji Jingu",
+            "credit": "Immanuelle / Wikimedia Commons (CC BY-SA 4.0)",
+            "caption": "Sake barrels offered on Minami-sandō."
+          }
+        },
+        {
+          "id": "sando-forest-story",
+          "kind": "story",
+          "title": "Cómo se plantó este bosque",
+          "sentences": [
+            "Páginas oficiales de fundación y de bosque: el recinto se completó el 1 de noviembre de 1920, tras donaciones de árboles de todo Japón y trabajo voluntario. Expertos forestales, encabezados en la página inglesa del bosque por Honda Seiroku, planificaron un bosque que pareciera natural al plantarlo y que aún se mantuviera cien o doscientos años después, sin añadir ni quitar nada más tarde.",
+            "Historia oficial japonesa midokoro: la mayoría de los edificios del santuario ardieron en los bombardeos de abril de 1945, pero el bosque sobrevivió y dio refugio a la gente. Los pabellones a los que llegarás se reconstruyeron más tarde, en 1958."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ootorii",
+      "index": "03",
+      "nav": "Ōtorii",
+      "plate": "El gran torii en el cruce de los enfoques",
+      "caption": "Las páginas oficiales llaman a este Ōtorii el mayor torii de madera de estilo myōjin de su clase en Japón.",
+      "sentences": [
+        "El mapa oficial inglés del recinto da el Ōtorii como 12 metros de alto y 17,1 metros de ancho, con pilares de 1,2 metros de diámetro y los dos pilares juntos 13 toneladas métricas. La guía oficial japonesa del recinto da altura 12 m, luz entre pilares 9,1 m, diámetro de pilar 1,2 m y un kasagi (dintel superior) de 17 m de largo.",
+        "Se alza en el cruce de los enfoques norte y sur hacia el santuario principal, y también se le llama ōtorii, o torii grande. El texto oficial inglés dice que esta puerta ha llegado a simbolizar Meiji Jingu para muchos visitantes por su tamaño.",
+        "El Ōtorii original, construido en 1920 con un ciprés japonés de 1.200 años procedente de la cordillera de Alishan, en Taiwán, fue destruido por un rayo en 1966. La puerta actual, de un ciprés japonés de 1.500 años también de Taiwán, se completó el 23 de diciembre de 1975."
+      ],
+      "chips": [
+        {
+          "label": "Mayor torii de madera myōjin"
+        },
+        {
+          "label": "Reconstruido en 1975"
+        },
+        {
+          "label": "meijijingu.or.jp/en/map/ href=https://www.meijijingu.or.jp/en/map/",
+          "href": "https://www.meijijingu.or.jp/en/map/"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "ootorii-gate",
+          "kind": "must-see",
+          "title": "El gran torii",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2019-09-04_Torii_of_Meiji_Shrine.jpg/1280px-2019-09-04_Torii_of_Meiji_Shrine.jpg Alt: El gran Ōtorii de madera de Meiji Jingu sobre el enfoque de grava, con bosque a ambos lados Crédito (no se traduce): Sergey Galyonkin / Wikimedia Commons (CC BY-SA 2.0) Leyenda: El Ōtorii, donde se cruzan los enfoques. Pie: El Ōtorii, donde se cruzan los enfoques. Foto: Sergey Galyonkin / Wikimedia Commons (CC BY-SA 2.0) Toca la foto para ampliarla.",
+            "Este es el segundo de los tres torii de Minami-sandō, no la puerta de entrada que ya has pasado. El texto del mapa oficial describe el mismo estilo myōjin, con dintel superior curvado, que el primer torii.",
+            "Desde aquí el enfoque norte (desde la puerta de Yoyogi) se une al enfoque sur. Continúa hacia los pabellones; el temizuya y el Minami Shinmon están todavía por delante.",
+            "La escala: las cifras oficiales inglesas son 12 m de alto y 17,1 m de ancho, con pilares de 1,2 m.",
+            "Tres escudos de crisantemo en el dintel superior curvado, como en el primer torii.",
+            "El cruce de los enfoques norte y sur. Si llegaste desde Yoyogi o Kita-sando, aquí es donde se unen los caminos.",
+            "Una pausa para una foto es habitual. Apártate de la línea central después de mirar, para que otros puedan pasar bajo la puerta."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2019-09-04_Torii_of_Meiji_Shrine.jpg/1280px-2019-09-04_Torii_of_Meiji_Shrine.jpg",
+            "alt": "El gran Ōtorii de madera de Meiji Jingu sobre el enfoque de grava, con bosque a ambos lados",
+            "credit": "Sergey Galyonkin / Wikimedia Commons (CC BY-SA 2.0)",
+            "caption": "The Ōtorii, where the approaches meet."
+          }
+        },
+        {
+          "id": "ootorii-rebuild",
+          "kind": "story",
+          "title": "Por qué esta puerta se reconstruyó en 1975",
+          "sentences": [
+            "Historia del mapa oficial del recinto: después de que un rayo destruyera la puerta de 1920 en 1966, un maderero de Tokio que había prometido ayudar a reconstruirla buscó un árbol del tamaño adecuado. No se encontró ninguno en Japón, así que miró en Taiwán, con la ayuda de muchas personas, y el nuevo torii se completó el 23 de diciembre de 1975.",
+            "Es una reconstrucción distinta de la del primer torii de la entrada de Harajuku, que las páginas oficiales tratan como un proyecto posterior, del centenario. No mezcles las dos puertas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temizusha",
+      "index": "04",
+      "nav": "Temizusha",
+      "plate": "Purificarse antes de los pabellones",
+      "caption": "Las páginas oficiales piden a los visitantes purificarse manos y boca en un temizuya antes de seguir hacia el santuario principal.",
+      "sentences": [
+        "Texto del mapa oficial del recinto: al entrar en un santuario, los visitantes se purifican en un temizuya, un edificio de purificación ritual. Hay cucharones disponibles para que puedas lavarte las manos y enjuagarte la boca. Todo el mundo, sea cual sea su fe, puede participar.",
+        "La página oficial japonesa para visitantes dice que los temizuya están junto a los edificios del santuario, en los lados sur, este y oeste. El pabellón sur es el que la mayoría encuentra primero desde Minami-sandō.",
+        "La página oficial inglesa «Temizu & Sampai», y la página japonesa para visitantes, dan la misma forma de tres pasos: lávate las manos; vierte agua en ambas manos y enjuágate la boca; lávate las manos otra vez."
+      ],
+      "chips": [
+        {
+          "label": "Pabellones sur, este y oeste"
+        },
+        {
+          "label": "Etiqueta → capítulo etiqueta",
+          "to": {
+            "name": "temple",
+            "id": "meiji-shrine",
+            "chapter": "etiquette"
+          }
+        },
+        {
+          "label": "meijijingu.or.jp/en/feelshinto/2.php href=https://www.meijijingu.or.jp/en/feelshinto/2.php",
+          "href": "https://www.meijijingu.or.jp/en/feelshinto/2.php"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "temizu-pavilion",
+          "kind": "must-see",
+          "title": "El temizusha sur",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chozuya_at_Meiji-jingu.jpg/1280px-Chozuya_at_Meiji-jingu.jpg Alt: El temizusha de Meiji Jingu, un depósito de piedra con cucharones de madera para la purificación ritual Crédito (no se traduce): Ray Tsang / Wikimedia Commons (CC BY-SA 2.0) Leyenda: Temizusha, el depósito de purificación. Pie: Temizusha, el depósito de purificación. Foto: Ray Tsang / Wikimedia Commons (CC BY-SA 2.0) Toca la foto para ampliarla.",
+            "Este es el pabellón junto al camino hacia los pabellones, señalado en el mapa oficial como Temizusha (fuente de agua). Las páginas oficiales no publican un horario de apertura propio para el temizuya; están en el recinto y siguen el horario del santuario, salvo que un aviso del día diga otra cosa.",
+            "Usa un cucharón. El texto oficial no te pide que metas las manos en el depósito.",
+            "Un pabellón de madera sobre un depósito de piedra, con cucharones de madera (hishaku) colocados sobre una rejilla.",
+            "El agua que brota de un caño al depósito. Toma el agua con el cucharón; no toques el caño con las manos ni la boca.",
+            "Espacio para la siguiente persona. Esta es la última pausa antes del Minami Shinmon y el santuario principal."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chozuya_at_Meiji-jingu.jpg/1280px-Chozuya_at_Meiji-jingu.jpg",
+            "alt": "El temizusha de Meiji Jingu, un depósito de piedra con cucharones de madera para la purificación ritual",
+            "credit": "Ray Tsang / Wikimedia Commons (CC BY-SA 2.0)",
+            "caption": "Temizusha, the purification basin."
+          }
+        },
+        {
+          "id": "temizu-steps",
+          "kind": "practice",
+          "title": "Los tres pasos oficiales",
+          "sentences": [
+            "Redacción oficial inglesa: (1) lávate las manos; (2) vierte agua en ambas manos y enjuágate la boca; (3) lávate las manos otra vez. La página oficial japonesa para visitantes usa los mismos tres pasos.",
+            "Las páginas oficiales de Meiji Jingu no desarrollan aquí una secuencia más larga de mano izquierda, mano derecha y enjuague del cucharón. Sigue los tres pasos del sitio oficial y cualquier diagrama colocado en el depósito ese día. No tragues el agua; enjuágate y escupe junto al depósito, no dentro, si hay desagüe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-shrine",
+      "index": "05",
+      "nav": "Santuario principal",
+      "plate": "Minami Shinmon y el honden",
+      "caption": "Los visitantes rezan en el gehaiden, el pabellón frontal del santuario principal, tras pasar el Minami Shinmon.",
+      "sentences": [
+        "El Minami Shinmon es la puerta principal al complejo del santuario. Texto del mapa oficial: una puerta de madera de ciprés hinoki de dos plantas con techo de cobre, construida en 1920, y una de las pocas estructuras del santuario que sobrevivieron a los bombardeos de 1945. Pasa por encima del dintel de madera, no sobre él, y se considera respetuoso bajar la cabeza al cruzar.",
+        "El honden es el edificio más sagrado. Los pabellones originales de 1920 ardieron en la guerra; los actuales se completaron en 1958, en estilo nagare-zukuri, de ciprés japonés procedente sobre todo de Kiso, con tejas de cobre en lugar de la corteza original, por protección contra incendios. Los visitantes rezan en el gehaiden, el pabellón exterior del santuario, en la parte delantera.",
+        "Sampai oficial: puedes poner monedas en la caja de ofrendas, luego hacer dos reverencias, dos palmadas y una reverencia más. Etiqueta y preguntas frecuentes oficiales: no hagas fotos ni vídeos delante del santuario principal donde la gente reza, y evita fotografiar la oficina de amuletos.",
+        "Preguntas frecuentes oficiales: los goshuin se consiguen en un mostrador cerca del edificio del santuario principal. La página japonesa para visitantes llama a ese mostrador Nagadono, frente al Kaguraden, de 09:00 hasta el cierre. La oficina de amuletos, el Kaguraden y el mostrador de goshuin no aceptan tarjetas de crédito."
+      ],
+      "chips": [
+        {
+          "label": "Dos reverencias, dos palmadas, una reverencia"
+        },
+        {
+          "label": "Sin fotos en la fila de oración"
+        },
+        {
+          "label": "Goshuin desde las 09:00"
+        },
+        {
+          "label": "Etiqueta → capítulo etiqueta",
+          "to": {
+            "name": "temple",
+            "id": "meiji-shrine",
+            "chapter": "etiquette"
+          }
+        },
+        {
+          "label": "meijijingu.or.jp/en/map/ href=https://www.meijijingu.or.jp/en/map/",
+          "href": "https://www.meijijingu.or.jp/en/map/"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "honden-courtyard",
+          "kind": "must-see",
+          "title": "El patio del santuario principal",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Meiji_Jingu_2023-2.jpg/1280px-Meiji_Jingu_2023-2.jpg Alt: El patio de Meiji Jingu, con el pabellón del santuario principal y un gran alcanforero Crédito (no se traduce): Akonnchiroll / Wikimedia Commons (CC BY-SA 4.0) Leyenda: El patio del santuario principal y el gehaiden. Pie: El patio del santuario principal y el gehaiden. Foto: Akonnchiroll / Wikimedia Commons (CC BY-SA 4.0) Toca la foto para ampliarla.",
+            "Una vez cruzado el Minami Shinmon estás en el patio frente al gehaiden, donde los visitantes se colocan para rezar. Texto del mapa oficial: el sanctasanctórum es donde están consagrados los kami, y allí se celebran ritos diarios como el onikkusai —ofrendas de comida sagrada y oración— a las 08:00 y a las 14:00. Las páginas oficiales no describen esos ritos interiores como un acto de contemplación pública.",
+            "Está permitido hacer fotos en el recinto, con dos límites oficiales en esta parada: no hagas fotos ni vídeos delante del santuario principal donde la gente reza, y no fotografíes la oficina de amuletos. La etiqueta oficial también prohíbe drones, correr y filmar con fines promocionales sin permiso.",
+            "El gehaiden de tejado largo en la fachada del santuario principal, donde la gente hace cola para rezar. No fotografíes esa fila de oración.",
+            "El Minami Shinmon a tu espalda: una puerta de ciprés de dos plantas, más alta que las puertas de una sola planta de los otros lados. Busca los pequeños motivos en forma de corazón (inome) en los herrajes, que el texto oficial vincula a un antiguo diseño contra incendios.",
+            "Meoto Kusu, el par de alcanforeros unidos por un shimenawa. Texto del mapa oficial: se plantaron como plantones cuando se fundó el santuario en 1920, y son símbolo de un matrimonio sólido y una familia sana.",
+            "El panel de ema alrededor de un alcanforero. Texto del mapa oficial: las ema se venden en el juyosho (oficina de amuletos) por ¥500. Las páginas oficiales no publican un precio en yenes para el sello goshuin; confirma la tarifa indicada en el mostrador y no inventes una."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Meiji_Jingu_2023-2.jpg/1280px-Meiji_Jingu_2023-2.jpg",
+            "alt": "El patio de Meiji Jingu, con el pabellón del santuario principal y un gran alcanforero",
+            "credit": "Akonnchiroll / Wikimedia Commons (CC BY-SA 4.0)",
+            "caption": "The main shrine courtyard and gehaiden."
+          }
+        },
+        {
+          "id": "honden-sampai",
+          "kind": "practice",
+          "title": "Sampai, goshuin y mostradores solo en efectivo",
+          "sentences": [
+            "Pasos oficiales ingleses de sampai en el santuario principal: puedes poner algunas monedas en la caja de ofrendas; dos reverencias; dos palmadas; una reverencia más. La página oficial japonesa para visitantes usa la misma forma, 二拝二拍手一拝.",
+            "Para un goshuin, sigue la página japonesa para visitantes hasta Nagadono (長殿), la oficina de ofrendas frente al Kaguraden, de 09:00 hasta el cierre; el mapa oficial inglés también dice que hay sellos bermellón disponibles en el Kaguraden. La entrada al propio Kaguraden está reservada a quienes participan en una ceremonia. Preguntas frecuentes oficiales: la oficina de amuletos, el Kaguraden y el mostrador de goshuin no aceptan tarjetas de crédito. La recepción puede cambiar algunos días —sigue el cartel—."
+          ]
+        },
+        {
+          "id": "honden-rebuild",
+          "kind": "story",
+          "title": "Los pabellones de 1920 y 1958",
+          "sentences": [
+            "Páginas oficiales de mapa y de fundación: el santuario principal se completó por primera vez en 1920, cuando Meiji Jingu se consagró a las almas del emperador Meiji y de la emperatriz Shōken. La mayor parte del complejo ardió en los bombardeos del final de la Segunda Guerra Mundial. El honden actual se completó en 1958. El Minami Shinmon es una de las estructuras de madera que sobrevivieron.",
+            "Una visita solo al santuario es, oficialmente, de alrededor de una hora. El Jardín Interior, a continuación, es opcional y de pago, con horario más corto que el recinto gratuito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inner-garden",
+      "index": "06",
+      "nav": "Jardín Interior",
+      "plate": "Un jardín de pago con horario propio",
+      "caption": "El Jardín Interior (Gyoen) es una parte aparte y de pago del recinto —¥500, con horario más corto que el del santuario gratuito—.",
+      "sentences": [
+        "Página oficial inglesa del jardín: el Jardín Interior fue antaño propiedad imperial y lo encargó el emperador Meiji en parte para la emperatriz Shōken. La contribución de mantenimiento es de ¥500. La página oficial japonesa gyoen indica la misma tarifa.",
+        "Horario oficial japonés, que la página inglesa del jardín no recoge: 09:00–16:30 de marzo a octubre; 09:00–16:00 de noviembre a febrero; en junio, 08:00–17:00 entre semana y 08:00–18:00 sábados y domingos. El jardín abre todos los días del año. Estos relojes no son la tabla de amanecer a ocaso del santuario.",
+        "Preguntas frecuentes oficiales: el santuario en sí es alrededor de una hora; con el Jardín Interior y el Museo Meiji Jingu, unas dos horas. El Museo es una instalación cubierta aparte: ¥1.000 para adultos y ¥900 para estudiantes de secundaria o menores; 10:00–16:30, última entrada 16:00; cierra los jueves. El Museo del Tesoro está cerrado actualmente."
+      ],
+      "chips": [
+        {
+          "label": "¥500"
+        },
+        {
+          "label": "Horario distinto del santuario"
+        },
+        {
+          "label": "meijijingu.or.jp/midokoro/gyoen/ href=https://www.meijijingu.or.jp/midokoro/gyoen/",
+          "href": "https://www.meijijingu.or.jp/midokoro/gyoen/"
+        },
+        {
+          "label": "Museo ¥1.000 / ¥900, cierra jue. href=https://www.meijijingu.or.jp/en/whattosee/museum/",
+          "href": "https://www.meijijingu.or.jp/en/whattosee/museum/"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "gyoen-entry",
+          "kind": "must-see",
+          "title": "Entrar al jardín",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iris_garden_-_in_bloom_-_Meiji_shrine_2026_6_16.jpg/1280px-Iris_garden_-_in_bloom_-_Meiji_shrine_2026_6_16.jpg Alt: Bancales de lirios en flor en el Jardín Interior de Meiji Jingu Crédito (no se traduce): Nesnad / Wikimedia Commons (CC BY 4.0) Leyenda: Bancales de lirios en el Jardín Interior, en junio. Pie: Bancales de lirios en el Jardín Interior, en junio. Foto: Nesnad / Wikimedia Commons (CC BY 4.0) Toca la foto para ampliarla.",
+            "El mapa oficial del recinto marca el Jardín Interior al sur del santuario principal, con una puerta norte (御苑北門) en el mapa japonés. Paga la contribución de mantenimiento de ¥500 y comprueba los horarios publicados para el día —sobre todo en noviembre–febrero, cuando el jardín cierra a las 16:00, y en junio, cuando el horario oficial japonés empieza antes y termina más tarde—.",
+            "Esta parada es opcional. Si te vas después de los pabellones, ya tienes una visita completa al santuario tal como la describe las preguntas frecuentes oficiales. No des por hecho que el jardín sigue abierto hasta que cierren las puertas del santuario.",
+            "La entrada del jardín y la tarifa de ¥500 indicada, separada del recinto gratuito.",
+            "Los horarios de apertura y cierre de hoy. El horario oficial japonés cambia por temporada, y otra vez en junio.",
+            "Un sendero hacia un jardín de paseo, no el camino de grava que ya has recorrido. El texto oficial japonés describe caminos suaves y edificios sencillos sobre terreno variado, más que un jardín muy cargado de rocalla."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iris_garden_-_in_bloom_-_Meiji_shrine_2026_6_16.jpg/1280px-Iris_garden_-_in_bloom_-_Meiji_shrine_2026_6_16.jpg",
+            "alt": "Bancales de lirios en flor en el Jardín Interior de Meiji Jingu",
+            "credit": "Nesnad / Wikimedia Commons (CC BY 4.0)",
+            "caption": "Iris beds in the Inner Garden, in June."
+          }
+        },
+        {
+          "id": "gyoen-sights",
+          "kind": "must-see",
+          "title": "Lirios, el pozo de Kiyomasa y el Estanque Sur",
+          "sentences": [
+            "En qué fijarse:",
+            "Imagen: src=https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kiyomasas_well_Meiji_shrine_-_2024616.jpg/1280px-Kiyomasas_well_Meiji_shrine_-_2024616.jpg Alt: El pozo de Kiyomasa, el manantial del Jardín Interior de Meiji Jingu Crédito (no se traduce): Nesnad / Wikimedia Commons (CC BY 4.0) Leyenda: El pozo de Kiyomasa, en el Jardín Interior. Pie: El pozo de Kiyomasa, en el Jardín Interior. Foto: Nesnad / Wikimedia Commons (CC BY 4.0) Toca la foto para ampliarla.",
+            "Guía oficial japonesa del recinto: los bancales de lirios se plantaron por indicación del emperador Meiji para la emperatriz Shōken. Ahora hay 150 variedades y 1.500 plantas, en su mejor momento de principios a mediados de junio. Esa temporada es popular; el horario oficial de junio empieza a las 08:00.",
+            "El pozo de Kiyomasa es un manantial notable del jardín, tradicionalmente asociado a Katō Kiyomasa. Texto oficial japonés del gyoen: un caudal medio de unos 60 litros por minuto y una temperatura del agua de unos 15 °C durante todo el año. El Estanque Sur, llamado así por estar al sur de los edificios del santuario, se alimenta del pozo; la misma corriente pasa bajo el Shinkyō (puente sagrado) en Minami-sandō hacia el río Shibuya.",
+            "Los campos de lirios si estás aquí a principios o mediados de junio. En otras fechas los bancales siguen siendo parte del jardín; las páginas oficiales no afirman floración todo el año.",
+            "El pozo de Kiyomasa, un manantial de agua clara a menudo con una pequeña cola para asomarse. El texto oficial no lo convierte en fuente para visitantes —sigue las indicaciones del día—.",
+            "El Estanque Sur y, en la ladera por encima, Kakuun-tei, construido como casa de descanso para la emperatriz Shōken y reconstruido en 1958 (Shōwa 33) tras arder en la guerra. Las páginas oficiales lo describen como casa de té; no enumeran, en las páginas de visitantes revisadas para este paseo, una entrada de té de uso libre."
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kiyomasas_well_Meiji_shrine_-_2024616.jpg/1280px-Kiyomasas_well_Meiji_shrine_-_2024616.jpg",
+            "alt": "El pozo de Kiyomasa, el manantial del Jardín Interior de Meiji Jingu",
+            "credit": "Nesnad / Wikimedia Commons (CC BY 4.0)",
+            "caption": "Kiyomasa’s Well, in the Inner Garden."
+          }
+        },
+        {
+          "id": "gyoen-origin",
+          "kind": "story",
+          "title": "Por qué este jardín está dentro del santuario",
+          "sentences": [
+            "La puerta de Harajuku, Minami-sandō, el Ōtorii, el temizuya y el santuario principal son una visita completa para la mayoría de la gente —alrededor de una hora, según las preguntas frecuentes oficiales—. El Jardín Interior es un añadido de pago con su propio horario; el Museo es otro, y cierra los jueves. El Museo del Tesoro está cerrado actualmente.",
+            "Historia oficial japonesa del gyoen: el terreno fue un jardín de residencia inferior del periodo Edo de las familias Katō e Ii, más tarde tierra imperial conocida como Minami-Toshima Imperial Property. Hacia Meiji 26 (1893) se dispuso como jardín de paseo para que la emperatriz Shōken, de salud delicada, pudiera caminar por él. El texto oficial dice que la presencia de este jardín fue una de las razones por las que el santuario se situó más tarde en Yoyogi.",
+            "El Museo Meiji Jingu, diseñado por Kengo Kuma y abierto en 2019, es una visita de pago aparte dentro del recinto —no incluida en la contribución del jardín—. Los horarios y tarifas oficiales están en la página del museo citada arriba. Los mapas oficiales del recinto marcan el antiguo Museo del Tesoro, en el norte de los terrenos, como cerrado actualmente; las páginas oficiales de visitantes no indican un precio de entrada fijo para él, y este paseo no inventa ninguno."
+          ]
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "skip_to_content": "Saltar al contenido",
+    "brand": "SanctaWay",
+    "nav_explore": "Explorar",
+    "nav_about": "Acerca de",
+    "open_menu": "Abrir menú",
+    "crumb_home": "Inicio",
+    "crumb_explore": "Explorar",
+    "chapter_overview": "Reseña",
+    "chapter_visit": "Visita",
+    "chapter_etiquette": "Etiqueta",
+    "chapter_getting_there": "Cómo llegar",
+    "chapter_best_time": "Mejor época",
+    "chapter_notes": "Notas",
+    "chapters_label": "Capítulos",
+    "chapter_kicker": "Capítulo",
+    "next_chapter_kicker": "Siguiente",
+    "arrow_suffix": "→",
+    "qf_heading": "Datos rápidos",
+    "qf_founded": "Fundación",
+    "qf_visit_length": "Duración de la visita",
+    "qf_unesco": "UNESCO",
+    "qf_patron": "Patrono / era",
+    "highlights": "Destacados",
+    "tickets_kicker": "Entradas",
+    "tickets_heading_free": "Entrada gratuita",
+    "tickets_heading_verify": "Comprar en el lugar / verificar",
+    "tickets_cta_label": "Meiji Jingū — visita (horarios y admisión)",
+    "tickets_helper": "Abre el sitio de reservas que verificamos. Los precios cambian: confírmelos en esa página antes de pagar.",
+    "walk_kicker": "Paseo",
+    "walk_card_title": "A pie, parada a parada →",
+    "walk_card_lede": "Seis paradas desde la puerta de Harajuku, a lo largo de Minami-sandō, hasta el santuario principal. El Jardín Interior es un añadido de pago con su propio horario.",
+    "related_places": "Lugares relacionados",
+    "explore_all": "Explorar todos →",
+    "tour_title": "Santuario Meiji a pie",
+    "tour_lede": "Seis paradas como un reproductor paso a paso —una pantalla cada vez— desde la entrada de Harajuku, a lo largo de Minami-sandō, hasta el santuario principal, con el Jardín Interior como última parada de pago. Sigue el mapa de la ruta o abre las indicaciones a pie en Google Maps.",
+    "official_label": "meijijingu.or.jp",
+    "official_note": "Los horarios, tarifas y accesos aquí siguen las páginas oficiales de Meiji Jingu. El recinto principal es gratuito; el Jardín Interior y el Museo tienen sus propios relojes y tarifas. Confirma los horarios de hoy en",
+    "maps_cta": "Abrir indicaciones a pie en Google Maps",
+    "route_label": "Ruta",
+    "stop_pattern": "Parada {n}",
+    "end_copy": "La puerta de Harajuku, Minami-sandō, el Ōtorii, el temizuya y el santuario principal son una visita completa para la mayoría de la gente —alrededor de una hora, según las preguntas frecuentes oficiales—. El Jardín Interior es un añadido de pago con su propio horario; el Museo es otro, y cierra los jueves. El Museo del Tesoro está cerrado actualmente.",
+    "end_heading": "Fin del paseo",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "step_count_pattern": "{current} / {total}",
+    "photo_prefix": "Foto:",
+    "tap_to_enlarge": "Toca la foto para ampliarla.",
+    "what_to_look_for": "En qué fijarse",
+    "must_see": "Imprescindible",
+    "object": "Objeto",
+    "traditional_story": "Historia tradicional",
+    "practice": "Norma de la casa / práctica",
+    "walk_href": "/es/temple/meiji-shrine/tour/"
+  },
+  "relatedCards": {
+    "senso-ji": {
+      "name": "Sensō-ji (Asakusa Kannon)",
+      "summary": "Sensō-ji (Asakusa Kannon) es el templo budista más antiguo de Tokio, fundado tradicionalmente en 645 alrededor de una imagen de Kannon, y sigue siendo el centro religioso vivo de Asakusa, Taitō."
+    },
+    "fushimi-inari": {
+      "name": "Fushimi Inari Taisha",
+      "summary": "El santuario de montaña de Inari en Kioto — miles de torii bermellón que ascienden por el Inariyama, y una caminata que recompensa madrugar. Confirme los horarios de oración y las normas de visita en inari.jp."
+    },
+    "izumo-taisha": {
+      "name": "Izumo Oyashiro (Izumo Taisha)",
+      "summary": "Izumo Oyashiro, también llamado Izumo Taisha, en la prefectura de Shimane es uno de los santuarios más importantes de Japón, dedicado a Ōkuninushi y al en-musubi, el acto de atar vínculos entre personas, no solo el romance. El horario de visita es de 6:00 a 19:00; el culto formal consiste en dos reverencias, cuatro palmadas y una reverencia."
+    }
+  }
+}

@@ -1,10 +1,18 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-11-24",
   "timezone": "Asia/Hong_Kong",
   "site": "SanctaWay",
   "attraction": "meiji-shrine",
-  "locale": "en",
-  "note": "Not published. Tour body unchanged. Precinct is officially free of charge; Inner Garden and Museum are paid. Treasure Museum follows the marked official status, not the live Annex / limited-open hedge.",
+  "locales": [
+    "en",
+    "ja",
+    "zh-hant",
+    "zh-hans",
+    "ko",
+    "es",
+    "th"
+  ],
+  "note": "Not published. Six-language bodies + unique per-page SEO. English seven packs are byte-identical to the 2026-11-20 thicken lock. Precinct is officially free of charge; Inner Garden and Museum are paid. Do not treat /en/opening/ 500 yen as the museum fee. Treasure Museum follows the marked official status. Tour body follows the existing English walk; Walk href is /{locale}/temple/meiji-shrine/tour/ with trailing slash. English on current unprefixed paths.",
   "packs": [
     {
       "locale": "en",
@@ -110,6 +118,679 @@
         "Treasure Museum status",
         "Meiji Shrine before you go",
         "Tokyo shrine checklist"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "overview",
+      "path": "/ja/temple/meiji-shrine/",
+      "title": "明治神宮（めいじじんぐう）渋谷・東京 — SanctaWay",
+      "meta": "明治神宮は明治天皇と昭憲皇太后を祀る神社。渋谷の森にあり、境内は無料で日の出から日没まで開門。御苑は500円、ミュージアムは1000円／900円。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 渋谷",
+        "明治神宮 東京",
+        "明治天皇",
+        "昭憲皇太后",
+        "境内無料",
+        "明治神宮 御苑"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "tour",
+      "path": "/ja/temple/meiji-shrine/tour/",
+      "title": "原宿口から歩く明治神宮の参道ツアー — SanctaWay",
+      "meta": "原宿口から南参道・大鳥居・手水舎・本殿・御苑へと続く6か所の順路を歩く見どころ案内。所要1時間程度で、有料の御苑が最後の立ち寄り先です。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 参拝",
+        "原宿口",
+        "南参道",
+        "大鳥居",
+        "手水舎",
+        "明治神宮 御苑"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "visit",
+      "path": "/ja/temple/meiji-shrine/visit/",
+      "title": "明治神宮の参拝時間と拝観料（境内無料） — SanctaWay",
+      "meta": "境内は無料で日の出から日没まで開門（月ごとに時刻を公開）。御苑は500円、ミュージアムは大人1000円・高校生以下900円、10時〜16時30分（最終入館16時）、木曜休館。",
+      "keywords": [
+        "明治神宮 参拝時間",
+        "明治神宮 拝観料",
+        "境内無料",
+        "明治神宮 御苑 500円",
+        "明治神宮 ミュージアム 1000円",
+        "明治神宮 開門時間",
+        "木曜休館"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "etiquette",
+      "path": "/ja/temple/meiji-shrine/etiquette/",
+      "title": "明治神宮のマナー（写真・ドローン・飲食） — SanctaWay",
+      "meta": "参拝列での撮影は控え、ドローンの飛行や境内での走る行為・スポーツは禁止。飲食・喫煙は指定の場所だけで行い、神聖な場所の落ち着きを保ちましょう。",
+      "keywords": [
+        "明治神宮 マナー",
+        "明治神宮 写真",
+        "ドローン 禁止",
+        "明治神宮 飲食",
+        "参拝作法",
+        "明治神宮 注意事項"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "getting-there",
+      "path": "/ja/temple/meiji-shrine/getting-there/",
+      "title": "明治神宮へのアクセス（原宿・代々木・北参道） — SanctaWay",
+      "meta": "原宿駅・明治神宮前駅から入口まで徒歩1分、参宮橋駅3分、代々木駅・北参道駅5分。入口からは本殿までさらに10分以上。各駅から森の中の参道を歩きます。",
+      "keywords": [
+        "明治神宮 アクセス",
+        "原宿駅",
+        "明治神宮前駅",
+        "参宮橋駅",
+        "代々木駅",
+        "北参道駅",
+        "明治神宮 徒歩"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "best-time",
+      "path": "/ja/temple/meiji-shrine/best-time/",
+      "title": "明治神宮のベストシーズンと参拝時間 — SanctaWay",
+      "meta": "公式サイトではどの季節も訪れる価値があると案内しています。月ごとの日の出・日没に合わせた開門時刻を再確認してください。6月は御苑の菖蒲が見頃で、開苑時間も延長されます。",
+      "keywords": [
+        "明治神宮 季節",
+        "明治神宮 ベストシーズン",
+        "明治神宮 6月",
+        "御苑 菖蒲",
+        "明治神宮 開門時間",
+        "明治神宮 混雑"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "notes",
+      "path": "/ja/temple/meiji-shrine/notes/",
+      "title": "明治神宮、行く前に確認したいこと（公式情報） — SanctaWay",
+      "meta": "参拝・御苑・ミュージアム・アクセス・マナーの各公式ページで最新情報をご確認ください。ミュージアムの料金や宝物殿の公開状況も公式で告知されます。",
+      "keywords": [
+        "明治神宮 公式",
+        "明治神宮 ミュージアム",
+        "明治神宮 宝物殿",
+        "明治神宮 行く前に",
+        "明治神宮 最新情報"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "overview",
+      "path": "/zh-hant/temple/meiji-shrine/",
+      "title": "明治神宮：東京都澀谷區的森林神社 — SanctaWay",
+      "meta": "明治神宮是位於東京都澀谷的森林神社，1920年創建，供奉明治天皇與昭憲皇太后。境內免費開放，每日日出至日落，開放時間每月不同；御苑與博物館則需另行付費。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 景點",
+        "東京 神社",
+        "澀谷 神社",
+        "明治天皇",
+        "昭憲皇太后",
+        "明治神宮 入場費"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "tour",
+      "path": "/zh-hant/temple/meiji-shrine/tour/",
+      "title": "從原宿站口出發：明治神宮徒步參拜路線 — SanctaWay",
+      "meta": "明治神宮的參拜路線可自助徒步完成：從原宿站口進入，沿南參道走過大鳥居，在手水舍洗手漱口，再前往主殿參拜，最後可加遊需付費的御苑，全程約一小時至兩小時。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 參拜路線",
+        "原宿站",
+        "南參道",
+        "大鳥居",
+        "御苑",
+        "明治神宮 徒步"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "visit",
+      "path": "/zh-hant/temple/meiji-shrine/visit/",
+      "title": "明治神宮開放時間、入場費與御苑費用 — SanctaWay",
+      "meta": "境內免費開放，日出至日落，時間每月不同。御苑維護費¥500；博物館10:00–16:30（最後入場16:00），成人¥1,000，高中以下¥900，週四休館。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 開放時間",
+        "明治神宮 入場費",
+        "御苑 ¥500",
+        "博物館 ¥1000",
+        "博物館 ¥900",
+        "明治神宮 週四休館"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "etiquette",
+      "path": "/zh-hant/temple/meiji-shrine/etiquette/",
+      "title": "明治神宮參拜禮儀：拍照、無人機與飲食 — SanctaWay",
+      "meta": "明治神宮是舉行祭祀的神聖場所，請保持安靜與莊重。祈禱隊列前請勿拍照，全境禁飛無人機，禁止奔跑與各項運動；飲食、吸菸請至指定區域，並依現場告示與指示行動。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 參拜禮儀",
+        "拍照規則",
+        "無人機",
+        "飲食規定",
+        "吸菸",
+        "明治神宮 注意事項"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "getting-there",
+      "path": "/zh-hant/temple/meiji-shrine/getting-there/",
+      "title": "明治神宮交通方式：車站與步行時間 — SanctaWay",
+      "meta": "前往明治神宮可搭電車到原宿站或明治神宮前站，步行1分鐘即達入口；參宮橋站3分鐘，代代木站與北參道站5分鐘。從入口到主殿建築還需至少十分鐘，建議預留時間。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 交通",
+        "原宿站",
+        "明治神宮前站",
+        "參宮橋站",
+        "代代木站",
+        "北參道站",
+        "明治神宮 步行"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "best-time",
+      "path": "/zh-hant/temple/meiji-shrine/best-time/",
+      "title": "明治神宮最佳造訪時間：季節與開放時間 — SanctaWay",
+      "meta": "官方常見問答表示，明治神宮四季皆宜。出發前請再次確認每月日出與日落的開放時間；六月御苑鳶尾花盛開，開放時間延長至平日8:00–17:00、週末8:00–18:00。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 最佳時間",
+        "明治神宮 季節",
+        "明治神宮 開放時間",
+        "御苑 鳶尾花",
+        "明治神宮 何時去"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "notes",
+      "path": "/zh-hant/temple/meiji-shrine/notes/",
+      "title": "明治神宮參訪前提醒：請先確認官方資訊 — SanctaWay",
+      "meta": "出發前請再次確認官方的參拜、御苑、博物館、交通與禮儀頁面；博物館門票與寶物殿的開放狀態，以及各設施的開放時間，皆以官方最新公告為準，以免行程受影響。",
+      "keywords": [
+        "明治神宮",
+        "明治神宮 注意事項",
+        "明治神宮 官方網站",
+        "博物館 開放時間",
+        "寶物殿",
+        "明治神宮 參訪提醒"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "overview",
+      "path": "/zh-hans/temple/meiji-shrine/",
+      "title": "明治神宫：涩谷森林中的神宫 — SanctaWay",
+      "meta": "供奉明治天皇与昭宪皇太后的神社，坐落在涩谷的森林中。境内免费开放，日出至日落；御苑与博物馆需付费。",
+      "keywords": [
+        "明治神宫",
+        "涩谷",
+        "东京",
+        "明治天皇",
+        "昭宪皇太后",
+        "境内免费",
+        "御苑",
+        "博物馆"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "tour",
+      "path": "/zh-hans/temple/meiji-shrine/tour/",
+      "title": "从原宿参道步行游览明治神宫 — SanctaWay",
+      "meta": "从原宿入口沿南参道一路步行到正殿：鸟居、手水舍、正殿，最后一站是收费的御苑。",
+      "keywords": [
+        "明治神宫",
+        "原宿",
+        "南参道",
+        "大鸟居",
+        "手水舍",
+        "御苑",
+        "步行路线"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "visit",
+      "path": "/zh-hans/temple/meiji-shrine/visit/",
+      "title": "明治神宫开放时间与参观费用 — SanctaWay",
+      "meta": "境内日出至日落免费开放，每月时刻不同。御苑500日元；博物馆1000／900日元，10:00–16:30（16:00停止入场），周四闭馆。",
+      "keywords": [
+        "明治神宫",
+        "开放时间",
+        "免费",
+        "御苑",
+        "博物馆",
+        "参观费用"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "etiquette",
+      "path": "/zh-hans/temple/meiji-shrine/etiquette/",
+      "title": "明治神宫参拜礼仪与注意事项 — SanctaWay",
+      "meta": "请保持圣地的庄重：祈祷队列前禁止拍照，禁飞无人机，禁奔跑和体育活动；饮食吸烟仅限指定区域。",
+      "keywords": [
+        "明治神宫",
+        "参拜礼仪",
+        "禁止拍照",
+        "无人机",
+        "指定区域",
+        "圣地"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "getting-there",
+      "path": "/zh-hans/temple/meiji-shrine/getting-there/",
+      "title": "明治神宫交通与步行时间 — SanctaWay",
+      "meta": "原宿站、明治神宫前站步行1分钟到入口，参宫桥3分钟，代代木与北参道5分钟；之后到正殿至少还需十分钟。",
+      "keywords": [
+        "明治神宫",
+        "原宿",
+        "明治神宫前",
+        "参宫桥",
+        "北参道",
+        "代代木",
+        "交通"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "best-time",
+      "path": "/zh-hans/temple/meiji-shrine/best-time/",
+      "title": "明治神宫最佳参观季节与时间 — SanctaWay",
+      "meta": "官方问答称四季皆宜；出发前请复核每月日出日落时刻。六月御苑鸢尾盛开，御苑开放时间延长。",
+      "keywords": [
+        "明治神宫",
+        "四季",
+        "鸢尾",
+        "御苑",
+        "日出日落",
+        "最佳时间"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "notes",
+      "path": "/zh-hans/temple/meiji-shrine/notes/",
+      "title": "明治神宫行前须知：请查官网 — SanctaWay",
+      "meta": "出发前请复核官网的参观、御苑、博物馆、交通与礼仪页面，确认博物馆票价和宝物殿开放状态。",
+      "keywords": [
+        "明治神宫",
+        "官网",
+        "行前确认",
+        "博物馆",
+        "宝物殿",
+        "开放状态"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "overview",
+      "path": "/ko/temple/meiji-shrine/",
+      "title": "메이지 신궁, 시부야 도쿄 — SanctaWay",
+      "meta": "메이지 천황과 쇼켄 황태후를 모시는 시부야의 숲속 신사입니다. 경내는 일출부터 일몰까지 무료이며, 내원과 박물관은 별도의 요금이 있습니다.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 시부야",
+        "메이지 신궁 도쿄",
+        "메이지 신궁 신사",
+        "메이지 신궁 입장료",
+        "메이지 신궁 경내",
+        "메이지 신궁 내원",
+        "메이지 신궁 박물관"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "tour",
+      "path": "/ko/temple/meiji-shrine/tour/",
+      "title": "메이지 신궁 하라주쿠에서 도보 코스 — SanctaWay",
+      "meta": "하라주쿠 입구에서 미나미산도와 오도리이를 지나 본전까지 걷는 여섯 곳 순례 코스. 마지막은 유료 내원입니다.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 도보",
+        "메이지 신궁 하라주쿠",
+        "메이지 신궁 미나미산도",
+        "메이지 신궁 오도리이",
+        "메이지 신궁 내원",
+        "메이지 신궁 코스"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "visit",
+      "path": "/ko/temple/meiji-shrine/visit/",
+      "title": "메이지 신궁 관람 시간과 입장료 — SanctaWay",
+      "meta": "경내는 일출부터 일몰까지 무료 개방. 내원 ¥500, 박물관 어른 ¥1,000·고등학생 이하 ¥900, 10:00–16:30(마지막 입장 16:00), 목요일 휴관.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 시간",
+        "메이지 신궁 입장료",
+        "메이지 신궁 경내 무료",
+        "메이지 신궁 내원 요금",
+        "메이지 신궁 박물관 요금",
+        "메이지 신궁 휴관일"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "etiquette",
+      "path": "/ko/temple/meiji-shrine/etiquette/",
+      "title": "메이지 신궁 예절, 사진과 음식 — SanctaWay",
+      "meta": "기도 줄에서는 사진 촬영을 삼가고, 드론과 달리기, 스포츠는 금지됩니다. 음식과 흡연은 지정된 장소에서만 가능합니다.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 예절",
+        "메이지 신궁 사진 촬영",
+        "메이지 신궁 드론",
+        "메이지 신궁 음식",
+        "메이지 신궁 흡연",
+        "메이지 신궁 참배"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "getting-there",
+      "path": "/ko/temple/meiji-shrine/getting-there/",
+      "title": "메이지 신궁 오시는 길, 역과 도보 — SanctaWay",
+      "meta": "하라주쿠·메이지진구마에 역에서 입구까지 1분, 산구바시 3분, 요요기·기타산도 5분. 입구에서 본전까지는 10분 이상 더 걷습니다.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 가는 길",
+        "메이지 신궁 하라주쿠 역",
+        "메이지 신궁 메이지진구마에",
+        "메이지 신궁 산구바시",
+        "메이지 신궁 요요기",
+        "메이지 신궁 기타산도",
+        "메이지 신궁 도보"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "best-time",
+      "path": "/ko/temple/meiji-shrine/best-time/",
+      "title": "메이지 신궁 추천 시기와 계절 — SanctaWay",
+      "meta": "공식 안내에 따르면 사계절 모두 방문할 가치가 있습니다. 매월 일출·일몰 시간을 다시 확인하고, 6월에는 내원 개방이 연장됩니다.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 추천 시기",
+        "메이지 신궁 계절",
+        "메이지 신궁 6월",
+        "메이지 신궁 내원 개방 시간",
+        "메이지 신궁 일출 일몰",
+        "메이지 신궁 방문 시기"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "notes",
+      "path": "/ko/temple/meiji-shrine/notes/",
+      "title": "메이지 신궁 방문 전 확인 사항 — SanctaWay",
+      "meta": "방문 전 공식 안내와 내원·박물관·교통·예절 페이지를 확인하세요. 박물관 요금과 보물관 운영 상황도 공식 페이지에서 확인할 수 있습니다.",
+      "keywords": [
+        "메이지 신궁",
+        "메이지 신궁 공식",
+        "메이지 신궁 박물관",
+        "메이지 신궁 보물관",
+        "메이지 신궁 방문 전",
+        "메이지 신궁 확인 사항",
+        "메이지 신궁 안내"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "overview",
+      "path": "/es/temple/meiji-shrine/",
+      "title": "Santuario Meiji (Meiji Jingū), Tokio — SanctaWay",
+      "meta": "Santuario sintoísta en un bosque de Shibuya, Tokio, dedicado al emperador Meiji y a la emperatriz Shōken. El recinto es gratuito; el Jardín Interior y el Museo tienen tarifa.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "Tokio",
+        "Shibuya",
+        "sintoísmo",
+        "emperador Meiji",
+        "emperatriz Shōken",
+        "recinto gratuito"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "tour",
+      "path": "/es/temple/meiji-shrine/tour/",
+      "title": "Santuario Meiji a pie desde Harajuku — SanctaWay",
+      "meta": "Recorrido autoguiado a pie por el Santuario Meiji desde la entrada de Harajuku, por Minami-sandō hasta el santuario principal; el Jardín Interior, de pago, es la última parada.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "recorrido a pie",
+        "Harajuku",
+        "Minami-sandō",
+        "Ōtorii",
+        "temizuya",
+        "Jardín Interior"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "visit",
+      "path": "/es/temple/meiji-shrine/visit/",
+      "title": "Santuario Meiji: horarios y tarifas — SanctaWay",
+      "meta": "El recinto del Santuario Meiji es gratuito y abre de amanecer a anochecer con horario mensual. Jardín Interior ¥500; Museo ¥1.000 / ¥900, de 10:00 a 16:30, último acceso 16:00, cerrado los jueves.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "horarios",
+        "tarifas",
+        "recinto gratuito",
+        "Jardín Interior",
+        "Museo",
+        "Jardín Interior ¥500"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "etiquette",
+      "path": "/es/temple/meiji-shrine/etiquette/",
+      "title": "Santuario Meiji: normas de visita — SanctaWay",
+      "meta": "Normas de comportamiento en el Santuario Meiji: no fotografiar la fila de oración, no drones, no correr ni practicar deporte. Comer, beber y fumar solo en zonas indicadas.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "normas",
+        "etiqueta",
+        "fotos",
+        "drones",
+        "comportamiento",
+        "santuario sintoísta"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "getting-there",
+      "path": "/es/temple/meiji-shrine/getting-there/",
+      "title": "Santuario Meiji: estaciones y accesos — SanctaWay",
+      "meta": "Harajuku y Meiji-jingumae: 1 minuto a pie hasta la entrada; Sangubashi 3 min; Yoyogi y Kita-sando 5 min. Después, al menos diez minutos más hasta los edificios principales.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "cómo llegar",
+        "Harajuku",
+        "Meiji-jingumae",
+        "Sangubashi",
+        "Yoyogi",
+        "Kita-sando"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "best-time",
+      "path": "/es/temple/meiji-shrine/best-time/",
+      "title": "Mejor época para visitar el Santuario Meiji — SanctaWay",
+      "meta": "Todas las estaciones merecen una visita, según la oficina del Santuario Meiji. Revisa el horario mensual de amanecer y anochecer; los iris del Jardín Interior florecen en junio, cuando amplía horario.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "mejor época",
+        "estaciones",
+        "iris",
+        "junio",
+        "Jardín Interior",
+        "horario mensual"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "notes",
+      "path": "/es/temple/meiji-shrine/notes/",
+      "title": "Santuario Meiji: antes de tu visita — SanctaWay",
+      "meta": "Consulta las páginas oficiales de visita, jardín, museo, acceso y normas antes de ir al Santuario Meiji: allí se confirman las tarifas y el estado del Museo del Tesoro.",
+      "keywords": [
+        "Santuario Meiji",
+        "Meiji Jingū",
+        "antes de ir",
+        "información oficial",
+        "tarifas",
+        "Museo",
+        "Museo del Tesoro",
+        "avisos"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "overview",
+      "path": "/th/temple/meiji-shrine/",
+      "title": "ศาลเจ้าเมจิ ชิบุยะ โตเกียว — SanctaWay",
+      "meta": "ศาลเจ้าเมจิ (Meiji Jingū) ในป่าชิบุยะ อุทิศแด่จักรพรรดิเมจิและจักรพรรดินีโชเก็น พื้นที่ศาลเจ้าเข้าฟรี เปิดตั้งแต่ฟ้าสางถึงตะวันตก ส่วนสวนชั้นในและพิพิธภัณฑ์มีค่าใช้จ่าย",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "Meiji Jingū",
+        "ศาลเจ้าเมจิ ชิบุยะ",
+        "จักรพรรดิเมจิ",
+        "จักรพรรดินีโชเก็น",
+        "ศาลเจ้าชินโต",
+        "สวนชั้นใน Gyoen",
+        "พิพิธภัณฑ์เมจิ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "tour",
+      "path": "/th/temple/meiji-shrine/tour/",
+      "title": "เดินเที่ยวศาลเจ้าเมจิจากประตูฮาราจูกุ — SanctaWay",
+      "meta": "เส้นทางเดินด้วยตัวเองหกจุด เริ่มจากประตูฮาราจูกุ ผ่านมินามิ-ซันโด และโอโทริอิ ไปจนถึงอาคารศาลเจ้าหลัก ปิดท้ายที่สวนชั้นในซึ่งมีค่าเข้าชมและเวลาเปิดของตัวเอง",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "เส้นทางเดินเที่ยว",
+        "ประตูฮาราจูกุ",
+        "มินามิ-ซันโด",
+        "โอโทริอิ",
+        "เทมิซุยะ",
+        "สวนชั้นใน Gyoen"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "visit",
+      "path": "/th/temple/meiji-shrine/visit/",
+      "title": "ศาลเจ้าเมจิ: เวลาเปิด ค่าเข้า และสวนชั้นใน — SanctaWay",
+      "meta": "พื้นที่ศาลเจ้าเข้าฟรี เปิดทุกวันตั้งแต่ฟ้าสางถึงตะวันตก พร้อมตารางเวลารายเดือน สวนชั้นในค่าบำรุงรักษา ¥500 ส่วนพิพิธภัณฑ์เปิด 10:00–16:30 เข้าได้ถึง 16:00 ค่าเข้า ¥1,000 หรือ ¥900 ปิดวันพฤหัสบดี",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "เวลาเปิดทำการ",
+        "ค่าเข้าศาลเจ้า",
+        "สวนชั้นใน ¥500",
+        "พิพิธภัณฑ์ ¥1000",
+        "พิพิธภัณฑ์ ¥900",
+        "ปิดวันพฤหัสบดี"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "etiquette",
+      "path": "/th/temple/meiji-shrine/etiquette/",
+      "title": "ศาลเจ้าเมจิ: มารยาท ถ่ายรูป โดรน อาหาร — SanctaWay",
+      "meta": "รักษาความสงบและศักดิ์ศรีของศาลเจ้า ไม่ถ่ายรูปขณะต่อคิวสักการะ ไม่ใช้โดรน ไม่วิ่งหรือเล่นกีฬา กิน ดื่ม และสูบบุหรี่ได้เฉพาะในบริเวณที่กำหนด",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "มารยาทที่ศาลเจ้า",
+        "ห้ามถ่ายรูป",
+        "ห้ามใช้โดรน",
+        "พื้นที่สูบบุหรี่",
+        "กินและดื่ม",
+        "บริเวณที่กำหนด"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "getting-there",
+      "path": "/th/temple/meiji-shrine/getting-there/",
+      "title": "ศาลเจ้าเมจิ: สถานีรถไฟและเวลาเดิน — SanctaWay",
+      "meta": "จาก JR Harajuku และ Meiji-jingumae เดินเพียง 1 นาทีถึงประตูทางเข้า Sangubashi 3 นาที ส่วน Yoyogi และ Kita-sando 5 นาที แล้วเดินต่ออย่างน้อยอีกสิบนาทีจากประตูไปถึงอาคารศาลเจ้าหลัก",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "สถานี Harajuku",
+        "Meiji-jingumae",
+        "Sangubashi",
+        "Yoyogi",
+        "Kita-sando",
+        "เวลาเดินถึงอาคารหลัก"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "best-time",
+      "path": "/th/temple/meiji-shrine/best-time/",
+      "title": "ศาลเจ้าเมจิ: ฤดูกาลและช่วงเวลาที่ดีที่สุด — SanctaWay",
+      "meta": "ตามคำตอบทางการของศาลเจ้า ทุกฤดูน่าจะเยือนดูได้ ตรวจสอบช่วงฟ้าสาง–ตะวันตกรายเดือนก่อนมา และดูดอกไอริสในสวนชั้นในเดือนมิถุนายน ซึ่งมีเวลาเปิดสวนนานขึ้น",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "ฤดูกาลที่ดีที่สุด",
+        "ดอกไอริส",
+        "สวนชั้นใน",
+        "เดือนมิถุนายน",
+        "เวลาฟ้าสางถึงตะวันตก"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "notes",
+      "path": "/th/temple/meiji-shrine/notes/",
+      "title": "ศาลเจ้าเมจิ: ข้อมูลที่ควรตรวจสอบก่อนเยือน — SanctaWay",
+      "meta": "ตรวจสอบหน้าอย่างเป็นทางการเรื่องการเยือน สวนชั้นใน พิพิธภัณฑ์ การเดินทาง และมารยาทก่อนมา และยืนยันค่าเข้าพิพิธภัณฑ์กับสถานะเปิดของพิพิธภัณฑ์สมบัติ (宝物殿) จากหน้าเว็บ",
+      "keywords": [
+        "ศาลเจ้าเมจิ",
+        "ข้อมูลก่อนเยือน",
+        "พิพิธภัณฑ์เมจิ",
+        "พิพิธภัณฑ์สมบัติ",
+        "宝物殿",
+        "สวนชั้นใน",
+        "มารยาทที่ศาลเจ้า"
       ]
     }
   ]

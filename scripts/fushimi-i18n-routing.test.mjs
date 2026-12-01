@@ -58,7 +58,7 @@ test('locale-prefixed non-Fushimi paths 404, including hubs', () => {
     assert.equal(parsePath(`/${locale}/`, '').name, 'notfound')
     assert.equal(parsePath(`/${locale}/explore`, '').name, 'notfound')
     assert.equal(parsePath(`/${locale}/about`, '').name, 'notfound')
-    assert.equal(parsePath(`/${locale}/temple/meiji-shrine/tour/`, '').name, 'notfound')
+    assert.equal(parsePath(`/${locale}/temple/meiji-shrine/tour/`, '').name, 'temple-tour')
     assert.equal(parsePath(`/${locale}/temple/uluwatu/visit`, '').name, 'notfound')
     assert.equal(parsePath(`/${locale}/temple/istiqlal-mosque/tour/`, '').name, 'notfound')
     assert.equal(parsePath(`/${locale}/region/east-asia`, '').name, 'notfound')

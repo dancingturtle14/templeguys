@@ -9,8 +9,9 @@ export type MeijiShrineSeoPack = {
 
 const PACKS = meijiShrineSeo.packs
 
-export function getMeijiShrineSeo(page: string): MeijiShrineSeoPack | null {
-  const pack = PACKS.find((p) => p.locale === 'en' && p.page === page)
+export function getMeijiShrineSeo(locale: string | undefined, page: string): MeijiShrineSeoPack | null {
+  const effectiveLocale = locale || 'en'
+  const pack = PACKS.find((item) => item.locale === effectiveLocale && item.page === page)
   if (!pack) return null
   return { title: pack.title, meta: pack.meta, keywords: pack.keywords }
 }
@@ -18,10 +19,10 @@ export function getMeijiShrineSeo(page: string): MeijiShrineSeoPack | null {
 /** Document-head SEO for Meiji Shrine only; other routes return null. */
 export function meijiShrineSeoFromRoute(route: Route): MeijiShrineSeoPack | null {
   if (route.name === 'temple-tour' && route.id === 'meiji-shrine') {
-    return getMeijiShrineSeo('tour')
+    return getMeijiShrineSeo(route.locale, 'tour')
   }
   if (route.name === 'temple' && route.id === 'meiji-shrine') {
-    return getMeijiShrineSeo(route.chapter ?? 'overview')
+    return getMeijiShrineSeo(route.locale, route.chapter ?? 'overview')
   }
   return null
 }

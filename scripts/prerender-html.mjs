@@ -109,3 +109,16 @@ export function sensoJiI18nPathnames() {
   }
   return out
 }
+
+/** Meiji Shrine locale paths, written into public/sitemap.xml. */
+export function meijiI18nPathnames() {
+  const locales = ['ja', 'zh-hant', 'zh-hans', 'ko', 'es', 'th']
+  const chapters = ['visit', 'etiquette', 'getting-there', 'best-time', 'notes']
+  const out = []
+  for (const locale of locales) {
+    out.push(`/${locale}/temple/meiji-shrine/`)
+    for (const chapter of chapters) out.push(`/${locale}/temple/meiji-shrine/${chapter}/`)
+    out.push(`/${locale}/temple/meiji-shrine/tour/`)
+  }
+  return out
+}

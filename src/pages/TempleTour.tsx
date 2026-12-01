@@ -33,6 +33,12 @@ import {
   ISTIQLAL_MOSQUE_TOUR_ID,
   ISTIQLAL_MOSQUE_MAPS_WALKING,
 } from '../data/istiqlalMosqueTour'
+import {
+  WAT_ARUN_MAPS_WALKING,
+  WAT_ARUN_TOUR,
+  WAT_ARUN_TOUR_END_COPY,
+  WAT_ARUN_TOUR_ID,
+} from '../data/watArunTour'
 
 const FUSHIMI_MAPS =
   'https://www.google.com/maps/dir/?api=1&destination=Fushimi+Inari+Taisha,+Kyoto&travelmode=walking'
@@ -108,6 +114,21 @@ const TOURS = {
     cardTitle: 'On foot, stop by stop →',
     cardLede: 'Six stops from the main gate along the upper hallways to the inner courtyard. The mosque has no admission fee, but group visits may register through the official mosque site.',
   },
+  [WAT_ARUN_TOUR_ID]: {
+    title: 'Wat Arun on foot',
+    lede: 'Six stops as a step player — one screen at a time — from the Tha Tien ferry to the central prang, the porcelain mosaic, the temple guardians, and the ubosot. Follow the route map, or open walking directions in Google Maps.',
+    officialHref: 'https://www.thailandtravel.or.jp/wat-arun/',
+    officialLabel: 'thailandtravel.or.jp',
+    officialNote:
+      'Hours and admission here follow official pages that still disagree with one another. TAT Japan is one official listing, not a ticket shop. No official booking URL is published. Confirm today’s hours and the gate fee at the temple, or start from',
+    stops: WAT_ARUN_TOUR.stops,
+    mapsWalking: WAT_ARUN_MAPS_WALKING,
+    endCopy: WAT_ARUN_TOUR_END_COPY,
+    cardTitle: 'On foot, stop by stop →',
+    cardLede:
+      'Six stops from the Tha Tien ferry to the central prang and the ubosot. Official hours and admission figures still differ; confirm both at the gate.',
+  },
+
 } as const
 
 export function TempleTourPage({ id }: { id: string }) {
@@ -268,4 +289,8 @@ export function UluwatuTourCard() {
 
 export function IstiqlalMosqueTourCard() {
   return <TourCard id={ISTIQLAL_MOSQUE_TOUR_ID} />
+}
+
+export function WatArunTourCard() {
+  return <TourCard id={WAT_ARUN_TOUR_ID} />
 }

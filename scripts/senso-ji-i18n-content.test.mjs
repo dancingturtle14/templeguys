@@ -22,7 +22,7 @@ test('live sitemap lists official trailing-slash URLs including Sensō-ji locale
   assert.equal(localePaths.length, 42)
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((match) => match[1])
-  assert.equal(locs.length, 2326)
+  assert.equal(locs.length, 2327)
   assert.equal(locs.length, new Set(locs).size)
   for (const loc of locs) {
     assert.ok(loc.startsWith('https://sanctaway.com/'), loc)

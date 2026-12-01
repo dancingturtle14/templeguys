@@ -11,6 +11,7 @@ import { localizeFushimiTemple } from '../lib/fushimi-i18n'
 import { isLocalizedTemple, localizeSensoJiRelatedCard, localizeSensoJiTemple, shellChrome } from '../lib/senso-ji-i18n'
 import { localizeMeijiRelatedCard, localizeMeijiTemple } from '../lib/meiji-shrine-i18n'
 import { localizeUluwatuRelatedCard, localizeUluwatuTemple } from '../lib/uluwatu-i18n'
+import { localizeIstiqlalRelatedCard, localizeIstiqlalTemple } from '../lib/istiqlal-i18n'
 import { Link, useRouter } from '../lib/router'
 import { getTemple, temples } from '../lib/temples'
 import type { Temple, TempleChapter } from '../types'
@@ -210,7 +211,9 @@ export function TempleDetailPage({
           ? localizeMeijiTemple(found, locale)
           : found && locale && id === 'uluwatu'
             ? localizeUluwatuTemple(found, locale)
-            : found
+            : found && locale && id === 'istiqlal-mosque'
+              ? localizeIstiqlalTemple(found, locale)
+              : found
   const chapterList = chaptersFor(isLocalizedTemple(id) ? locale : undefined, id)
   if (!temple) {
     return (
@@ -230,6 +233,7 @@ export function TempleDetailPage({
       if (locale && id === 'senso-ji') return localizeSensoJiRelatedCard(foundRelated, locale)
       if (locale && id === 'meiji-shrine') return localizeMeijiRelatedCard(foundRelated, locale)
       if (locale && id === 'uluwatu') return localizeUluwatuRelatedCard(foundRelated, locale)
+      if (locale && id === 'istiqlal-mosque') return localizeIstiqlalRelatedCard(foundRelated, locale)
       return foundRelated
     })
     .filter(Boolean)

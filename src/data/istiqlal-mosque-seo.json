@@ -3,7 +3,7 @@
   "timezone": "Asia/Hong_Kong",
   "site": "SanctaWay",
   "attraction": "istiqlal-mosque",
-  "note": "English Istiqlal per-page SEO pack; drafted 2026-11-23, aligned to official sources; conflicts marked, no free admission",
+  "note": "English Istiqlal per-page SEO pack; drafted 2026-11-23, aligned to official sources; conflicts marked, no free admission. Locale packs added 2026-12-01; English seven packs unchanged from the 2026-11-23 lock.",
   "packs": [
     {
       "locale": "en",
@@ -116,6 +116,686 @@
         "Istiqlal Mosque tour",
         "upper hallways walk"
       ]
+    },
+    {
+      "locale": "ja",
+      "page": "overview",
+      "path": "/ja/temple/istiqlal-mosque/",
+      "title": "イスティクラル・モスク、ジャカルタ — SanctaWay",
+      "meta": "ジャカルタ中央区にあるインドネシアの国立モスクで、向かいはジャカルタ大聖堂。毎日開場し入場無料。観光時間は礼拝や宗教行事により異なります。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "Masjid Istiqlal",
+        "ジャカルタ",
+        "国立モスク",
+        "ジャカルタ大聖堂",
+        "入場無料",
+        "観光"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "tour",
+      "path": "/ja/temple/istiqlal-mosque/tour/",
+      "title": "イスティクラル・モスクを歩く6スポット — SanctaWay",
+      "meta": "イスティクラル・モスクを徒歩で巡る6スポット。入口門、入場の作法、上層の回廊、創建の歴史、シラトゥラヒミの聖堂とのつながり、観光時間をご案内します。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "徒歩観光",
+        "6スポット",
+        "上層の回廊",
+        "創建の歴史",
+        "シラトゥラヒミ",
+        "観光時間"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "visit",
+      "path": "/ja/temple/istiqlal-mosque/visit/",
+      "title": "イスティクラル・モスクの開場時間と入場 — SanctaWay",
+      "meta": "イスティクラル・モスクは毎日開場していますが、観光時間は礼拝や宗教行事によって異なります。入場に料金はかからず、当日の案内をご確認ください。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "開場時間",
+        "入場無料",
+        "観光時間",
+        "礼拝",
+        "毎日開場"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "etiquette",
+      "path": "/ja/temple/istiqlal-mosque/etiquette/",
+      "title": "イスティクラル・モスクの服装と作法 — SanctaWay",
+      "meta": "イスティクラル・モスクでは靴を脱ぎ、肌を覆う服装で。女性はジルバブかスレンダンを着用します。非ムスリムは礼拝堂に入れませんが、上層の回廊やテラスは見学できます。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "服装",
+        "靴を脱ぐ",
+        "肌を覆う服装",
+        "ジルバブ",
+        "礼拝堂",
+        "見学"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "getting-there",
+      "path": "/ja/temple/istiqlal-mosque/getting-there/",
+      "title": "イスティクラル・モスクへの電車とバス — SanctaWay",
+      "meta": "KRLでジュアンダ駅まで行き徒歩で。TransJakartaはジュアンダまたはイスティクラル停留所。MRTはパサル・バル方面へ。車はJalan Veteran経由。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "KRL",
+        "ジュアンダ駅",
+        "TransJakarta",
+        "MRT",
+        "Jalan Veteran",
+        "アクセス"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "best-time",
+      "path": "/ja/temple/istiqlal-mosque/best-time/",
+      "title": "イスティクラル・モスクの参拝に良い時期 — SanctaWay",
+      "meta": "公式なおすすめの月は発表されていません。金曜の集団礼拝とイードが主な宗教行事です。ラマダンの時間は年ごとに異なるため、掲示をご確認ください。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "金曜礼拝",
+        "イード",
+        "ラマダン",
+        "参拝",
+        "おすすめの時期"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "notes",
+      "path": "/ja/temple/istiqlal-mosque/notes/",
+      "title": "イスティクラル・モスクの訪問メモと連絡先 — SanctaWay",
+      "meta": "イスティクラル・モスクの連絡先と再確認事項。SIAPMIの受付時間は04:00〜22:00で、観光時間ではありません。SanctaWayは入場券を販売していません。",
+      "keywords": [
+        "イスティクラル・モスク",
+        "連絡先",
+        "SIAPMI",
+        "受付時間",
+        "入場券",
+        "再確認"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "overview",
+      "path": "/zh-hant/temple/istiqlal-mosque/",
+      "title": "獨立清真寺（Masjid Istiqlal） — SanctaWay",
+      "meta": "雅加達獨立清真寺（Masjid Istiqlal）是印尼國家清真寺，位於雅加達中央，對望雅加達主教座堂；每日開放，入寺免費，觀光時段可能與祈禱時間不同。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "雅加達",
+        "印尼國家清真寺",
+        "雅加達主教座堂",
+        "入寺免費"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "tour",
+      "path": "/zh-hant/temple/istiqlal-mosque/tour/",
+      "title": "獨立清真寺六站徒步自遊的完整路線 — SanctaWay",
+      "meta": "在獨立清真寺（Masjid Istiqlal）徒步走六站：入口閘門、入寺禮儀、上層走廊、創建歷史、與主教座堂的連結，以及開放時段，適合自行探索。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "六站徒步",
+        "自遊路線",
+        "上層走廊",
+        "創建歷史",
+        "主教座堂連結"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "visit",
+      "path": "/zh-hant/temple/istiqlal-mosque/visit/",
+      "title": "獨立清真寺開放時間與免費入寺資訊 — SanctaWay",
+      "meta": "獨立清真寺（Masjid Istiqlal）每日開放，入寺免收門票；觀光時段可能與祈禱及宗教活動不同，出發前請再確認當日安排，避免白跑一趟。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "開放時間",
+        "入寺免費",
+        "觀光時段",
+        "祈禱時間",
+        "雅加達"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "etiquette",
+      "path": "/zh-hant/temple/istiqlal-mosque/etiquette/",
+      "title": "獨立清真寺服裝規定與入寺禮儀須知 — SanctaWay",
+      "meta": "獨立清真寺（Masjid Istiqlal）需脫鞋，著裝應遮蓋羞體；女性應配戴頭巾（jilbab 或 selendang）。非穆斯林不得進入主祈禱大廳，上層走廊與露台可參觀。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "服裝規定",
+        "脫鞋",
+        "遮蓋羞體",
+        "非穆斯林",
+        "上層走廊"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "getting-there",
+      "path": "/zh-hant/temple/istiqlal-mosque/getting-there/",
+      "title": "獨立清真寺火車與公車完整交通指南 — SanctaWay",
+      "meta": "KRL 到 Juanda 站步行；TransJakarta 至 Halte Juanda／Istiqlal；MRT 轉 Pasar Baru；開車走 Jalan Veteran。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "KRL",
+        "Stasiun Juanda",
+        "TransJakarta",
+        "Halte Istiqlal",
+        "MRT",
+        "Jalan Veteran"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "best-time",
+      "path": "/zh-hant/temple/istiqlal-mosque/best-time/",
+      "title": "獨立清真寺最佳參拜時機與祈禱時間 — SanctaWay",
+      "meta": "獨立清真寺（Masjid Istiqlal）沒有官方最佳月份；週五主麻禮拜與開齋節是主要祈禱活動，齋戒月時段每年不同，請看現場公告，再安排行程。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "最佳參拜時間",
+        "主麻禮拜",
+        "開齋節",
+        "齋戒月",
+        "祈禱活動"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "notes",
+      "path": "/zh-hant/temple/istiqlal-mosque/notes/",
+      "title": "獨立清真寺訪客須知與完整聯絡資訊 — SanctaWay",
+      "meta": "獨立清真寺（Masjid Istiqlal）訪客須知與聯絡資訊。SIAPMI 聯絡時段為 04:00–22:00，並非觀光時段；入寺前請再確認。SanctaWay 不售票。",
+      "keywords": [
+        "獨立清真寺",
+        "Masjid Istiqlal",
+        "訪客須知",
+        "聯絡資訊",
+        "SIAPMI",
+        "聯絡時段",
+        "SanctaWay"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "overview",
+      "path": "/zh-hans/temple/istiqlal-mosque/",
+      "title": "独立清真寺（Masjid Istiqlal）雅加达 — SanctaWay",
+      "meta": "独立清真寺（Masjid Istiqlal）是印度尼西亚的国家清真寺，位于雅加达中区，与雅加达主教座堂相对。每日开放，入寺免费；游客参观时间可能与礼拜时间不同。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "雅加达清真寺",
+        "东南亚最大清真寺",
+        "国家清真寺",
+        "雅加达景点"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "tour",
+      "path": "/zh-hans/temple/istiqlal-mosque/tour/",
+      "title": "雅加达独立清真寺六站步行游览路线 — SanctaWay",
+      "meta": "在独立清真寺的六站步行自助路线：从入口大门、入寺礼仪、楼上走廊，到建寺历史、与雅加达主教座堂相连的Silaturahmi通道，最后是参观时间安排。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "步行游览路线",
+        "六站路线",
+        "自助参观",
+        "Silaturahmi通道"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "visit",
+      "path": "/zh-hans/temple/istiqlal-mosque/visit/",
+      "title": "雅加达独立清真寺开放时间与免费入场 — SanctaWay",
+      "meta": "独立清真寺每日开放，欢迎访客参观；游客参观时间可能与礼拜和宗教活动时间不同，入寺本身不收门票，建议出发前与当天向现场工作人员确认开放安排，以免行程受影响。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "开放时间",
+        "免费入场",
+        "参观时间",
+        "雅加达"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "etiquette",
+      "path": "/zh-hans/temple/istiqlal-mosque/etiquette/",
+      "title": "雅加达独立清真寺着装与礼仪须知 — SanctaWay",
+      "meta": "参观独立清真寺需脱鞋，着装应端庄并遮盖羞体，女性可佩戴头巾或披肩；非穆斯林不得进入主礼拜殿，楼上走廊与露台可供参观，请遵守现场工作人员的指引。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "着装要求",
+        "脱鞋",
+        "头巾",
+        "非穆斯林参观"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "getting-there",
+      "path": "/zh-hans/temple/istiqlal-mosque/getting-there/",
+      "title": "雅加达独立清真寺KRL与公交路线 — SanctaWay",
+      "meta": "可乘KRL至Juanda站后步行；或乘TransJakarta在Halte Juanda或Halte Istiqlal下车；也可乘MRT后转往Pasar Baru方向。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "KRL",
+        "TransJakarta",
+        "Juanda站",
+        "MRT"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "best-time",
+      "path": "/zh-hans/temple/istiqlal-mosque/best-time/",
+      "title": "雅加达独立清真寺最佳参观与礼拜时间 — SanctaWay",
+      "meta": "官方未公布最佳参观月份。周五主麻礼拜和开斋节是主要礼拜活动，斋月（Ramadan 1447）期间的开放时间按年份安排，并非固定时间表，请留意清真寺现场公告。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "最佳参观时间",
+        "主麻礼拜",
+        "开斋节",
+        "斋月"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "notes",
+      "path": "/zh-hans/temple/istiqlal-mosque/notes/",
+      "title": "雅加达独立清真寺参观须知与联系方式 — SanctaWay",
+      "meta": "独立清真寺的联系方式与再确认事项：SIAPMI联系电话时间为04:00–22:00，并非参观时间；游客参观时间可能不同。SanctaWay不售票。",
+      "keywords": [
+        "独立清真寺",
+        "Masjid Istiqlal",
+        "联系方式",
+        "SIAPMI",
+        "参观须知",
+        "门票"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "overview",
+      "path": "/ko/temple/istiqlal-mosque/",
+      "title": "이스티클랄 모스크, 자카르타 인도네시아 — SanctaWay",
+      "meta": "자카르타 중앙에 있는 인도네시아 국립 모스크로, 맞은편에 자카르타 대성당이 있습니다. 매일 열리며 입장료는 없고, 관광 시간은 기도 시간과 다를 수 있습니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "Masjid Istiqlal",
+        "자카르타 모스크",
+        "인도네시아 국립 모스크",
+        "자카르타 대성당",
+        "무료 입장",
+        "매일 개방"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "tour",
+      "path": "/ko/temple/istiqlal-mosque/tour/",
+      "title": "이스티클랄 모스크 도보 산책 6곳 — SanctaWay",
+      "meta": "이스티클랄 모스크를 도보로 둘러보는 여섯 정류장입니다. 접근 게이트, 입장 예절, 상층 회랑, 건립 역사, 실라투르라힘 대성당 연결, 관람 시간을 안내합니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "도보 투어",
+        "6곳 정류장",
+        "상층 회랑",
+        "건립 역사",
+        "실라투르라힘",
+        "관람 시간"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "visit",
+      "path": "/ko/temple/istiqlal-mosque/visit/",
+      "title": "이스티클랄 모스크 관람 시간과 입장 — SanctaWay",
+      "meta": "매일 운영하며 입장료는 없습니다. 다만 관광객 방문 시간은 기도와 종교 행사에 따라 달라질 수 있으니 당일 확인이 필요합니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "관람 시간",
+        "입장료 없음",
+        "매일 개방",
+        "관광객 방문",
+        "기도 시간",
+        "당일 확인"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "etiquette",
+      "path": "/ko/temple/istiqlal-mosque/etiquette/",
+      "title": "이스티클랄 모스크 복장과 예절 — SanctaWay",
+      "meta": "신발을 벗고 단정한 복장을 입습니다. 여성은 히잡이나 셀렌당을 착용합니다. 비무슬림은 본 기도실에 들어갈 수 없고 상층 회랑과 테라스는 둘러볼 수 있습니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "복장 규정",
+        "신발 벗기",
+        "아우라트",
+        "히잡",
+        "셀렌당",
+        "비무슬림",
+        "상층 회랑"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "getting-there",
+      "path": "/ko/temple/istiqlal-mosque/getting-there/",
+      "title": "이스티클랄 모스크 기차와 버스 가는 길 — SanctaWay",
+      "meta": "KRL 주안다역에서 하차 후 도보로 이동하고, TransJakarta 정류장 주안다·이스티클랄에서 내리며, MRT는 파사르바루 방면으로 향합니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "KRL",
+        "주안다역",
+        "TransJakarta",
+        "MRT",
+        "파사르바루",
+        "대중교통"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "best-time",
+      "path": "/ko/temple/istiqlal-mosque/best-time/",
+      "title": "이스티클랄 모스크 방문 최적 시기 — SanctaWay",
+      "meta": "공식적으로 발표된 최적 방문 시기는 없습니다. 금요일 예배와 이드가 주요 종교 행사이며, 라마단 시간은 연도별로 달라 공지를 확인해야 합니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "방문 최적 시기",
+        "금요일 예배",
+        "이드",
+        "라마단",
+        "종교 행사",
+        "공지 확인"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "notes",
+      "path": "/ko/temple/istiqlal-mosque/notes/",
+      "title": "이스티클랄 모스크 방문자 정보와 연락처 — SanctaWay",
+      "meta": "SIAPMI 연락 시간은 04:00–22:00이며 방문 시간이 아닙니다. 관광 시간은 달라질 수 있고, SanctaWay는 입장권을 판매하지 않습니다.",
+      "keywords": [
+        "이스티클랄 모스크",
+        "방문자 정보",
+        "연락처",
+        "SIAPMI",
+        "연락 시간",
+        "입장권 판매 없음",
+        "관광 시간"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "overview",
+      "path": "/es/temple/istiqlal-mosque/",
+      "title": "Mezquita Istiqlal (Masjid Istiqlal), Yakarta — SanctaWay",
+      "meta": "La mezquita nacional de Indonesia en Yakarta Central, frente a la Catedral. Abre a diario y no cobra entrada; el horario turístico puede variar según la oración.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "mezquita nacional de Indonesia",
+        "Yakarta",
+        "Yakarta Central",
+        "entrada gratis",
+        "horario diario"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "tour",
+      "path": "/es/temple/istiqlal-mosque/tour/",
+      "title": "Seis paradas a pie en Mezquita Istiqlal — SanctaWay",
+      "meta": "Recorrido autoguiado a pie por Masjid Istiqlal: puertas de acceso, etiqueta, pasillos superiores, historia fundacional, vínculo Silaturahmi y horarios.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "recorrido a pie",
+        "seis paradas",
+        "autoguiado",
+        "pasillos superiores",
+        "historia de Istiqlal",
+        "Silaturahmi"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "visit",
+      "path": "/es/temple/istiqlal-mosque/visit/",
+      "title": "Horarios y entrada gratis: Mezquita Istiqlal — SanctaWay",
+      "meta": "Masjid Istiqlal abre a diario y no cobra entrada; el horario turístico puede diferir de la oración y de eventos religiosos. Confirma el mismo día.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "horario de visita",
+        "entrada gratis",
+        "abierto a diario",
+        "Yakarta",
+        "visita turística"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "etiquette",
+      "path": "/es/temple/istiqlal-mosque/etiquette/",
+      "title": "Vestimenta y etiqueta: Mezquita Istiqlal — SanctaWay",
+      "meta": "Zapatos fuera; ropa modesta que cubra el aurat; ellas, jilbab o selendang. Los no musulmanes no entran a la sala principal; pasillos y terrazas superiores sí.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "código de vestimenta",
+        "ropa modesta",
+        "aurat",
+        "jilbab",
+        "selendang",
+        "etiqueta"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "getting-there",
+      "path": "/es/temple/istiqlal-mosque/getting-there/",
+      "title": "Cómo llegar en tren y autobús: Mezquita Istiqlal — SanctaWay",
+      "meta": "Llega en KRL hasta la Stasiun Juanda y camina; TransJakarta en Halte Juanda o Halte Istiqlal. MRT y luego hacia Pasar Baru; auto por Jalan Veteran.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "KRL",
+        "Stasiun Juanda",
+        "TransJakarta",
+        "Halte Juanda",
+        "Halte Istiqlal",
+        "MRT"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "best-time",
+      "path": "/es/temple/istiqlal-mosque/best-time/",
+      "title": "Mejor momento y oración: Mezquita Istiqlal — SanctaWay",
+      "meta": "No hay un mes oficial recomendado. La oración del viernes y el Eid son los grandes eventos; el horario de Ramadán varía por año, así que revisa el aviso.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "mejor momento",
+        "oración del viernes",
+        "Eid",
+        "Ramadán",
+        "horario anual",
+        "Yakarta"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "notes",
+      "path": "/es/temple/istiqlal-mosque/notes/",
+      "title": "Notas y contactos útiles: Mezquita Istiqlal — SanctaWay",
+      "meta": "Contactos y avisos útiles. El horario de contacto de SIAPMI es 04:00–22:00, no el de visita; el turístico puede variar. SanctaWay no vende entradas.",
+      "keywords": [
+        "Mezquita Istiqlal",
+        "Masjid Istiqlal",
+        "contactos",
+        "SIAPMI",
+        "horario de contacto",
+        "avisos",
+        "entrada gratis",
+        "SanctaWay"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "overview",
+      "path": "/th/temple/istiqlal-mosque/",
+      "title": "มัสยิดอิสติกลัล (Masjid Istiqlal) กรุงจาการ์ตา — SanctaWay",
+      "meta": "มัสยิดประจำชาติของอินโดนียาในจาการ์ตากลาง ตรงข้ามมหาวิหารจาการ์ตา เปิดทุกวัน ไม่มีค่าเข้าชม เวลาท่องเที่ยวอาจต่างจากเวลาละหมาด",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "Masjid Istiqlal",
+        "มัสยิดประจำชาติอินโดนียา",
+        "จาการ์ตากลาง",
+        "มหาวิหารจาการ์ตา",
+        "เที่ยวจาการ์ตา",
+        "มัสยิดใหญ่ที่สุดในเอเชียตะวันออกเฉียงใต้"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "tour",
+      "path": "/th/temple/istiqlal-mosque/tour/",
+      "title": "เส้นทางเดินชมมัสยิดอิสติกลัล 6 จุด — SanctaWay",
+      "meta": "เดินสำรวจมัสยิดอิสติกลัลด้วยตัวเอง 6 จุด ประตูเข้า มารยาทการเข้า ระเบียงชั้นบน ประวัติการก่อตั้ง ความเชื่อมโยงกับมหาวิหาร และเวลาท่องเที่ยว",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "เส้นทางเดินชม",
+        "เที่ยวด้วยตัวเอง",
+        "6 จุด",
+        "ระเบียงชั้นบน",
+        "ประวัติการก่อตั้ง",
+        "ความเชื่อมโยงมหาวิหาร",
+        "เวลาท่องเที่ยว"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "visit",
+      "path": "/th/temple/istiqlal-mosque/visit/",
+      "title": "เวลาเปิดและค่าเข้าชมมัสยิดอิสติกลัล — SanctaWay",
+      "meta": "มัสยิดอิสติกลัลเปิดทุกวัน ยินดีต้อนรับผู้เยี่ยมชม แต่เวลาท่องเที่ยวอาจต่างจากเวลาละหมาดและงานศาสนา ไม่มีค่าเข้าชม ควรตรวจสอบในวันเดินทาง",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "เวลาเปิด",
+        "ค่าเข้าชมฟรี",
+        "ผู้เยี่ยมชม",
+        "เวลาท่องเที่ยว",
+        "เวลาละหมาด",
+        "จาการ์ตา"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "etiquette",
+      "path": "/th/temple/istiqlal-mosque/etiquette/",
+      "title": "การแต่งกายและมารยาทที่มัสยิดอิสติกลัล — SanctaWay",
+      "meta": "ถอดรองเท้า แต่งกายสุภาพปกปิดออร็อต ผู้หญิงสวมจิลบาบหรือผ้าคลุมไหล่ ผู้ที่ไม่ใช่มุสลิมไม่สามารถเข้าหอละหมาดหลักได้ แต่ระเบียงชั้นบนและระเบียงโล่งเปิดให้เยี่ยมชม",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "การแต่งกาย",
+        "มารยาทมัสยิด",
+        "ถอดรองเท้า",
+        "จิลบาบ",
+        "ผ้าคลุมไหล่",
+        "หอละหมาดหลัก",
+        "ระเบียงชั้นบน"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "getting-there",
+      "path": "/th/temple/istiqlal-mosque/getting-there/",
+      "title": "ไปมัสยิดอิสติกลัลด้วยรถไฟและรถเมล์ — SanctaWay",
+      "meta": "ด้วย KRL ลงสถานีจูอานดาแล้วเดิน หรือขึ้นรถเมล์ TransJakarta ป้ายจูอานดา/ป้ายอิสติกลัล MRT แล้วต่อไปทางปาซาร์บารู หรือขับรถผ่านถนนลาปาลุงบาเตงบารัตหรือถนนเวเทราน",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "KRL",
+        "สถานีจูอานดา",
+        "TransJakarta",
+        "ป้ายอิสติกลัล",
+        "MRT",
+        "ปาซาร์บารู",
+        "ถนนเวเทราน"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "best-time",
+      "path": "/th/temple/istiqlal-mosque/best-time/",
+      "title": "ช่วงเวลาที่เหมาะสมและการละหมาดที่มัสยิดอิสติกลัล — SanctaWay",
+      "meta": "ไม่มีประกาศเดือนที่ดีที่สุดอย่างเป็นทางการ ละหมาดหมู่วันศุกร์และอีดเป็นเหตุการณ์หลัก เวลาช่วงรอมฎอนแตกต่างตามปี ควรตรวจประกาศล่าสุด",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "ช่วงเวลาท่องเที่ยว",
+        "ละหมาดวันศุกร์",
+        "อีด",
+        "รอมฎอน",
+        "งานศาสนา",
+        "ตรวจประกาศ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "notes",
+      "path": "/th/temple/istiqlal-mosque/notes/",
+      "title": "บันทึกผู้เยี่ยมชมและช่องทางติดต่อมัสยิดอิสติกลัล — SanctaWay",
+      "meta": "ข้อมูลติดต่อและการตรวจสอบซ้ำสำหรับมัสยิดอิสติกลัล เวลาติดต่อ SIAPMI คือ 04:00–22:00 ไม่ใช่เวลาท่องเที่ยว เวลาท่องเที่ยวอาจต่างกัน SanctaWay ไม่จำหน่ายตั๋ว",
+      "keywords": [
+        "มัสยิดอิสติกลัล",
+        "ข้อมูลติดต่อ",
+        "SIAPMI",
+        "เวลาติดต่อ",
+        "เวลาท่องเที่ยว",
+        "ตรวจสอบซ้ำ",
+        "SanctaWay ไม่จำหน่ายตั๋ว"
+      ]
     }
+  ],
+  "locales": [
+    "en",
+    "ja",
+    "zh-hant",
+    "zh-hans",
+    "ko",
+    "es",
+    "th"
   ]
 }

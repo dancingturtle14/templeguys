@@ -135,3 +135,16 @@ export function uluwatuI18nPathnames() {
   }
   return out
 }
+
+/** Istiqlal Mosque locale paths, written into public/sitemap.xml. */
+export function istiqlalI18nPathnames() {
+  const locales = ['ja', 'zh-hant', 'zh-hans', 'ko', 'es', 'th']
+  const chapters = ['visit', 'etiquette', 'getting-there', 'best-time', 'notes']
+  const out = []
+  for (const locale of locales) {
+    out.push(`/${locale}/temple/istiqlal-mosque/`)
+    for (const chapter of chapters) out.push(`/${locale}/temple/istiqlal-mosque/${chapter}/`)
+    out.push(`/${locale}/temple/istiqlal-mosque/tour/`)
+  }
+  return out
+}

@@ -16,6 +16,7 @@ import {
 } from './fushimi-i18n'
 import { getMeijiShrineI18n } from './meiji-shrine-i18n'
 import { getUluwatuI18n } from './uluwatu-i18n'
+import { getIstiqlalI18n } from './istiqlal-i18n'
 
 export { LOCALES, getHtmlLang, parseLocaleFromPath, stripLocaleFromPath } from './fushimi-i18n'
 export type { Locale, TourChrome }
@@ -28,7 +29,7 @@ export function isSensoJiTemple(id: string): boolean {
 }
 
 export function isLocalizedTemple(id: string): boolean {
-  return id === 'fushimi-inari' || id === 'senso-ji' || id === 'meiji-shrine' || id === 'uluwatu'
+  return id === 'fushimi-inari' || id === 'senso-ji' || id === 'meiji-shrine' || id === 'uluwatu' || id === 'istiqlal-mosque'
 }
 
 export type SensoJiTourFrame = Omit<FushimiTourFrame, 'crossroads'> & {
@@ -162,6 +163,7 @@ export function shellChrome(locale?: Locale, templeId?: string): Record<string, 
   if (templeId === 'senso-ji') return getSensoJiI18n(locale).chrome
   if (templeId === 'meiji-shrine') return getMeijiShrineI18n(locale).chrome
   if (templeId === 'uluwatu') return getUluwatuI18n(locale).chrome
+  if (templeId === 'istiqlal-mosque') return getIstiqlalI18n(locale).chrome
   return getFushimiI18n(locale).chrome
 }
 

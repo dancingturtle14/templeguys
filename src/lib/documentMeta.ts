@@ -5,6 +5,7 @@ import { getFushimiI18n } from './fushimi-i18n'
 import { getSensoJiI18n, sensoJiChapterLabelFor } from './senso-ji-i18n'
 import { getMeijiShrineI18n, meijiChapterLabelFor } from './meiji-shrine-i18n'
 import { getUluwatuI18n, uluwatuChapterLabelFor } from './uluwatu-i18n'
+import { getIstiqlalI18n, istiqlalChapterLabelFor } from './istiqlal-i18n'
 import { getTemple, regionLabel, religionLabel } from './temples'
 import type { Locale, Route, TempleChapter } from '../types'
 import { fushimiSeoFromRoute } from './fushimi-seo'
@@ -68,6 +69,7 @@ function chapterLabel(chapter: TempleChapter, locale?: Locale, templeId?: string
     if (templeId === 'senso-ji') return sensoJiChapterLabelFor(chapter, locale)
     if (templeId === 'meiji-shrine') return meijiChapterLabelFor(chapter, locale)
     if (templeId === 'uluwatu') return uluwatuChapterLabelFor(chapter, locale)
+    if (templeId === 'istiqlal-mosque') return istiqlalChapterLabelFor(chapter, locale)
     return chapterLabelFor(chapter, locale)
   }
   return TEMPLE_CHAPTERS.find((c) => c.id === chapter)?.label ?? chapter
@@ -227,6 +229,13 @@ export function metaForRoute(route: Route): { title: string; description: string
         }
       }
       if (route.id === 'istiqlal-mosque') {
+        if (route.locale) {
+          const i18n = getIstiqlalI18n(route.locale)
+          return {
+            title: i18n.tour.documentTitle,
+            description: clip(i18n.tour.lede),
+          }
+        }
         return {
           title: `On foot · Istiqlal Mosque — ${BRAND}`,
           description: clip(
@@ -280,6 +289,17 @@ export function metaForRoute(route: Route): { title: string; description: string
           return { title: i18n.title, description: clip(i18n.meta || i18n.summary) }
         }
         const label = chapterLabel(chapter, route.locale, 'uluwatu')
+        return {
+          title: `${label} · ${i18n.h1} — ${BRAND}`,
+          description: clip(`${label}. ${i18n.meta || i18n.summary}`),
+        }
+      }
+      if (route.id === 'istiqlal-mosque' && route.locale) {
+        const i18n = getIstiqlalI18n(route.locale)
+        if (chapter === 'overview') {
+          return { title: i18n.title, description: clip(i18n.meta || i18n.summary) }
+        }
+        const label = chapterLabel(chapter, route.locale, 'istiqlal-mosque')
         return {
           title: `${label} · ${i18n.h1} — ${BRAND}`,
           description: clip(`${label}. ${i18n.meta || i18n.summary}`),

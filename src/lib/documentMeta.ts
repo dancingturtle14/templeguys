@@ -13,6 +13,7 @@ import { sensoJiSeoFromRoute } from './senso-ji-seo'
 import { meijiShrineSeoFromRoute } from './meiji-shrine-seo'
 import { uluwatuSeoFromRoute } from './uluwatu-seo'
 import { istiqlalMosqueSeoFromRoute } from './istiqlal-mosque-seo'
+import { watArunSeoFromRoute } from './wat-arun-seo'
 
 const BRAND = 'SanctaWay'
 const HOME_TITLE = 'SanctaWay — Visit guides to the world’s sacred places'
@@ -129,6 +130,15 @@ export function metaForRoute(route: Route): { title: string; description: string
       title: istiqlal.title,
       description: istiqlal.meta,
       keywords: istiqlal.keywords,
+    }
+  }
+
+  const watArun = watArunSeoFromRoute(route)
+  if (watArun) {
+    return {
+      title: watArun.title,
+      description: watArun.meta,
+      keywords: watArun.keywords,
     }
   }
 

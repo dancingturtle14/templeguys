@@ -117,7 +117,7 @@ test('canonicalUrl uses official trailing-slash URLs', () => {
 test('sitemap lists trailing-slash official URLs including live Fushimi locale pages', () => {
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const paths = sitemapPathnames(xml)
-  assert.equal(paths.length, 2326)
+  assert.equal(paths.length, 2327)
   assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
     assert.ok(path.startsWith('/'), path)

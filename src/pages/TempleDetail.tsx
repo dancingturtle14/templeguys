@@ -5,7 +5,7 @@ import { TempleChapterNav } from '../components/TempleChapterNav'
 import { TempleChapterPager } from '../components/TempleChapterPager'
 import { TempleImage } from '../components/TempleImage'
 import { TicketsCta } from '../components/TicketsCta'
-import { FushimiTourCard, MeijiShrineTourCard, SensoJiTourCard, UluwatuTourCard, IstiqlalMosqueTourCard } from './TempleTour'
+import { FushimiTourCard, MeijiShrineTourCard, SensoJiTourCard, UluwatuTourCard, IstiqlalMosqueTourCard, WatArunTourCard } from './TempleTour'
 import { chaptersFor } from '../lib/chapters'
 import { localizeFushimiTemple } from '../lib/fushimi-i18n'
 import { isLocalizedTemple, localizeSensoJiRelatedCard, localizeSensoJiTemple, shellChrome } from '../lib/senso-ji-i18n'
@@ -67,6 +67,7 @@ function OverviewChapter({ temple }: { temple: Temple }) {
       {temple.id === 'meiji-shrine' ? <MeijiShrineTourCard /> : null}
       {temple.id === 'uluwatu' ? <UluwatuTourCard /> : null}
       {temple.id === 'istiqlal-mosque' ? <IstiqlalMosqueTourCard /> : null}
+      {temple.id === 'wat-arun' ? <WatArunTourCard /> : null}
       <div className="grid gap-3 sm:grid-cols-2">
         {chapterList.filter((c) => c.id !== 'overview').map((c) => (
           <Link

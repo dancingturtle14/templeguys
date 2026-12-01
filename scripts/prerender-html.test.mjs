@@ -7,6 +7,7 @@ import {
   canonicalUrl,
   fushimiI18nPathnames,
   sensoJiI18nPathnames,
+  meijiI18nPathnames,
   pageOutputPath,
   sitemapPathnames,
 } from './prerender-html.mjs'
@@ -114,7 +115,7 @@ test('canonicalUrl uses official trailing-slash URLs', () => {
 test('sitemap lists trailing-slash official URLs including live Fushimi locale pages', () => {
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const paths = sitemapPathnames(xml)
-  assert.equal(paths.length, 2200)
+  assert.equal(paths.length, 2242)
   assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
     assert.ok(path.startsWith('/'), path)
@@ -124,15 +125,18 @@ test('sitemap lists trailing-slash official URLs including live Fushimi locale p
   assert.equal(localePaths.length, 42)
   const sensoPaths = sensoJiI18nPathnames()
   assert.equal(sensoPaths.length, 42)
+  const meijiPaths = meijiI18nPathnames()
+  assert.equal(meijiPaths.length, 42)
   const set = new Set(paths)
-  for (const path of [...localePaths, ...sensoPaths]) {
+  for (const path of [...localePaths, ...sensoPaths, ...meijiPaths]) {
     assert.ok(set.has(path), path)
   }
   const unexpected = paths.filter(
     (path) =>
       /^\/(ja|zh-hant|zh-hans|ko|es|th)\//.test(path) &&
       !path.includes('/temple/fushimi-inari/') &&
-      !path.includes('/temple/senso-ji/'),
+      !path.includes('/temple/senso-ji/') &&
+      !path.includes('/temple/meiji-shrine/'),
   )
   assert.deepEqual(unexpected, [])
 })

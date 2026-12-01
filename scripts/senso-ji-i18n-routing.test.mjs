@@ -50,7 +50,7 @@ test('routeToUrl prefixes only localized temples under a locale', () => {
     )
     assert.equal(
       routeToUrl({ name: 'temple-tour', id: 'meiji-shrine', locale }),
-      '/temple/meiji-shrine/tour/',
+      `/${locale}/temple/meiji-shrine/tour/`,
     )
   }
 })
@@ -70,6 +70,6 @@ test('Walk and chapter links inherit the current Sensō-ji locale', () => {
   assert.equal(routeToUrl(fushimi), '/ja/temple/fushimi-inari/')
 
   const meiji = inheritLocale(current, { name: 'temple', id: 'meiji-shrine', chapter: 'overview' })
-  assert.equal(meiji.locale, undefined)
-  assert.equal(routeToUrl(meiji), '/temple/meiji-shrine/')
+  assert.equal(meiji.locale, 'ja')
+  assert.equal(routeToUrl(meiji), '/ja/temple/meiji-shrine/')
 })

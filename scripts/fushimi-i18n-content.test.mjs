@@ -20,7 +20,7 @@ test('live sitemap lists official trailing-slash URLs including Fushimi locale p
   assert.equal(localePaths.length, 42)
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((match) => match[1])
-  assert.equal(locs.length, 2200)
+  assert.equal(locs.length, 2242)
   assert.equal(locs.length, new Set(locs).size)
   for (const loc of locs) {
     assert.ok(loc.startsWith('https://sanctaway.com/'), loc)
@@ -37,7 +37,8 @@ test('live sitemap lists official trailing-slash URLs including Fushimi locale p
   const unexpected = locs.filter((loc) =>
     /https:\/\/sanctaway\.com\/(ja|zh-hant|zh-hans|ko|es|th)\//.test(loc) &&
     !loc.includes('/temple/fushimi-inari/') &&
-    !loc.includes('/temple/senso-ji/'),
+    !loc.includes('/temple/senso-ji/') &&
+    !loc.includes('/temple/meiji-shrine/'),
   )
   assert.deepEqual(unexpected, [])
 })

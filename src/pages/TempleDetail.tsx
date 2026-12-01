@@ -8,7 +8,8 @@ import { TicketsCta } from '../components/TicketsCta'
 import { FushimiTourCard, MeijiShrineTourCard, SensoJiTourCard, UluwatuTourCard, IstiqlalMosqueTourCard } from './TempleTour'
 import { chaptersFor } from '../lib/chapters'
 import { localizeFushimiTemple } from '../lib/fushimi-i18n'
-import { localizeSensoJiRelatedCard, localizeSensoJiTemple, shellChrome } from '../lib/senso-ji-i18n'
+import { isLocalizedTemple, localizeSensoJiRelatedCard, localizeSensoJiTemple, shellChrome } from '../lib/senso-ji-i18n'
+import { localizeMeijiRelatedCard, localizeMeijiTemple } from '../lib/meiji-shrine-i18n'
 import { Link, useRouter } from '../lib/router'
 import { getTemple, temples } from '../lib/temples'
 import type { Temple, TempleChapter } from '../types'
@@ -42,7 +43,7 @@ function useLocaleChrome(templeId?: string) {
 
 function OverviewChapter({ temple }: { temple: Temple }) {
   const { locale, chrome } = useLocaleChrome(temple.id)
-  const chapterList = chaptersFor(temple.id === 'fushimi-inari' || temple.id === 'senso-ji' ? locale : undefined, temple.id)
+  const chapterList = chaptersFor(isLocalizedTemple(temple.id) ? locale : undefined, temple.id)
   return (
     <div className="space-y-8">
       <ChapterHeading title={chrome?.chapter_overview ?? 'Overview'} lede={temple.summary} />
@@ -53,10 +54,12 @@ function OverviewChapter({ temple }: { temple: Temple }) {
           </p>
         ))}
       </div>
-      <div>
-        <h3 className="font-display text-2xl">{chrome?.highlights ?? 'Highlights'}</h3>
-        <BulletList items={temple.overview.highlights} accent />
-      </div>
+      {temple.overview.highlights.length > 0 ? (
+        <div>
+          <h3 className="font-display text-2xl">{chrome?.highlights ?? 'Highlights'}</h3>
+          <BulletList items={temple.overview.highlights} accent />
+        </div>
+      ) : null}
       {temple.id === 'fushimi-inari' ? <FushimiTourCard /> : null}
       {temple.id === 'senso-ji' ? <SensoJiTourCard /> : null}
       {temple.id === 'meiji-shrine' ? <MeijiShrineTourCard /> : null}
@@ -202,8 +205,10 @@ export function TempleDetailPage({
       ? localizeFushimiTemple(found, locale)
       : found && locale && id === 'senso-ji'
         ? localizeSensoJiTemple(found, locale)
-        : found
-  const chapterList = chaptersFor(id === 'fushimi-inari' || id === 'senso-ji' ? locale : undefined, id)
+        : found && locale && id === 'meiji-shrine'
+          ? localizeMeijiTemple(found, locale)
+          : found
+  const chapterList = chaptersFor(isLocalizedTemple(id) ? locale : undefined, id)
   if (!temple) {
     return (
       <div className="mx-auto max-w-3xl px-4 py-20 text-center">
@@ -220,6 +225,7 @@ export function TempleDetailPage({
       const foundRelated = getTemple(rid)
       if (!foundRelated) return foundRelated
       if (locale && id === 'senso-ji') return localizeSensoJiRelatedCard(foundRelated, locale)
+      if (locale && id === 'meiji-shrine') return localizeMeijiRelatedCard(foundRelated, locale)
       return foundRelated
     })
     .filter(Boolean)

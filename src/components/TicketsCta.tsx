@@ -10,6 +10,15 @@ export function TicketsCta({ visit }: { visit: TempleVisit }) {
   const { entryType, ticketsUrl, ticketsLabel, ticketsNote } = visit
 
   if (entryType === 'free' && !ticketsUrl) {
+    if (chrome?.tickets_heading_free) {
+      return (
+        <div className="border border-line bg-paper-deep/50 p-5">
+          <p className="text-[0.65rem] font-semibold uppercase tracking-wide text-cinnabar">{chrome.tickets_kicker ?? 'Entry'}</p>
+          <p className="mt-2 font-display text-2xl text-ink">{chrome.tickets_heading_free}</p>
+          {ticketsNote ? <p className="mt-2 text-sm text-ink-soft">{ticketsNote}</p> : null}
+        </div>
+      )
+    }
     return (
       <div className="border border-line bg-paper-deep/50 p-5">
         <p className="text-[0.65rem] font-semibold uppercase tracking-wide text-cinnabar">Entry</p>

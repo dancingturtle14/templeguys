@@ -9,18 +9,19 @@ export type IstiqlalMosqueSeoPack = {
 
 const PACKS = istiqlalMosqueSeo.packs
 
-export function getIstiqlalMosqueSeo(page: string): IstiqlalMosqueSeoPack | null {
-  const pack = PACKS.find((p) => p.locale === 'en' && p.page === page)
+export function getIstiqlalMosqueSeo(locale: string | undefined, page: string): IstiqlalMosqueSeoPack | null {
+  const effectiveLocale = locale || 'en'
+  const pack = PACKS.find((p) => p.locale === effectiveLocale && p.page === page)
   if (!pack) return null
   return { title: pack.title, meta: pack.meta, keywords: pack.keywords }
 }
 
 export function istiqlalMosqueSeoFromRoute(route: Route): IstiqlalMosqueSeoPack | null {
   if (route.name === 'temple-tour' && route.id === 'istiqlal-mosque') {
-    return getIstiqlalMosqueSeo('tour')
+    return getIstiqlalMosqueSeo(route.locale, 'tour')
   }
   if (route.name === 'temple' && route.id === 'istiqlal-mosque') {
-    return getIstiqlalMosqueSeo(route.chapter ?? 'overview')
+    return getIstiqlalMosqueSeo(route.locale, route.chapter ?? 'overview')
   }
   return null
 }

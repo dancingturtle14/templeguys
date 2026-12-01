@@ -3,7 +3,15 @@
   "timezone": "Asia/Hong_Kong",
   "site": "SanctaWay",
   "attraction": "uluwatu",
-  "locale": "en",
+  "locales": [
+    "en",
+    "ja",
+    "zh-hant",
+    "zh-hans",
+    "ko",
+    "es",
+    "th"
+  ],
   "note": "English Uluwatu per-page SEO pack; drafted 2026-11-23, aligned to official sources; conflicts marked, no free admission",
   "packs": [
     {
@@ -117,6 +125,682 @@
         "temple history Uluwatu",
         "restricted inner shrine",
         "six stop walk"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "overview",
+      "path": "/ja/temple/uluwatu/",
+      "title": "ウルワツ寺院（Pura Luhur Uluwatu） — SanctaWay",
+      "meta": "ウルワツ寺院（Pura Luhur Uluwatu）はペチャトゥの約70mの崖に立つサド・カヒャン海の寺院。毎日07:00–19:00 WITA、入場は正規窓口で有料。",
+      "keywords": [
+        "ウルワツ寺院",
+        "Pura Luhur Uluwatu",
+        "バリ島",
+        "ペチャトゥ",
+        "サド・カヒャン",
+        "海の寺院",
+        "石灰岩の崖",
+        "ウルワツ"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "tour",
+      "path": "/ja/temple/uluwatu/tour/",
+      "title": "ウルワツ寺院を徒歩で巡る6スポット — SanctaWay",
+      "meta": "ウルワツ寺院は正規窓口で有料入場し、聖なる森、崖沿いの道、寺院の歴史、内部聖域、ケチャク舞台を徒歩で巡る6スポットの自己手配コースです。所要は自由。",
+      "keywords": [
+        "ウルワツ寺院",
+        "徒歩観光",
+        "6スポット",
+        "聖なる森",
+        "崖沿いの道",
+        "内部聖域",
+        "ケチャク舞台",
+        "自己手配"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "visit",
+      "path": "/ja/temple/uluwatu/visit/",
+      "title": "ウルワツ寺院の開門時間と最新入場料 — SanctaWay",
+      "meta": "ウルワツ寺院は毎日07:00–19:00 WITA。入場は正規窓口で有料、海外大人IDR 60,000・子ども40,000、国内40,000・30,000。料金は変更可能。",
+      "keywords": [
+        "ウルワツ寺院",
+        "開門時間",
+        "入場料",
+        "IDR 60000",
+        "IDR 40000",
+        "IDR 30000",
+        "正規窓口",
+        "料金変更"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "etiquette",
+      "path": "/ja/temple/uluwatu/etiquette/",
+      "title": "ウルワツ寺院の服装と入場時のマナー — SanctaWay",
+      "meta": "ウルワツ寺院では入場時にサロンとサッシュが配られます。肩と膝を覆う服装で、内部聖域の立入制限を守り、サルへの注意と崖の安全にも配慮してください。",
+      "keywords": [
+        "ウルワツ寺院",
+        "服装",
+        "サロン",
+        "サッシュ",
+        "参拝マナー",
+        "内部聖域",
+        "サル注意",
+        "崖の安全"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "getting-there",
+      "path": "/ja/temple/uluwatu/getting-there/",
+      "title": "ウルワツ寺院への車移動時間と目安 — SanctaWay",
+      "meta": "ウルワツ寺院はデンパサールから約30km。空港からは45分〜1時間、クタやスミニャクからは約45分、ウブドからは1.5〜2時間が目安です。",
+      "keywords": [
+        "ウルワツ寺院",
+        "デンパサール",
+        "空港",
+        "クタ",
+        "スミニャク",
+        "ウブド",
+        "車移動",
+        "所要時間"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "best-time",
+      "path": "/ja/temple/uluwatu/best-time/",
+      "title": "ウルワツ寺院とケチャクのベスト時間 — SanctaWay",
+      "meta": "ウルワツ寺院は毎日07:00–19:00 WITA。ケチャクはゲート16:00開場、18:00–19:00上演。鑑賞も含めるなら17:00前までに到着を。",
+      "keywords": [
+        "ウルワツ寺院",
+        "ケチャク",
+        "ケチャク上演時間",
+        "16:00開場",
+        "18:00–19:00",
+        "17:00前到着",
+        "毎日開門",
+        "07:00–19:00 WITA"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "notes",
+      "path": "/ja/temple/uluwatu/notes/",
+      "title": "ウルワツ寺院の注意点：サル、崖、現金 — SanctaWay",
+      "meta": "ウルワツ寺院では肌の露出を避け、入場時にサロンとサッシュを受け取ります。サルへの対策、崖の安全、別料金のケチャク用に現金を用意してください。",
+      "keywords": [
+        "ウルワツ寺院",
+        "注意点",
+        "サル対策",
+        "崖の安全",
+        "現金",
+        "ケチャク別料金",
+        "サロン",
+        "サッシュ"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "overview",
+      "path": "/zh-hant/temple/uluwatu/",
+      "title": "烏魯瓦圖寺（峇里）：七十公尺懸崖海神殿 — SanctaWay",
+      "meta": "烏魯瓦圖寺是峇里薩卡揚海神殿之一，位於佩卡圖約七十公尺石灰岩懸崖，主祀濕婆樓陀羅。每日 07:00–19:00（WITA）開放，門票在正門官方售票亭購買。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "峇里海神殿",
+        "佩卡圖",
+        "薩卡揚",
+        "石灰岩懸崖",
+        "濕婆樓陀羅",
+        "峇里景點"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "tour",
+      "path": "/zh-hant/temple/uluwatu/tour/",
+      "title": "烏魯瓦圖寺徒步六站：從正門到 Kecak 劇場 — SanctaWay",
+      "meta": "烏魯瓦圖寺徒步路線共六站：正門與官方售票亭、聖林、懸崖步道、寺廟歷史、禁入內殿，最後是 Kecak 劇場。全程為自助步行，不含官方導覽團。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "徒步路線",
+        "聖林",
+        "懸崖步道",
+        "Kecak 劇場",
+        "自助導覽",
+        "寺廟歷史"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "visit",
+      "path": "/zh-hant/temple/uluwatu/visit/",
+      "title": "烏魯瓦圖寺（峇里）開放時間與門票 — SanctaWay",
+      "meta": "烏魯瓦圖寺每日 07:00–19:00（WITA）開放；門票於正門售票亭付費：國際成人 IDR 60,000、兒童 40,000，國內 40,000、30,000，票價可能變動。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "開放時間",
+        "門票價格",
+        "IDR 60000",
+        "官方售票亭",
+        "WITA 時間",
+        "峇里門票"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "etiquette",
+      "path": "/zh-hant/temple/uluwatu/etiquette/",
+      "title": "烏魯瓦圖寺著裝與禮儀：紗籠與腰帶 — SanctaWay",
+      "meta": "烏魯瓦圖寺著裝要求得體，入口會隨門票提供紗籠與腰帶；請遮蓋肩膀與膝蓋，尊重禁入的內殿區域，並留意樹林與步道上的猴子，食物與隨身物品請收好。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "著裝禮儀",
+        "紗籠",
+        "腰帶",
+        "內殿限制",
+        "猴子注意",
+        "峇里寺廟禮儀"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "getting-there",
+      "path": "/zh-hant/temple/uluwatu/getting-there/",
+      "title": "烏魯瓦圖寺（峇里）交通與機場車程 — SanctaWay",
+      "meta": "烏魯瓦圖寺距登巴黎薩約 30 公里，觀光局估算：庫塔與水明漾約 45 分鐘，機場約 45 分鐘至 1 小時，烏布約 1.5 至 2 小時。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "交通方式",
+        "庫塔車程",
+        "機場接送",
+        "烏布車程",
+        "登巴黎薩",
+        "峇里自駕"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "best-time",
+      "path": "/zh-hant/temple/uluwatu/best-time/",
+      "title": "烏魯瓦圖寺最佳 Kecak 時段：17 點前入場 — SanctaWay",
+      "meta": "烏魯瓦圖寺每日 07:00–19:00（WITA）開放；Kecak 劇場 16:00 開放入場，演出 18:00–19:00，若同一天參觀並看演出，建議 17:00 前抵達寺內。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "最佳時間",
+        "Kecak 演出",
+        "18:00 演出",
+        "16:00 入場",
+        "日落時段",
+        "峇里旅遊"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "notes",
+      "path": "/zh-hant/temple/uluwatu/notes/",
+      "title": "烏魯瓦圖寺行前提醒：猴子、懸崖、現金 — SanctaWay",
+      "meta": "烏魯瓦圖寺行前提醒：著裝得體，入口可領取紗籠與腰帶；請注意猴子與懸崖步道安全，Kecak 為另行售票的付費演出，現場多為現金交易，建議備妥現金。",
+      "keywords": [
+        "烏魯瓦圖寺",
+        "行前提醒",
+        "猴子",
+        "懸崖安全",
+        "現金",
+        "Kecak 門票",
+        "峇里旅遊須知"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "overview",
+      "path": "/zh-hans/temple/uluwatu/",
+      "title": "乌鲁瓦图寺（巴厘）：70米海崖神庙 — SanctaWay",
+      "meta": "乌鲁瓦图寺是巴厘佩卡图（Pecatu）70米石灰岩海崖上的Sad Kahyangan海神庙，供奉湿婆·楼陀罗，每日07:00–19:00（WITA）开放，主入口官方售票处购票。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "Pura Luhur Uluwatu",
+        "巴厘海神庙",
+        "Sad Kahyangan",
+        "佩卡图海崖",
+        "湿婆·楼陀罗",
+        "70米海崖",
+        "WITA开放时间"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "tour",
+      "path": "/zh-hans/temple/uluwatu/tour/",
+      "title": "乌鲁瓦图寺步行六站：主入口至Kecak剧场 — SanctaWay",
+      "meta": "乌鲁瓦图寺六站自助步行路线：主入口与官方售票处、圣林、海崖小径、寺院历史、禁入内殿与Kecak圆形剧场；购票后全程步行，非官方导览团，可自行游览。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "乌鲁瓦图寺步行路线",
+        "六站自助游",
+        "圣林",
+        "海崖小径",
+        "禁入内殿",
+        "Kecak圆形剧场",
+        "非官方导览"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "visit",
+      "path": "/zh-hans/temple/uluwatu/visit/",
+      "title": "乌鲁瓦图寺（巴厘）开放时间与门票价格 — SanctaWay",
+      "meta": "乌鲁瓦图寺每日07:00–19:00（WITA）开放，官方售票处：国际成人/儿童IDR 60,000/40,000，国内成人/儿童IDR 40,000/30,000，票价可能调整。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "乌鲁瓦图寺门票",
+        "开放时间",
+        "WITA",
+        "IDR 60000",
+        "IDR 40000",
+        "国际游客票价",
+        "官方售票处"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "etiquette",
+      "path": "/zh-hans/temple/uluwatu/etiquette/",
+      "title": "乌鲁瓦图寺着装与礼仪：纱笼、腰带 — SanctaWay",
+      "meta": "乌鲁瓦图寺要求着装端庄，纱笼与腰带在入口随门票提供；请遮盖肩膀与膝盖，尊重禁入的内殿区域，不要投喂或挑逗猴子，寺院为宗教场所，请保持安静。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "乌鲁瓦图寺着装",
+        "纱笼",
+        "腰带",
+        "着装要求",
+        "禁入内殿",
+        "猴子",
+        "宗教礼仪"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "getting-there",
+      "path": "/zh-hans/temple/uluwatu/getting-there/",
+      "title": "乌鲁瓦图寺交通：库塔与机场车程 — SanctaWay",
+      "meta": "乌鲁瓦图寺距登巴萨约30公里：库塔或水明漾约45分钟，机场约45分钟至1小时，乌布约1.5–2小时；官方旅游估算，车程视路况而定。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "乌鲁瓦图寺交通",
+        "登巴萨30公里",
+        "库塔车程",
+        "水明漾",
+        "机场45分钟",
+        "乌布1.5小时",
+        "官方车程估算"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "best-time",
+      "path": "/zh-hans/temple/uluwatu/best-time/",
+      "title": "乌鲁瓦图寺看Kecak：17:00前抵达 — SanctaWay",
+      "meta": "乌鲁瓦图寺每日07:00–19:00（WITA）开放；Kecak为单独售票演出，16:00开闸，18:00–19:00上演，若同时观看建议17:00前抵达寺院。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "Kecak演出时间",
+        "16:00开闸",
+        "18:00–19:00",
+        "17:00前抵达",
+        "最佳观赏时间",
+        "单独售票",
+        "现金支付"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "notes",
+      "path": "/zh-hans/temple/uluwatu/notes/",
+      "title": "乌鲁瓦图寺注意事项：猴子、海崖、现金 — SanctaWay",
+      "meta": "乌鲁瓦图寺提示：着装端庄，入口提供纱笼与腰带；注意猴子与海崖安全，勿靠近护栏边缘；Kecak需单独购票且多为现金，Labuan Sait另需门票。",
+      "keywords": [
+        "乌鲁瓦图寺",
+        "注意事项",
+        "猴子",
+        "海崖安全",
+        "现金",
+        "Kecak门票",
+        "Labuan Sait",
+        "着装端庄"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "overview",
+      "path": "/ko/temple/uluwatu/",
+      "title": "울루와투 사원, 발리 절벽의 해상 사원 — SanctaWay",
+      "meta": "울루와투 사원은 발리 페카투의 70m 절벽에 자리한 Sad Kahyangan 해상 사원입니다. 07:00–19:00 WITA 운영, 입장료는 매표소에서 받습니다.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "발리 해상 사원",
+        "페카투",
+        "Sad Kahyangan",
+        "절벽 사원",
+        "울루와투"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "tour",
+      "path": "/ko/temple/uluwatu/tour/",
+      "title": "울루와투 사원 도보 6곳 코스 — SanctaWay",
+      "meta": "울루와투 사원은 정문과 매표소, 신성한 숲, 절벽 길, 사원 역사, 제한된 내부 성역, 케착 원형극장까지 도보로 둘러보는 6곳 코스입니다.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "도보 코스",
+        "신성한 숲",
+        "절벽 길",
+        "케착 원형극장",
+        "6곳 코스"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "visit",
+      "path": "/ko/temple/uluwatu/visit/",
+      "title": "울루와투 사원 운영 시간과 입장료 — SanctaWay",
+      "meta": "울루와투 사원은 매일 07:00–19:00 WITA에 운영합니다. 입장료는 공식 매표소에서 받으며 외국인 성인 IDR 60,000, 아동 40,000입니다.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "운영 시간",
+        "입장료",
+        "WITA",
+        "IDR 60000",
+        "IDR 40000"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "etiquette",
+      "path": "/ko/temple/uluwatu/etiquette/",
+      "title": "울루와투 사원 복장과 사롱·샤시 — SanctaWay",
+      "meta": "울루와투 사원에서는 사롱과 샤시가 필요하며 입구에서 제공합니다. 어깨와 무릎을 가리고 제한된 내부 성역을 존중하며 원숭이를 조심하세요.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "사롱",
+        "샤시",
+        "복장",
+        "성역",
+        "원숭이"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "getting-there",
+      "path": "/ko/temple/uluwatu/getting-there/",
+      "title": "울루와투 사원 공항·쿠타 이동 시간 — SanctaWay",
+      "meta": "울루와투 사원은 덴파사르에서 약 30km 떨어져 있습니다. 쿠타·세미냑에서 약 45분, 공항에서 45분~1시간, 우붓에서 1.5~2시간 걸립니다.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "덴파사르",
+        "쿠타",
+        "세미냑",
+        "공항",
+        "우붓"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "best-time",
+      "path": "/ko/temple/uluwatu/best-time/",
+      "title": "울루와투 사원 케착 관람, 17시 전 도착 — SanctaWay",
+      "meta": "울루와투 사원은 매일 07:00–19:00 WITA에 운영합니다. 케착은 오후 4시 입장, 18:00–19:00 공연이며 케착을 보려면 17시 전에 도착하세요.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "케착",
+        "17시 전 도착",
+        "공연 시간",
+        "WITA",
+        "운영 시간"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "notes",
+      "path": "/ko/temple/uluwatu/notes/",
+      "title": "울루와투 사원 유의사항: 원숭이·절벽·현금 — SanctaWay",
+      "meta": "울루와투 사원 방문 전 단정한 복장과 사롱·샤시, 원숭이 주의, 절벽 안전, 별도 티켓 케착을 위한 현금을 충분히 준비하세요.",
+      "keywords": [
+        "울루와투 사원",
+        "Pura Luhur Uluwatu",
+        "원숭이",
+        "절벽 안전",
+        "현금",
+        "케착",
+        "사롱"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "overview",
+      "path": "/es/temple/uluwatu/",
+      "title": "Templo de Uluwatu, Bali: santuario marino — SanctaWay",
+      "meta": "Pura Luhur Uluwatu es un templo marino Sad Kahyangan sobre un acantilado de 70 m en Pecatu, Bali. Abre a diario de 07:00 a 19:00 WITA; entrada de pago.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "Pura Luhur Uluwatu",
+        "templo marino Bali",
+        "acantilado Pecatu",
+        "Sad Kahyangan",
+        "qué ver en Uluwatu"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "tour",
+      "path": "/es/temple/uluwatu/tour/",
+      "title": "Templo de Uluwatu a pie: seis paradas al Kecak — SanctaWay",
+      "meta": "Recorrido a pie por el Templo de Uluwatu: puerta y taquilla, selva sagrada, acantilados, historia del templo, santuario restringido y anfiteatro del Kecak.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "Pura Luhur Uluwatu",
+        "recorrido a pie Uluwatu",
+        "selva sagrada Uluwatu",
+        "anfiteatro Kecak",
+        "qué ver en Uluwatu"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "visit",
+      "path": "/es/temple/uluwatu/visit/",
+      "title": "Templo de Uluwatu: horarios y tarifas en IDR — SanctaWay",
+      "meta": "El Templo de Uluwatu abre a diario de 07:00 a 19:00 WITA. Entrada de pago en la taquilla oficial: adulto IDR 60.000, niño 40.000; tarifas sujetas a cambios.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "horario Templo de Uluwatu",
+        "entrada Templo de Uluwatu",
+        "tarifas IDR 60000",
+        "Pura Luhur Uluwatu horario",
+        "taquilla oficial Uluwatu"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "etiquette",
+      "path": "/es/temple/uluwatu/etiquette/",
+      "title": "Qué llevar al Templo de Uluwatu: sarong y faja — SanctaWay",
+      "meta": "En el Templo de Uluwatu el sarong y la faja son obligatorios y se prestan en la entrada. Cubre hombros y rodillas, respeta el interior restringido y vigila los monos.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "sarong y faja Uluwatu",
+        "código de vestimenta templo Bali",
+        "Pura Luhur Uluwatu",
+        "monos Uluwatu",
+        "respeto en templos de Bali"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "getting-there",
+      "path": "/es/temple/uluwatu/getting-there/",
+      "title": "Templo de Uluwatu: tiempos de coche desde Kuta — SanctaWay",
+      "meta": "El Templo de Uluwatu está a unos 30 km de Denpasar: 45 minutos desde Kuta o Seminyak, de 45 minutos a una hora del aeropuerto y 1,5–2 horas desde Ubud.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "cómo llegar a Uluwatu",
+        "Uluwatu desde Kuta",
+        "Uluwatu desde el aeropuerto",
+        "Pura Luhur Uluwatu",
+        "distancia Denpasar Uluwatu"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "best-time",
+      "path": "/es/temple/uluwatu/best-time/",
+      "title": "Templo de Uluwatu: mejor hora para el Kecak — SanctaWay",
+      "meta": "El Templo de Uluwatu abre a diario de 07:00 a 19:00 WITA. Para el Kecak, la taquilla abre a las 16:00 y la función va de 18:00 a 19:00; llega antes de las 17:00.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "mejor hora Uluwatu",
+        "Kecak Uluwatu horario",
+        "Pura Luhur Uluwatu",
+        "atardecer en Uluwatu",
+        "Kecak 18:00"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "notes",
+      "path": "/es/temple/uluwatu/notes/",
+      "title": "Templo de Uluwatu: monos, acantilados y efectivo — SanctaWay",
+      "meta": "Antes de ir al Templo de Uluwatu: ropa recatada, sarong y faja en la entrada, cuidado con monos y acantilados, y efectivo para el Kecak, que se paga aparte.",
+      "keywords": [
+        "Templo de Uluwatu",
+        "consejos Uluwatu",
+        "monos Uluwatu precauciones",
+        "efectivo Kecak Uluwatu",
+        "Pura Luhur Uluwatu",
+        "seguridad acantilado Uluwatu"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "overview",
+      "path": "/th/temple/uluwatu/",
+      "title": "ปูรา ลูฮูร์ อุลูวาตู ปูราริมทะเลบนหน้าผา บาหลี — SanctaWay",
+      "meta": "ปูรา ลูฮูร์ อุลูวาตู เป็นปูราทะเลในกลุ่มสามเกหก (Sad Kahyangan) บนหน้าผาหินปูนสูงราว 70 เมตร ที่เปฏาตู เขตคุตะใต้ เปิดทุกวัน 07:00–19:00 WITA มีค่าเข้าชมที่ซุ้งทางการหน้าประตูหลัก",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "วัดอุลูวาตู",
+        "ปูราบาหลี",
+        "หน้าผาหินปูน",
+        "เปฏาตู",
+        "คุตะใต้",
+        "สามเกหก",
+        "ค่าเข้าชม"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "tour",
+      "path": "/th/temple/uluwatu/tour/",
+      "title": "เดินชมปูรา ลูฮูร์ อุลูวาตู 6 จุด ถึงลานเคชัก — SanctaWay",
+      "meta": "เส้นทางเดินชมปูรา ลูฮูร์ อุลูวาตู 6 จุด: ประตูหลักและซุ้งขายตั๋วทางการ ป่าศักดิ์สิทธิ์ ทางเดินริมหน้าผา ประวัติของปูรา ส่วนพระวิหารภายในที่จำกัด และลานเคชัก",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "เดินชมวัดอุลูวาตู",
+        "เส้นทางเดิน 6 จุด",
+        "ป่าศักดิ์สิทธิ์",
+        "ทางเดินริมหน้าผา",
+        "ลานเคชัก",
+        "ประวัติปูรา"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "visit",
+      "path": "/th/temple/uluwatu/visit/",
+      "title": "เวลาเปิดและค่าเข้าปูรา ลูฮูร์ อุลูวาตู — SanctaWay",
+      "meta": "ปูรา ลูฮูร์ อุลูวาตู เปิดทุกวัน 07:00–19:00 WITA ค่าเข้าที่ซุ้งทางการ ต่างชาติผู้ใหญ่/เด็ก IDR 60,000/40,000 คนอินโดนีเซีย 40,000/30,000 ค่าเข้าอาจเปลี่ยนแปลงได้",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "เวลาเปิดวัดอุลูวาตู",
+        "ค่าเข้าชม IDR 60000",
+        "ค่าเข้าเด็ก IDR 40000",
+        "ซุ้งขายตั๋วทางการ",
+        "07:00–19:00 WITA"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "etiquette",
+      "path": "/th/temple/uluwatu/etiquette/",
+      "title": "การแต่งกายและมารยาทที่ปูรา ลูฮูร์ อุลูวาตู — SanctaWay",
+      "meta": "ผ้าโสร่งและผ้าคาดเอวจำเป็นที่ปูรา ลูฮูร์ อุลูวาตู และมีให้ยืมที่ทางเข้าพร้อมตั๋ว ควรปิดไหล่และเข่า เคารพส่วนพระวิหารภายในที่จำกัด และระวังลิง",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "ผ้าโสร่ง",
+        "ผ้าคาดเอว",
+        "การแต่งกายเข้าวัด",
+        "มารยาทที่ปูรา",
+        "ระวังลิง",
+        "พื้นที่จำกัด"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "getting-there",
+      "path": "/th/temple/uluwatu/getting-there/",
+      "title": "ปูรา ลูฮูร์ อุลูวาตู ระยะทางและเวลาเดินทางจากคุตะ — SanctaWay",
+      "meta": "ปูรา ลูฮูร์ อุลูวาตู ห่างจากดンパาซาราว 30 กิโลเมตร จากคุตะหรือเซมินיאราว 45 นาที จากสนามบิน 45 นาที–1 ชั่วโมง และจากอุบัด 1.5–2 ชั่วโมง",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "เดินทางจากคุตะ",
+        "ระยะทางดンパาซา",
+        "จากสนามบินบาหลี",
+        "จากอุบัด",
+        "เวลาเดินทาง 45 นาที"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "best-time",
+      "path": "/th/temple/uluwatu/best-time/",
+      "title": "ช่วงเวลาดีที่สุดสำหรับเคชักที่ปูรา ลูฮูร์ อุลูวาตู — SanctaWay",
+      "meta": "ปูรา ลูฮูร์ อุลูวาตู เปิดทุกวัน 07:00–19:00 WITA สำหรับการแสดงเคชัก ประตูเปิด 16:00 การแสดง 18:00–19:00 ควรไปถึงปูราก่อน 17:00",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "เคชัก",
+        "การแสดงเคชัก 18:00",
+        "ประตูเปิด 16:00",
+        "ไปถึงก่อน 17:00",
+        "เวลาเปิด 07:00–19:00 WITA"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "notes",
+      "path": "/th/temple/uluwatu/notes/",
+      "title": "ก่อนไปปูรา ลูฮูร์ อุลูวาตู ลิง หน้าผา และเงินสด — SanctaWay",
+      "meta": "หมายเหตุก่อนไปปูรา ลูฮูร์ อุลูวาตู: แต่งกายสุภาพ ผ้าโสร่งและผ้าคาดเอวที่ทางเข้า ระวังลิง ความปลอดภัยริมหน้าผา และเตรียมเงินสดสำหรับเคชักที่ต้องซื้อตั๋วแยก",
+      "keywords": [
+        "ปูรา ลูฮูร์ อุลูวาตู",
+        "ข้อควรรู้ก่อนไป",
+        "ระวังลิง",
+        "ความปลอดภัยริมหน้าผา",
+        "เงินสดสำหรับเคชัก",
+        "ตั๋วแยกเคชัก"
       ]
     }
   ]

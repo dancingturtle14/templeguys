@@ -6,10 +6,10 @@
   "summary": "独立清真寺坐落于雅加达中部，地址为 Jalan Taman Wijaya Kusuma，位于 Pasar Baru、Sawah Besar 一带，邮编 10710，紧邻 Merdeka Square 与 Lapangan Banteng，正对 Jakarta Cathedral。它是印度尼西亚的国家清真寺，印尼官方旅游（Indonesia Travel）称其为东南亚规模最大的清真寺。寺名源自阿拉伯语，意为“独立”（Independence）。",
   "shortName": "独立清真寺",
   "quickFacts": {
-    "founded": "1961 年 8 月 24 日由总统 Soekarno 奠基，1978 年 2 月 22 日由总统 Soeharto 落成；英文目的地页面把 1978 年开放归于 Soekarno，此处并存不调和。",
-    "patron": "印度尼西亚国家清真寺；Istiqlal 意为“独立”。",
-    "unesco": "并非世界遗产名录。",
-    "typicalVisit": "官方未公布时长数字。"
+    "founded": "有两个日期撑起这座建筑。1961 年 8 月 24 日，总统 Soekarno 为清真寺奠基。1978 年 2 月 22 日，总统 Soeharto 为清真寺主持落成典礼。印尼官方旅游的一个较早英文页面却把 1978 年 2 月 22 日的公众开放归功于总统 Soekarno。SanctaWay 采用朝觐（pilgrimage）页面所记、由总统 Soeharto 主持落成的一说，并如实记录这一分歧，而不擅自调和。",
+    "patron": "国家清真寺，印尼官方旅游（Indonesia Travel）称其为东南亚规模最大的清真寺",
+    "unesco": "—",
+    "typicalVisit": "官方未公布参观时长数字。请宽松安排，把在寺内的时间视为可弹性调整，而非按表进行。"
   },
   "overview": {
     "body": [
@@ -94,7 +94,7 @@
     "mapsCta": "在 Google Maps 中打开步行路线",
     "routeLabel": "路线",
     "endCopy": "这六站——点名的入口、入门礼仪、上层走廊、历史、通往 Jakarta Cathedral 的隧道连接，以及访客庭院——构成一条穿越允许访客区域的完整路线。清真寺不收门票，但团体参观可通过清真寺官网登记。",
-    "walkCardTitle": "→ 步行，逐站 →",
+    "walkCardTitle": "步行，逐站 →",
     "walkCardLede": "从正门沿上层走廊直到内庭院，共六站。清真寺不收门票，但团体参观可通过清真寺官网登记。",
     "endHeading": "散步到此",
     "walkKicker": "徒步",
@@ -711,10 +711,10 @@
     "next_chapter_kicker": "下一章",
     "arrow_suffix": "→",
     "qf_heading": "速览",
-    "qf_founded": "建寺：1961 年 8 月 24 日由总统 Soekarno 奠基，1978 年 2 月 22 日由总统 Soeharto 落成；英文目的地页面把 1978 年开放归于 Soekarno，此处并存不调和。",
-    "qf_visit_length": "参观时长：官方未公布时长数字。",
-    "qf_unesco": "UNESCO：并非世界遗产名录。",
-    "qf_patron": "主保/年代：印度尼西亚国家清真寺；Istiqlal 意为“独立”。",
+    "qf_founded": "创建",
+    "qf_visit_length": "参观时长",
+    "qf_unesco": "联合国教科文组织",
+    "qf_patron": "主体／年代",
     "highlights": "亮点",
     "tickets_kicker": "入场",
     "tickets_heading_free": "免费入场",
@@ -723,7 +723,7 @@
     "tickets_helper": "打开我们核实过的官方登记页面；信息可能变动，请以该页面为准。",
     "tickets_note": "进入清真寺不收门票。清真寺官网与 turis.istiqlal.or.id 是登记与访客信息渠道，不是售票处。请在礼拜、周五主麻、斋月与开斋节前后重新核实时间。SanctaWay 不售票。",
     "walk_kicker": "徒步",
-    "walk_card_title": "→ 步行，逐站 →",
+    "walk_card_title": "步行，逐站 →",
     "walk_card_lede": "从正门沿上层走廊直到内庭院，共六站。清真寺不收门票，但团体参观可通过清真寺官网登记。",
     "related_places": "相关地点",
     "explore_all": "查看全部 →",

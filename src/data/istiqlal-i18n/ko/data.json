@@ -6,10 +6,10 @@
   "summary": "이스티클랄 모스크는 자카르타 한가운데, Pasar Baru의 Sawah Besar 구역 Jalan Taman Wijaya Kusuma에 서 있습니다. 옆으로는 Merdeka Square와 Lapangan Banteng이 펼쳐지고, 정면으로는 Jakarta Cathedral이 마주 보고 있습니다. 인도네시아의 국립 모스크이며, 인도네시아 공식 관광 안내(Indonesia Travel)는 이곳을 동남아시아에서 가장 큰 모스크로 소개합니다. 이름은 아랍어에서 왔고 뜻은 \"Independence\", 곧 독립입니다.",
   "shortName": "이스티클랄 모스크",
   "quickFacts": {
-    "founded": "대통령 Soekarno가 1961년 8월 24일 첫돌, 대통령 Soeharto가 1978년 2월 22일 개원. 영어 안내 페이지의 어긋남은 본문에 표시.",
-    "patron": "인도네시아의 국립 모스크. Istiqlal은 \"Independence\"를 뜻함.",
+    "founded": "건물의 두 날짜가 이 자리를 붙듭니다. 1961년 8월 24일 대통령 Soekarno가 첫돌을 놓았습니다. 1978년 2월 22일 대통령 Soeharto가 모스크의 개원을 선언했습니다. 다만 인도네시아 관광청의 영어 안내 페이지 가운데 하나는 1978년 2월 22일의 공개 개원을 대통령 Soekarno의 업적으로 적고 있습니다. SanctaWay는 성지 안내 페이지에 실린 대로 대통령 Soeharto의 개원을 우선하며, 두 서술이 어긋난다는 사실을 그대로 기록하고 임의로 봉합하지 않습니다.",
+    "patron": "국립 모스크이며, 인도네시아 공식 관광 안내(Indonesia Travel)는 이곳을 동남아시아에서 가장 큰 모스크로 소개합니다",
     "unesco": "—",
-    "typicalVisit": "공식 자료에 공표된 관람 소요 시간은 없음."
+    "typicalVisit": "공식적으로 공표된 관람 소요 시간은 없습니다. 일정은 느슨하게 잡고, 현장에서 보내는 시간을 정해진 표가 아니라 유연한 것으로 두십시오."
   },
   "overview": {
     "body": [
@@ -687,10 +687,10 @@
     "next_chapter_kicker": "다음",
     "arrow_suffix": "→",
     "qf_heading": "간단한 정보",
-    "qf_founded": "세움: 대통령 Soekarno가 1961년 8월 24일 첫돌, 대통령 Soeharto가 1978년 2월 22일 개원. 영어 안내 페이지의 어긋남은 본문에 표시.",
-    "qf_visit_length": "관람 시간: 공식 자료에 공표된 관람 소요 시간은 없음.",
-    "qf_unesco": "UNESCO: 세계유산 등재가 아님.",
-    "qf_patron": "성격: 인도네시아의 국립 모스크. Istiqlal은 \"Independence\"를 뜻함.",
+    "qf_founded": "설립",
+    "qf_visit_length": "관람 시간",
+    "qf_unesco": "UNESCO",
+    "qf_patron": "성격·시대",
     "highlights": "볼거리",
     "tickets_kicker": "입장",
     "tickets_heading_free": "무료 입장",

@@ -6,10 +6,10 @@
   "summary": "meta: ジャカルタの国立モスク、イスティクラル・モスク（Masjid Istiqlal）の訪問案内。入場は公式に無料、見学できるのは上層の回廊とテラス。行き方、服装、礼拝の時間帯、6か所を巡る徒歩ルートをまとめました。",
   "shortName": "イスティクラル・モスク",
   "quickFacts": {
-    "founded": "1961年8月24日に大統領Soekarnoが定礎、1978年2月22日に大統領Soehartoが落成。英語版は1978年の公開をSoekarnoに帰すため併記。",
-    "patron": "インドネシアの国立モスク。Istiqlalは「独立」を意味します。",
-    "unesco": "世界遺産の指定はありません。",
-    "typicalVisit": "公式に所要時間の公表はありません。"
+    "founded": "この建物を支える二つの日付があります。1961年8月24日、大統領Soekarnoが定礎（first stone）を行いました。1978年2月22日、大統領Soehartoがモスクの落成を宣言しました。ただしインドネシア政府観光の英語版ページは、1978年2月22日の一般公開を大統領Soekarnoによるものと記しています。SanctaWayは巡礼（pilgrimage）ページが伝えるSoeharto大統領による落成を優先し、この食い違いは解釈を加えずに記録します。",
+    "patron": "国立モスクであり、インドネシア政府観光（Indonesia Travel）は「東南アジア最大のモスク」と紹介しています",
+    "unesco": "—",
+    "typicalVisit": "公式に推奨された所要時間は公表されていません。大まかに計画を立て、現地での滞在時間は予定としてではなく、柔軟なものと考えてください。"
   },
   "overview": {
     "body": [
@@ -693,10 +693,10 @@
     "next_chapter_kicker": "次へ",
     "arrow_suffix": "→",
     "qf_heading": "基本情報",
-    "qf_founded": "創建：1961年8月24日に大統領Soekarnoが定礎、1978年2月22日に大統領Soehartoが落成。英語版は1978年の公開をSoekarnoに帰すため併記。",
-    "qf_visit_length": "所要時間：公式に所要時間の公表はありません。",
-    "qf_unesco": "UNESCO：世界遺産の指定はありません。",
-    "qf_patron": "位置づけ・時代：インドネシアの国立モスク。Istiqlalは「独立」を意味します。",
+    "qf_founded": "創建",
+    "qf_visit_length": "所要時間",
+    "qf_unesco": "UNESCO",
+    "qf_patron": "位置づけ・時代",
     "highlights": "ハイライト",
     "tickets_kicker": "入場",
     "tickets_heading_free": "入場無料",

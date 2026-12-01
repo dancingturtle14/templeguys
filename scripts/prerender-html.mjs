@@ -122,3 +122,16 @@ export function meijiI18nPathnames() {
   }
   return out
 }
+
+/** Uluwatu locale paths, written into public/sitemap.xml. */
+export function uluwatuI18nPathnames() {
+  const locales = ['ja', 'zh-hant', 'zh-hans', 'ko', 'es', 'th']
+  const chapters = ['visit', 'etiquette', 'getting-there', 'best-time', 'notes']
+  const out = []
+  for (const locale of locales) {
+    out.push(`/${locale}/temple/uluwatu/`)
+    for (const chapter of chapters) out.push(`/${locale}/temple/uluwatu/${chapter}/`)
+    out.push(`/${locale}/temple/uluwatu/tour/`)
+  }
+  return out
+}

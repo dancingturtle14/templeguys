@@ -2,6 +2,7 @@ import type { Locale, TempleChapter } from '../types'
 import { chapterLabelFor } from './fushimi-i18n'
 import { sensoJiChapterLabelFor } from './senso-ji-i18n'
 import { meijiChapterLabelFor } from './meiji-shrine-i18n'
+import { uluwatuChapterLabelFor } from './uluwatu-i18n'
 
 export const TEMPLE_CHAPTERS: {
   id: TempleChapter
@@ -24,7 +25,9 @@ export function chaptersFor(locale?: Locale, templeId?: string) {
         ? sensoJiChapterLabelFor(c.id, locale)
         : templeId === 'meiji-shrine'
           ? meijiChapterLabelFor(c.id, locale)
-          : chapterLabelFor(c.id, locale)
+          : templeId === 'uluwatu'
+            ? uluwatuChapterLabelFor(c.id, locale)
+            : chapterLabelFor(c.id, locale)
     return { ...c, label, short: label }
   })
 }

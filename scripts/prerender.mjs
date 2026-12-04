@@ -26,6 +26,39 @@ if (!template.includes('GTM-TF6HFGXT')) {
 const sitemap = readFileSync(join(root, 'public', 'sitemap.xml'), 'utf8')
 const paths = [...new Set([...sitemapPathnames(sitemap), ...fushimiI18nPathnames(), ...sensoJiI18nPathnames(), ...meijiI18nPathnames(), ...uluwatuI18nPathnames(), ...istiqlalI18nPathnames()])]
 
+const temples = JSON.parse(readFileSync(join(root, 'src', 'data', 'temples.json'), 'utf8'))
+const heroById = new Map(temples.filter((temple) => temple.heroImage).map((temple) => [temple.id, temple.heroImage]))
+
+/** Preload the hero image of a temple page so it starts before the JS parses. */
+function heroPreload(pathname) {
+  const appPath = pathname.replace(/^\/(?:ja|zh-hant|zh-hans|ko|es|th)(?=\/)/, '')
+  const match = appPath.match(/^\/temple\/([^/]+)(?:\/|$)/)
+  if (!match) return undefined
+  const src = heroById.get(match[1])
+  if (!src) return undefined
+  if (/^https?:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\//.test(src)) {
+    const at = (width, ext = '') => src.replace(/\/\d+px-/, `/${width}px-`) + ext
+    const widths = [960, 1280, 1920]
+    return {
+      href: at(1280),
+      srcSet: widths.map((w) => `${at(w, '.webp')} ${w}w`).join(', '),
+      sizes: '100vw',
+    }
+  }
+  if (src.includes('images.unsplash.com')) {
+    const at = (width) => {
+      const url = new URL(src)
+      url.searchParams.set('w', String(width))
+      url.searchParams.set('fm', 'webp')
+      url.searchParams.set('q', '72')
+      return url.toString()
+    }
+    const widths = [640, 1280, 1920]
+    return { href: at(1280), srcSet: widths.map((w) => `${at(w)} ${w}w`).join(', '), sizes: '100vw' }
+  }
+  return undefined
+}
+
 const entryName = readdirSync(ssrDir).find((name) => /^entry-server\.(js|mjs)$/.test(name))
 if (!entryName) {
   console.error(`SSR bundle missing in ${ssrDir}`)
@@ -43,6 +76,7 @@ for (const pathname of paths) {
     keywords: rendered.keywords,
     canonical: canonicalUrl(pathname),
     lang: rendered.lang,
+    preloadImage: heroPreload(pathname),
   })
   const outFile = pageOutputPath(dist, pathname)
   mkdirSync(dirname(outFile), { recursive: true })

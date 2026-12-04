@@ -1,5 +1,6 @@
 import { createContext, memo, useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { TempleImage } from './TempleImage'
+import { imageVariants } from '../lib/imageVariants'
 import { Link } from '../lib/router'
 import {
   FUSHIMI_INARI_TOUR,
@@ -702,7 +703,21 @@ export function TourWalk(props?: Partial<TourWalkProps>) {
       >
         {photo ? (
           <>
-            <img src={photo.src} alt={photo.alt} className="max-h-[75dvh] w-full object-contain" />
+            <picture>
+              {imageVariants(photo.src, 'card').webpSrcSet && (
+                <source
+                  type="image/webp"
+                  srcSet={imageVariants(photo.src, 'card').webpSrcSet}
+                  sizes="(min-width: 896px) 896px, 100vw"
+                />
+              )}
+              <img
+                src={imageVariants(photo.src, 'card').src}
+                srcSet={imageVariants(photo.src, 'card').srcSet}
+                alt={photo.alt}
+                className="max-h-[75dvh] w-full object-contain"
+              />
+            </picture>
             <p className="mt-2 text-xs text-ink-muted">
               {photo.caption} {chrome.photoPrefix} {photo.credit}
             </p>

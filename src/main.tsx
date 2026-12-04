@@ -1,21 +1,28 @@
-import { StrictMode } from 'react'
-import { createRoot, hydrateRoot } from 'react-dom/client'
-import App from './App'
-import { RouterProvider } from './lib/router'
+/**
+ * Keep the prerendered HTML on the critical path: defer the React bundle until
+ * after `load` + idle time, and boot immediately on the first interaction.
+ */
 import './index.css'
 
-const rootEl = document.getElementById('root')
-if (!rootEl) throw new Error('missing #root')
+let started = false
 
-const app = (
-  <StrictMode>
-    <RouterProvider>
-      <App />
-    </RouterProvider>
-  </StrictMode>
-)
+function start() {
+  if (started) return
+  started = true
+  void import('./boot').then((mod) => mod.start())
+}
 
-// Prerendered routes already contain the visit guide. Unknown URLs use the
-// empty SPA shell in 404.html and mount from scratch.
-if (rootEl.childElementCount > 0) hydrateRoot(rootEl, app)
-else createRoot(rootEl).render(app)
+function schedule() {
+  const idle = (window as Window & {
+    requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number
+  }).requestIdleCallback
+  if (typeof idle === 'function') idle(start, { timeout: 1500 })
+  else window.setTimeout(start, 400)
+}
+
+if (document.readyState === 'complete') schedule()
+else window.addEventListener('load', schedule, { once: true })
+
+for (const event of ['pointerdown', 'keydown', 'touchstart', 'focusin'] as const) {
+  window.addEventListener(event, start, { once: true, passive: true, capture: true })
+}

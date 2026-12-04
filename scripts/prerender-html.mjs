@@ -35,11 +35,37 @@ export function pageOutputPath(distDir, pathname) {
 
 const ROOT = '<div id="root"></div>'
 
+/** Temples that ship the six-locale cluster plus the English default. */
+export const LOCALIZED_TEMPLES = ['fushimi-inari', 'senso-ji', 'meiji-shrine', 'istiqlal-mosque', 'uluwatu']
+export const LOCALIZED_LANGS = ['ja', 'zh-hant', 'zh-hans', 'ko', 'es', 'th']
+
+/**
+ * hreflang cluster for a temple path. Returns null for pages without locale
+ * translations, so those pages get no alternates.
+ */
+export function hreflangAlternates(pathname) {
+  const clean = `/${pathname.split('?')[0].replace(/^\/+/, '').replace(/\/+$/, '')}/`
+  const match = clean.match(/^\/(?:(?:ja|zh-hant|zh-hans|ko|es|th)\/)?temple\/([^/]+)(?:\/([^/]+))?\/$/)
+  if (!match) return null
+  const [, slug, chapter] = match
+  if (!LOCALIZED_TEMPLES.includes(slug)) return null
+  const suffix = chapter ? `/${chapter}` : ''
+  const en = `${SITE}/temple/${slug}${suffix}/`
+  return [
+    { hreflang: 'en', href: en },
+    ...LOCALIZED_LANGS.map((lang) => ({
+      hreflang: lang,
+      href: `${SITE}/${lang}/temple/${slug}${suffix}/`,
+    })),
+    { hreflang: 'x-default', href: en },
+  ]
+}
+
 /**
  * Fill the Vite SPA shell with prerendered content.
  * Leaves GTM, stylesheet, and module script untouched.
  */
-export function applyShell(template, { html, title, description, canonical, lang = 'en', keywords }) {
+export function applyShell(template, { html, title, description, canonical, lang = 'en', keywords, preloadImage }) {
   if (!template.includes(ROOT)) {
     throw new Error('SPA shell is missing <div id="root"></div>')
   }
@@ -59,6 +85,19 @@ export function applyShell(template, { html, title, description, canonical, lang
   ]
   if (Array.isArray(keywords) && keywords.length > 0) {
     headExtras.push(`<meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`)
+  }
+  const alternates = hreflangAlternates(canonical.replace(SITE, ''))
+  if (alternates) {
+    for (const { hreflang, href } of alternates) {
+      headExtras.push(`<link rel="alternate" hreflang="${hreflang}" href="${escapeHtml(href)}" />`)
+    }
+  }
+  if (preloadImage?.href) {
+    const attrs = [`href="${escapeHtml(preloadImage.href)}"`, 'as="image"']
+    if (preloadImage.srcSet) attrs.push(`imagesrcset="${escapeHtml(preloadImage.srcSet)}"`)
+    if (preloadImage.sizes) attrs.push(`imagesizes="${escapeHtml(preloadImage.sizes)}"`)
+    attrs.push('fetchpriority="high"')
+    headExtras.push(`<link rel="preload" ${attrs.join(' ')} />`)
   }
   const headExtraBlock = headExtras.join('\n    ')
 

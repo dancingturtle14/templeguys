@@ -10,6 +10,7 @@ import {
   meijiI18nPathnames,
   uluwatuI18nPathnames,
   istiqlalI18nPathnames,
+  watArunI18nPathnames,
   pageOutputPath,
   sitemapPathnames,
 } from './prerender-html.mjs'
@@ -117,7 +118,7 @@ test('canonicalUrl uses official trailing-slash URLs', () => {
 test('sitemap lists trailing-slash official URLs including live Fushimi locale pages', () => {
   const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8')
   const paths = sitemapPathnames(xml)
-  assert.equal(paths.length, 2327)
+  assert.equal(paths.length, 2369)
   assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
     assert.ok(path.startsWith('/'), path)
@@ -133,8 +134,10 @@ test('sitemap lists trailing-slash official URLs including live Fushimi locale p
   assert.equal(uluwatuPaths.length, 42)
   const istiqlalPaths = istiqlalI18nPathnames()
   assert.equal(istiqlalPaths.length, 42)
+  const watArunPaths = watArunI18nPathnames()
+  assert.equal(watArunPaths.length, 42)
   const set = new Set(paths)
-  for (const path of [...localePaths, ...sensoPaths, ...meijiPaths, ...uluwatuPaths, ...istiqlalPaths]) {
+  for (const path of [...localePaths, ...sensoPaths, ...meijiPaths, ...uluwatuPaths, ...istiqlalPaths, ...watArunPaths]) {
     assert.ok(set.has(path), path)
   }
   const unexpected = paths.filter(
@@ -144,7 +147,8 @@ test('sitemap lists trailing-slash official URLs including live Fushimi locale p
       !path.includes('/temple/senso-ji/') &&
       !path.includes('/temple/meiji-shrine/') &&
       !path.includes('/temple/uluwatu/') &&
-      !path.includes('/temple/istiqlal-mosque/'),
+      !path.includes('/temple/istiqlal-mosque/') &&
+      !path.includes('/temple/wat-arun/'),
   )
   assert.deepEqual(unexpected, [])
 })

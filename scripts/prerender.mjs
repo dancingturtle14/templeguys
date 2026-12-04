@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { applyShell, canonicalUrl, fushimiI18nPathnames, sensoJiI18nPathnames, meijiI18nPathnames, uluwatuI18nPathnames, istiqlalI18nPathnames, pageOutputPath, sitemapPathnames } from './prerender-html.mjs'
+import { applyShell, canonicalUrl, fushimiI18nPathnames, sensoJiI18nPathnames, meijiI18nPathnames, uluwatuI18nPathnames, istiqlalI18nPathnames, watArunI18nPathnames, pageOutputPath, sitemapPathnames } from './prerender-html.mjs'
 
 const root = process.cwd()
 const dist = join(root, 'dist')
@@ -24,7 +24,7 @@ if (!template.includes('GTM-TF6HFGXT')) {
 }
 
 const sitemap = readFileSync(join(root, 'public', 'sitemap.xml'), 'utf8')
-const paths = [...new Set([...sitemapPathnames(sitemap), ...fushimiI18nPathnames(), ...sensoJiI18nPathnames(), ...meijiI18nPathnames(), ...uluwatuI18nPathnames(), ...istiqlalI18nPathnames()])]
+const paths = [...new Set([...sitemapPathnames(sitemap), ...fushimiI18nPathnames(), ...sensoJiI18nPathnames(), ...meijiI18nPathnames(), ...uluwatuI18nPathnames(), ...istiqlalI18nPathnames(), ...watArunI18nPathnames()])]
 
 const temples = JSON.parse(readFileSync(join(root, 'src', 'data', 'temples.json'), 'utf8'))
 const heroById = new Map(temples.filter((temple) => temple.heroImage).map((temple) => [temple.id, temple.heroImage]))

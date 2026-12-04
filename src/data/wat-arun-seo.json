@@ -1,5 +1,18 @@
 {
-  "note": "Wat Arun English unique per-page SEO from /workspace/sanctaway-seo/wat-arun-en-thicken-20261201/seo.json. Copy unchanged.",
+  "generated": "2026-12-04",
+  "timezone": "Asia/Hong_Kong",
+  "site": "SanctaWay",
+  "attraction": "wat-arun",
+  "locales": [
+    "en",
+    "ja",
+    "zh-hant",
+    "zh-hans",
+    "ko",
+    "es",
+    "th"
+  ],
+  "note": "Wat Arun seven-page SEO pack in seven languages; official sources disagree on hours and admission, so both are shown and no booking link is implied.",
   "packs": [
     {
       "locale": "en",
@@ -106,6 +119,663 @@
         "Tossakan Sahatsadecha",
         "ubosot",
         "six stops"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "overview",
+      "path": "/ja/temple/wat-arun/",
+      "title": "ワット・アルン（暁の寺）の拝観時間・料金・アクセス — SanctaWay",
+      "meta": "バンコク、チャオプラヤー川西岸（トンブリー側）に建つワット・アルン。公式ページで拝観時間と外国人入場料の記載が分かれているため、両方をそのまま示します。川渡し船、服装、中央プランの見どころまで。",
+      "keywords": [
+        "ワット・アルン",
+        "暁の寺",
+        "ワット・アルンラーチャワラーラーム",
+        "トンブリー",
+        "チャオプラヤー川",
+        "バンコク 寺院",
+        "陶磁器 プラン"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "visit",
+      "path": "/ja/temple/wat-arun/visit/",
+      "title": "ワット・アルンの拝観時間と入場料、入口での確認 — SanctaWay",
+      "meta": "公式紹介の多くは毎日 08:00–18:00、一部は 08:00–17:30。外国人入場料も100バーツと200バーツの両方が公表されています。最終入場時刻の公表はなく、当日は入口で確認してください。",
+      "keywords": [
+        "ワット・アルン 拝観時間",
+        "ワット・アルン 入場料",
+        "ワット・アルン 100バーツ",
+        "ワット・アルン 200バーツ",
+        "バンコク 寺院 閉門",
+        "入口で確認"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "etiquette",
+      "path": "/ja/temple/wat-arun/etiquette/",
+      "title": "ワット・アルンの服装と寺院の作法 — SanctaWay",
+      "meta": "2026 Annual Meetings 公式サイトは短パン、袖なしの上衣、肩の露出、ビーチサンダルを避けるよう求めています。TAT も寺院一般の服装規則を示しています。敬意ある服装で参拝してください。",
+      "keywords": [
+        "ワット・アルン 服装",
+        "ワット・アルン 短パン",
+        "寺院 服装規則",
+        "肩と膝を覆う",
+        "バンコク 寺院 作法",
+        "サンダル 禁止"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "getting-there",
+      "path": "/ja/temple/wat-arun/getting-there/",
+      "title": "ワット・アルンへの行き方：渡し船とMRT — SanctaWay",
+      "meta": "オレンジ旗と金旗の急行船はター・ティエンに寄り、05:00–19:00 の渡し船で川を渡ります。運賃は非公表。MRT は TAT 日本サイトがイサラパープ、Annual Meetings 公式サイトがサナームチャイ。",
+      "keywords": [
+        "ワット・アルン 行き方",
+        "ター・ティエン 渡し船",
+        "チャオプラヤー・エクスプレス・ボート",
+        "MRT イサラパープ",
+        "MRT サナームチャイ",
+        "川渡し船"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "best-time",
+      "path": "/ja/temple/wat-arun/best-time/",
+      "title": "ワット・アルンを訪れるベストな時間帯 — SanctaWay",
+      "meta": "2026 Annual Meetings 公式サイトは朝早くか日没時を、プランと川面が最も美しく見える時間として挙げています。公式の「最適な月」は公表されていません。当日の閉門時刻を確認してください。",
+      "keywords": [
+        "ワット・アルン 日没",
+        "ワット・アルン 朝",
+        "ワット・アルン ベストシーズン",
+        "チャオプラヤー川 光",
+        "バンコク 寺院 朝",
+        "プラン 写真"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "notes",
+      "path": "/ja/temple/wat-arun/notes/",
+      "title": "ワット・アルン参拝の注意点と連絡先 — SanctaWay",
+      "meta": "ワット・アルンはバンコク・トンブリー側、アルン・アマリン通り。寺院事務所 +66 2891 2185。公式の入場料は分かれており、予約 URL は公表されていません。現地で確認してください。",
+      "keywords": [
+        "ワット・アルン 住所",
+        "ワット・アルン 連絡先",
+        "アルン・アマリン通り",
+        "ワット・アルン 電話",
+        "寺院事務所",
+        "バンコク 寺院 情報"
+      ]
+    },
+    {
+      "locale": "ja",
+      "page": "tour",
+      "path": "/ja/temple/wat-arun/tour/",
+      "title": "ワット・アルンを徒歩で巡る6つの立ち寄り先 — SanctaWay",
+      "meta": "ター・ティエンの渡し船、入口、中央プラン、陶磁器のモザイク、守護像トッサカンとサハツァデーチャ、本堂を巡る徒歩ルート。セルフガイドで、美術館や音声ガイドではありません。",
+      "keywords": [
+        "ワット・アルン 徒歩",
+        "ター・ティエン 渡し船",
+        "中央プラン",
+        "陶磁器 モザイク",
+        "トッサカン サハツァデーチャ",
+        "本堂 ウボソット",
+        "6つの立ち寄り先"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "overview",
+      "path": "/zh-hant/temple/wat-arun/",
+      "title": "鄭王廟（黎明寺）完整指南：昭披耶河西岸 — SanctaWay",
+      "meta": "鄭王廟（Wat Arun Ratchawararam）又稱黎明寺，位於曼谷昭披耶河西岸的吞武里一側，與臥佛寺隔河相對。本指南整理瓷片佛塔的看點、Tha Tien 渡船與 MRT 交通、官方開放時間與外國旅客門票說法不一之處，並提醒你在入口確認當日時間與費用。SanctaWay 不販售門票。",
+      "keywords": [
+        "鄭王廟",
+        "黎明寺",
+        "昭披耶河",
+        "吞武里",
+        "曼谷佛寺",
+        "瓷片佛塔",
+        "臥佛寺對岸"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "visit",
+      "path": "/zh-hant/temple/wat-arun/visit/",
+      "title": "鄭王廟開放時間與門票：入口確認重點 — SanctaWay",
+      "meta": "官方介紹多稱鄭王廟每日 08:00–18:00 開放，但 TAT 日本網站與 TAT 文章仍印為 08:00–17:30；外國旅客門票則有 200 泰銖與 100 泰銖兩種公布數字。本頁並列各官方說法，說明服裝、參觀時間與過河安排，並提醒你於入口確認當日時間與費用。票價可能變動，官方也未公布最後入場時間。",
+      "keywords": [
+        "鄭王廟開放時間",
+        "鄭王廟門票",
+        "鄭王廟入場費",
+        "泰國觀光局",
+        "曼谷佛寺參觀",
+        "入口確認票價"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "etiquette",
+      "path": "/zh-hant/temple/wat-arun/etiquette/",
+      "title": "鄭王廟服裝規定與寺院禮儀 — SanctaWay",
+      "meta": "Thailand 2026 Annual Meetings 網站要求參觀鄭王廟時不得穿短褲、無袖上衣、露肩或夾腳拖鞋；TAT 文章另提出適用於寺院與禮拜場所的一般服裝通則。本頁按原刊載引用各方指引並註明來源，說明哪些衣著應避免，以及為何一般通則與本次參觀指引並不完全相同。服裝規定可能因場合而異，請以現場告示為準。",
+      "keywords": [
+        "鄭王廟服裝",
+        "鄭王廟穿著規定",
+        "泰國寺院禮儀",
+        "不能穿短褲",
+        "無袖上衣禁忌",
+        "夾腳拖鞋",
+        "曼谷佛寺禮儀"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "getting-there",
+      "path": "/zh-hant/temple/wat-arun/getting-there/",
+      "title": "如何前往鄭王廟：渡船、MRT 與公車 — SanctaWay",
+      "meta": "橘旗與金旗快速船停靠 Tha Tien，再轉乘每日 05:00–19:00 的過河渡船，票價未公布。鐵路方面，TAT 日本網站稱最近車站為 MRT 藍線 Isaraphap；Thailand 2026 Annual Meetings 網站則稱 Sanam Chai 站轉渡船。本頁並列兩種說法與公車路線，不將它們合併。",
+      "keywords": [
+        "鄭王廟交通",
+        "Tha Tien 碼頭",
+        "昭披耶河快速船",
+        "MRT Isaraphap",
+        "Sanam Chai 站",
+        "過河渡船",
+        "曼谷渡船"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "best-time",
+      "path": "/zh-hant/temple/wat-arun/best-time/",
+      "title": "鄭王廟最佳造訪時機：清晨與日落 — SanctaWay",
+      "meta": "Thailand 2026 Annual Meetings 網站建議清晨或日落前往鄭王廟，此時金色光線照亮佛塔，並指出佛塔前方映照於河面的景致是熱門拍照點。官方未公布最佳月份，本頁不作建議，只提醒你留意閉門時間的官方歧異，並為過河與回程預留時間。儀式日參觀安排也可能改變，請於當天再次確認。",
+      "keywords": [
+        "鄭王廟日落",
+        "鄭王廟清晨",
+        "鄭王廟拍照",
+        "昭披耶河光線",
+        "曼谷佛寺早晨",
+        "佛塔攝影"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "notes",
+      "path": "/zh-hant/temple/wat-arun/notes/",
+      "title": "鄭王廟實用資訊與訪客備註 — SanctaWay",
+      "meta": "鄭王廟位於吞武里 Arun Amarin 路，寺院中央辦公室電話為 +66 2891 2185。官方公布的外國旅客門票有 200 泰銖與 100 泰銖兩種說法，且未公布官方預約網址。本頁整理聯絡方式、名稱用法與尚待於現場確認的數字，並說明 SanctaWay 不販售門票。官方頁面也未公布無障礙資訊。",
+      "keywords": [
+        "鄭王廟地址",
+        "鄭王廟聯絡電話",
+        "Arun Amarin 路",
+        "鄭王廟參觀資訊",
+        "寺院辦公室",
+        "曼谷佛寺備註"
+      ]
+    },
+    {
+      "locale": "zh-hant",
+      "page": "tour",
+      "path": "/zh-hant/temple/wat-arun/tour/",
+      "title": "鄭王廟徒步導覽：依序走訪六站 — SanctaWay",
+      "meta": "徒步路線依序為 Tha Tien 渡船、入口、中央佛塔、瓷片鑲嵌、守護像 Tossakan 與 Sahatsadecha，以及本堂。六個停留點以逐屏方式呈現，適合自行走訪；這不是博物館導覽，也不是語音導覽。官方開放時間與門票仍說法不一，請於入口確認。建議預留足夠時間完成過河、入場與回程步行。",
+      "keywords": [
+        "鄭王廟徒步導覽",
+        "Tha Tien 渡船",
+        "中央佛塔",
+        "瓷片鑲嵌",
+        "Tossakan",
+        "Sahatsadecha",
+        "本堂",
+        "六站路線"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "overview",
+      "path": "/zh-hans/temple/wat-arun/",
+      "title": "郑王庙·拉差瓦拉兰（黎明寺），曼谷 — SanctaWay",
+      "meta": "郑王庙·拉差瓦拉兰·拉差瓦拉玛哈维汉位于曼谷昭披耶河西岸的吞武里一侧，与卧佛寺隔河相望。寺院原名 Wat Chaeng，属 Woramahawihan 级一级皇家寺院，中央佛塔覆满瓷片、贝壳与 Benjarong 彩瓷镶嵌；官方公布的开放时间与外国游客门票并不一致，请在门口确认。",
+      "keywords": [
+        "郑王庙",
+        "黎明寺",
+        "郑王庙开放时间",
+        "郑王庙门票",
+        "吞武里",
+        "昭披耶河",
+        "中央佛塔",
+        "曼谷寺院"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "visit",
+      "path": "/zh-hans/temple/wat-arun/visit/",
+      "title": "郑王庙开放时间与门票，黎明寺 — SanctaWay",
+      "meta": "现行官方介绍多称郑王庙每日 08:00–18:00 开放，但 TAT 日本站 2025 年 9 月指南与 TAT 文章仍印 08:00–17:30，且未公布最后入场时间，请现场确认当天闭门时间。外国游客门票的官方数字在 100 与 200 泰铢之间不一，抵达时请在入口核实票价，SanctaWay 不出售门票。",
+      "keywords": [
+        "郑王庙开放时间",
+        "郑王庙门票",
+        "郑王庙闭门时间",
+        "泰国国家旅游局",
+        "曼谷寺院参观",
+        "入口确认票价"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "etiquette",
+      "path": "/zh-hans/temple/wat-arun/etiquette/",
+      "title": "郑王庙着装规定与寺院礼仪 — SanctaWay",
+      "meta": "Thailand 2026 Annual Meetings 网站要求参观郑王庙时不得穿短裤、无袖上衣、露肩服装或人字拖；TAT 另有一套适用于寺院与礼拜场所的一般着装规则，涵盖迷你裙、紧身裤、透视上衣与无跟带凉鞋。请着装得体，并提防行骗者声称寺院关门、将游客带往别处，着装规定请以现场告示为准。",
+      "keywords": [
+        "郑王庙着装",
+        "郑王庙礼仪",
+        "寺院禁止短裤",
+        "无袖上衣规定",
+        "人字拖禁忌",
+        "曼谷寺院礼仪",
+        "得体着装"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "getting-there",
+      "path": "/zh-hans/temple/wat-arun/getting-there/",
+      "title": "如何乘渡船与 MRT 前往郑王庙 — SanctaWay",
+      "meta": "橙旗与金旗快船现停靠塔田，再换乘每日 05:00–19:00 的渡河船，票价未公布。铁路方面，TAT 日本站称最近为 MRT Isaraphap；Thailand 2026 Annual Meetings 网站则称 MRT Sanam Chai 站 1 号出口再转渡船。两条说法均按原文照录。",
+      "keywords": [
+        "郑王庙交通",
+        "塔田码头",
+        "昭披耶快船",
+        "MRT Isaraphap",
+        "MRT Sanam Chai",
+        "渡河船",
+        "曼谷渡船"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "best-time",
+      "path": "/zh-hans/temple/wat-arun/best-time/",
+      "title": "游览郑王庙的最佳时间，黎明寺 — SanctaWay",
+      "meta": "Thailand 2026 Annual Meetings 网站认为清晨或日落时分光线最佳，金色光会照亮佛塔，热门拍照点是佛塔正前方映在河面的倒影。官方未公布最佳月份；多数现行介绍称 08:00–18:00，另有两个官方来源写作 08:00–17:30，寺院也未公布固定的例外日历，出发前请确认。",
+      "keywords": [
+        "郑王庙日落",
+        "郑王庙清晨",
+        "郑王庙最佳时间",
+        "佛塔摄影",
+        "昭披耶河光线",
+        "曼谷寺院晨游"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "notes",
+      "path": "/zh-hans/temple/wat-arun/notes/",
+      "title": "郑王庙游客须知与实用信息 — SanctaWay",
+      "meta": "郑王庙位于吞武里阿伦阿玛林路 34 号，寺院中央办公室电话 +66 2891 2185。官方门票数字仍不一致，也没有公布预订链接；TAT 景点页属信息介绍而非售票处，TAT 各页面、TAT 日本站与 thailand.go.th 的票价说法互不相同。官方未公布无障碍信息，法会日入内安排可能改变，请在当地确认。",
+      "keywords": [
+        "郑王庙地址",
+        "郑王庙电话",
+        "阿伦阿玛林路",
+        "游客须知",
+        "寺院办公室",
+        "曼谷寺院信息"
+      ]
+    },
+    {
+      "locale": "zh-hans",
+      "page": "tour",
+      "path": "/zh-hans/temple/wat-arun/tour/",
+      "title": "郑王庙步行导览，六站顺序 — SanctaWay",
+      "meta": "步行路线依次为：塔田渡船、入口、中央佛塔、瓷片镶嵌、守护像 Tossakan 与 Sahatsadecha、戒堂。六个停留点逐屏呈现，按顺序串联为一段全程步行的路程，从塔田渡船码头开始，至戒堂结束，属自助导览，并非博物馆或语音导览；官方未公布典型游览时长，开放时间与门票请在门口确认。",
+      "keywords": [
+        "郑王庙步行导览",
+        "塔田渡船",
+        "中央佛塔",
+        "瓷片镶嵌",
+        "Tossakan",
+        "Sahatsadecha",
+        "戒堂",
+        "六站路线"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "overview",
+      "path": "/ko/temple/wat-arun/",
+      "title": "왓 아룬 랏차와라람, 새벽 사원, 방콕 — SanctaWay",
+      "meta": "왓 아룬 랏차와라람 랏차와라마하위한은 차오프라야강 톤부리 쪽, 왓 포 맞은편에 있습니다. 아유타야 시대의 옛 이름 왓 챙, 도자기와 조개껍질로 장식한 중앙 프랑, 공식 페이지마다 엇갈리는 관람 시간과 입장료를 정리했습니다. 정문에서 두 가지를 확인하세요.",
+      "keywords": [
+        "왓 아룬",
+        "새벽 사원",
+        "방콕 사원",
+        "톤부리",
+        "차오프라야강",
+        "도자기 프랑",
+        "왓 아룬 입장료"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "visit",
+      "path": "/ko/temple/wat-arun/visit/",
+      "title": "왓 아룬 관람 시간과 입장료, 새벽 사원 — SanctaWay",
+      "meta": "공식 소개 대부분은 매일 08:00–18:00이지만 TAT 일본 사이트의 2025년 9월 가이드와 TAT 기사는 17:30으로 적습니다. 폐장 시간과 외국인 입장료는 100바트와 200바트로 갈리므로 정문에서 확인하세요. 마지막 입장 시간은 공표되지 않았습니다.",
+      "keywords": [
+        "왓 아룬 관람 시간",
+        "왓 아룬 입장료",
+        "사원 폐장 시간",
+        "TAT 관람 안내",
+        "방콕 사원 방문",
+        "정문 요금 확인",
+        "왓 아룬 100바트"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "etiquette",
+      "path": "/ko/temple/wat-arun/etiquette/",
+      "title": "왓 아룬 복장 규정과 사원 예절 — SanctaWay",
+      "meta": "2026 Annual Meetings 사이트는 반바지, 민소매 상의, 어깨 노출, 슬리퍼를 피하라고 요청합니다. TAT 기사는 사원 일반 복장 규칙으로 미니스커트, 비치는 옷, 끈 없는 샌들을 제시합니다. 왕실 사원에 걸맞게 단정하게 입으세요. 사원 안에서는 크게 웃거나 뛰어다니지 마세요.",
+      "keywords": [
+        "왓 아룬 복장",
+        "반바지 금지",
+        "민소매 사원 규정",
+        "슬리퍼 사원 규정",
+        "방콕 사원 예절",
+        "왓 아룬 옷차림",
+        "왕실 사원 예절"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "getting-there",
+      "path": "/ko/temple/wat-arun/getting-there/",
+      "title": "왓 아룬 가는 길, 도선과 MRT — SanctaWay",
+      "meta": "주황색과 금색 깃발 배는 타 티엔에 정박하고, 05:00–19:00 도선으로 강을 건넙니다. 운임은 미공표입니다. MRT는 TAT 일본 사이트의 이사라팝, Annual Meetings 사이트의 사남차이 뒤 도선입니다. 급행선 경로는 운영사 공지를 따르세요.",
+      "keywords": [
+        "왓 아룬 가는 길",
+        "타 티엔 선착장",
+        "차오프라야 익스프레스 보트",
+        "MRT 이사라팝",
+        "사남차이역",
+        "강 건너는 도선",
+        "왓 아룬 교통"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "best-time",
+      "path": "/ko/temple/wat-arun/best-time/",
+      "title": "왓 아룬을 찾기 좋은 시간, 새벽과 일몰 — SanctaWay",
+      "meta": "2026 Annual Meetings 사이트는 이른 아침이나 일몰 무렵을 권합니다. 황금빛이 프랑을 비추고 강물에 비친 모습이 인기 촬영 명소입니다. 공식 최적의 달은 없으며, 폐장 시간이 갈리므로 그날의 관람 시간을 확인하세요. 늦은 오후 방문이라면 도선과 걸을 시간을 넉넉히 두세요.",
+      "keywords": [
+        "왓 아룬 일몰",
+        "왓 아룬 새벽",
+        "왓 아룬 방문 시간",
+        "차오프라야강 노을",
+        "방콕 사원 아침",
+        "프랑 사진",
+        "왓 아룬 야경"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "notes",
+      "path": "/ko/temple/wat-arun/notes/",
+      "title": "왓 아룬 방문 참고 사항과 연락처 — SanctaWay",
+      "meta": "왓 아룬은 톤부리 아룬 아마린 로드 34번지에 있고 사무소 전화는 +66 2891 2185입니다. 입장료 수치가 갈리며 예약 링크는 공표되지 않았습니다. SanctaWay는 입장권을 판매하지 않으며, 현지에서 확인하세요. 관람 시간도 08:00–18:00과 08:00–17:30으로 갈립니다.",
+      "keywords": [
+        "왓 아룬 주소",
+        "왓 아룬 연락처",
+        "아룬 아마린 로드",
+        "왓 아룬 사무소 전화",
+        "방콕 사원 정보",
+        "왓 아룬 참고",
+        "왓 아룬 예약"
+      ]
+    },
+    {
+      "locale": "ko",
+      "page": "tour",
+      "path": "/ko/temple/wat-arun/tour/",
+      "title": "왓 아룬 도보 산책, 여섯 정거장 — SanctaWay",
+      "meta": "타 티엔 도선, 정문, 중앙 프랑, 도자기 모자이크, 수호상 톳사칸과 사핫사데차, 본당으로 이어지는 여섯 정거장 도보 경로. 스스로 걷는 안내이며 박물관이나 오디오 투어가 아닙니다. 관람 시간과 입장료는 정문에서 확인하세요. 여섯 정거장을 한 화면씩 넘기는 단계형 플레이어입니다.",
+      "keywords": [
+        "왓 아룬 도보 산책",
+        "타 티엔 도선",
+        "중앙 프랑",
+        "도자기 모자이크",
+        "톳사칸 사핫사데차",
+        "우보솟",
+        "왓 아룬 여섯 정거장"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "overview",
+      "path": "/es/temple/wat-arun/",
+      "title": "Wat Arun Ratchawararam, el Templo del Amanecer de Bangkok — SanctaWay",
+      "meta": "Wat Arun se alza en la orilla de Thonburi del río Chao Phraya, frente a Wat Pho. Prang de porcelana; confirma el horario y la tarifa en la puerta.",
+      "keywords": [
+        "Wat Arun",
+        "Templo del Amanecer",
+        "Ratchawararam",
+        "Thonburi",
+        "río Chao Phraya",
+        "templo de Bangkok",
+        "prang de porcelana"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "visit",
+      "path": "/es/temple/wat-arun/visit/",
+      "title": "Horario y entrada de Wat Arun, Templo del Amanecer — SanctaWay",
+      "meta": "Se publica de 08:00 a 18:00, aunque algunas páginas de TAT aún indican 17:30; confirma el cierre en la puerta. Las tarifas oficiales difieren: verifica al llegar.",
+      "keywords": [
+        "horario de Wat Arun",
+        "entrada de Wat Arun",
+        "hora de cierre",
+        "fichas de TAT",
+        "visita a un templo de Bangkok",
+        "tarifa en la puerta",
+        "entrada para extranjeros"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "etiquette",
+      "path": "/es/temple/wat-arun/etiquette/",
+      "title": "Código de vestimenta y etiqueta en Wat Arun — SanctaWay",
+      "meta": "La web de Annual Meetings 2026 prohíbe shorts, tops sin mangas, hombros descubiertos y chanclas; TAT añade una norma general. Viste con respeto.",
+      "keywords": [
+        "código de vestimenta Wat Arun",
+        "no llevar shorts",
+        "tops sin mangas",
+        "chanclas en el templo",
+        "etiqueta en templos de Bangkok",
+        "vestimenta respetuosa"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "getting-there",
+      "path": "/es/temple/wat-arun/getting-there/",
+      "title": "Cómo llegar a Wat Arun en ferry y MRT — SanctaWay",
+      "meta": "Los barcos de bandera naranja y dorada paran en Tha Tien; cruza en el ferry de 05:00 a 19:00, tarifa no publicada. MRT: Isaraphap o Sanam Chai.",
+      "keywords": [
+        "ferry a Wat Arun",
+        "embarcadero de Tha Tien",
+        "Chao Phraya Express Boat",
+        "MRT Isaraphap",
+        "MRT Sanam Chai",
+        "ferry para cruzar el río"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "best-time",
+      "path": "/es/temple/wat-arun/best-time/",
+      "title": "Mejor momento para visitar Wat Arun — SanctaWay",
+      "meta": "Annual Meetings 2026 señala el amanecer o el atardecer como la mejor luz sobre el prang y el río; no se publica un mejor mes oficial. Confirma el horario.",
+      "keywords": [
+        "Wat Arun al atardecer",
+        "Wat Arun por la mañana",
+        "mejor momento Wat Arun",
+        "luz del Chao Phraya",
+        "templo de Bangkok al amanecer",
+        "fotografía del prang"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "notes",
+      "path": "/es/temple/wat-arun/notes/",
+      "title": "Notas para visitantes y datos prácticos de Wat Arun — SanctaWay",
+      "meta": "Wat Arun está en 34 Arun Amarin Road, Thonburi; oficina +66 2891 2185. Las cifras oficiales de entrada difieren y no hay enlace de reserva. Confirma allí.",
+      "keywords": [
+        "dirección de Wat Arun",
+        "contacto de Wat Arun",
+        "Arun Amarin Road",
+        "información para visitantes",
+        "teléfono de la oficina",
+        "notas sobre el templo"
+      ]
+    },
+    {
+      "locale": "es",
+      "page": "tour",
+      "path": "/es/temple/wat-arun/tour/",
+      "title": "Paseo a pie por Wat Arun en seis paradas — SanctaWay",
+      "meta": "Recorrido a pie: ferry de Tha Tien, entrada, prang central, mosaico de porcelana, guardianes Tossakan y Sahatsadecha, ubosot. Autoguiado, sin audio.",
+      "keywords": [
+        "paseo a pie Wat Arun",
+        "ferry de Tha Tien",
+        "prang central",
+        "mosaico de porcelana",
+        "Tossakan y Sahatsadecha",
+        "ubosot",
+        "seis paradas"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "overview",
+      "path": "/th/temple/wat-arun/",
+      "title": "วัดอรุณราชวราราม วัดแจ้ง กรุงเทพฯ — SanctaWay",
+      "meta": "วัดอรุณราชวราราม หรือวัดแจ้ง อยู่ฝั่งธนบุรีของแม่น้ำเจ้าพระยา ตรงข้ามวัดโพธิ์ พระปรางค์ประดับกระเบื้องเคลือบ หน้าเว็บทางการระบุเวลาเปิดและค่าเข้าต่างกัน โปรดยืนยันหน้างาน",
+      "keywords": [
+        "วัดอรุณ",
+        "วัดอรุณราชวราราม",
+        "วัดแจ้ง",
+        "แม่น้ำเจ้าพระยา",
+        "ฝั่งธนบุรี",
+        "พระปรางค์",
+        "วัดโพธิ์",
+        "ที่เที่ยวกรุงเทพฯ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "visit",
+      "path": "/th/temple/wat-arun/visit/",
+      "title": "วัดอรุณ เวลาเปิด–ปิด และค่าเข้าชม — SanctaWay",
+      "meta": "หน้าเว็บทางการส่วนใหญ่ระบุเปิดทุกวัน 08:00–18:00 แต่บางหน้าของ ททท. ยังพิมพ์ 17:30 โปรดยืนยันเวลาปิดที่ประตู ค่าเข้าชาวต่างชาติก็ต่างกันระหว่าง 100 และ 200 บาท",
+      "keywords": [
+        "วัดอรุณ เวลาเปิด",
+        "ค่าเข้าวัดอรุณ",
+        "เวลาปิดวัดอรุณ",
+        "ตั๋ววัดอรุณ",
+        "เที่ยววัดกรุงเทพฯ",
+        "ตรวจสอบค่าเข้าหน้างาน"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "etiquette",
+      "path": "/th/temple/wat-arun/etiquette/",
+      "title": "วัดอรุณ การแต่งกายและมารยาทในวัด — SanctaWay",
+      "meta": "เว็บไซต์ Thailand 2026 Annual Meetings ห้ามกางเกงขาสั้น เสื้อแขนกุด ไหล่เปลือย และรองเท้าแตะ ททท. ยังมีกฎการแต่งกายทั่วไปสำหรับวัด โปรดแต่งกายสุภาพและเคารพสถานที่",
+      "keywords": [
+        "การแต่งกายวัดอรุณ",
+        "ห้ามกางเกงขาสั้น",
+        "กฎการแต่งกายวัด",
+        "มารยาทในวัด",
+        "แต่งตัวไปวัดกรุงเทพฯ",
+        "วัดอรุณ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "getting-there",
+      "path": "/th/temple/wat-arun/getting-there/",
+      "title": "วิธีเดินทางไปวัดอรุณด้วยเรือและ MRT — SanctaWay",
+      "meta": "เรือธงส้มและธงทองจอดที่ท่าเตียน ข้ามฟากด้วยเรือ 05:00–19:00 ค่าโดยสารไม่ประกาศ MRT: TAT Japan ระบุอิสรภาพ ส่วน Annual Meetings ระบุสนามไชยแล้วต่อเรือข้ามฟาก",
+      "keywords": [
+        "วิธีไปวัดอรุณ",
+        "เรือข้ามฟากท่าเตียน",
+        "เรือด่วนเจ้าพระยา",
+        "MRT อิสรภาพ",
+        "MRT สนามไชย",
+        "ท่าเตียน",
+        "เดินทางวัดอรุณ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "best-time",
+      "path": "/th/temple/wat-arun/best-time/",
+      "title": "ช่วงเวลาที่ดีที่สุดในการไปวัดอรุณ — SanctaWay",
+      "meta": "เว็บไซต์ Thailand 2026 Annual Meetings แนะนำเช้าตรู่หรือพระอาทิตย์ตก แสงทองส่องพระปรางค์และสะท้อนผิวน้ำ ไม่มีการประกาศเดือนที่ดีที่สุด โปรดยืนยันเวลาเปิดของวันนั้น",
+      "keywords": [
+        "วัดอรุณ พระอาทิตย์ตก",
+        "วัดอรุณ เช้าตรู่",
+        "เวลาไปวัดอรุณ",
+        "แสงเช้าวัดอรุณ",
+        "ถ่ายภาพพระปรางค์",
+        "ที่เที่ยวกรุงเทพฯ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "notes",
+      "path": "/th/temple/wat-arun/notes/",
+      "title": "หมายเหตุและข้อมูลปฏิบัติสำหรับผู้มาเยือนวัดอรุณ — SanctaWay",
+      "meta": "วัดอรุณตั้งอยู่ที่ 34 ถนนอรุณอมรินทร์ ฝั่งธนบุรี โทรศัพท์สำนักงาน +66 2891 2185 ค่าเข้าทางการยังต่างกันและไม่มีลิงก์จองล่วงหน้า โปรดยืนยันที่ประตูทางเข้า",
+      "keywords": [
+        "ที่อยู่วัดอรุณ",
+        "ติดต่อวัดอรุณ",
+        "ถนนอรุณอมรินทร์",
+        "ข้อมูลผู้มาเยือน",
+        "โทรศัพท์วัดอรุณ",
+        "หมายเหตุวัดอรุณ"
+      ]
+    },
+    {
+      "locale": "th",
+      "page": "tour",
+      "path": "/th/temple/wat-arun/tour/",
+      "title": "เส้นทางเดินเท้าวัดอรุณ หกจุดตามลำดับ — SanctaWay",
+      "meta": "เส้นทางเดิน: เรือข้ามฟากท่าเตียน ประตูทางเข้า พระปรางค์ประธาน โมเสกกระเบื้องเคลือบ ยักษ์ทศกัณฐ์และสหัสเดชะ พระอุโบสถ เดินเอง ไม่ใช่ทัวร์พิพิธภัณฑ์หรือเสียงบรรยาย",
+      "keywords": [
+        "เดินเที่ยววัดอรุณ",
+        "เส้นทางวัดอรุณ",
+        "ท่าเตียน",
+        "พระปรางค์ประธาน",
+        "โมเสกกระเบื้องเคลือบ",
+        "ทศกัณฐ์ สหัสเดชะ",
+        "พระอุโบสถ"
       ]
     }
   ]

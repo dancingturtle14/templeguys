@@ -26,6 +26,7 @@ import { getSensoJiI18n, localizeSensoJiTemple, sensoJiTourChromeFor } from '../
 import { getMeijiShrineI18n, localizeMeijiTemple, meijiTourChromeFor } from '../lib/meiji-shrine-i18n'
 import { getUluwatuI18n, localizeUluwatuTemple, uluwatuTourChromeFor } from '../lib/uluwatu-i18n'
 import { getIstiqlalI18n, localizeIstiqlalTemple, istiqlalTourChromeFor } from '../lib/istiqlal-i18n'
+import { getWatArunI18n, localizeWatArunTemple, watArunTourChromeFor } from '../lib/wat-arun-i18n'
 import { getTemple } from '../lib/temples'
 import { NotFoundPage } from './NotFound'
 import {
@@ -162,7 +163,9 @@ export function TempleTourPage({ id }: { id: string }) {
             ? getUluwatuI18n(locale)
             : locale && id === 'istiqlal-mosque'
               ? getIstiqlalI18n(locale)
-              : null
+              : locale && id === 'wat-arun'
+                ? getWatArunI18n(locale)
+                : null
   const temple =
     locale && id === 'fushimi-inari'
       ? localizeFushimiTemple(found, locale)
@@ -174,7 +177,9 @@ export function TempleTourPage({ id }: { id: string }) {
             ? localizeUluwatuTemple(found, locale)
             : locale && id === 'istiqlal-mosque'
               ? localizeIstiqlalTemple(found, locale)
-              : found
+              : locale && id === 'wat-arun'
+                ? localizeWatArunTemple(found, locale)
+                : found
   const tour = i18n
     ? {
         ...base,
@@ -199,7 +204,9 @@ export function TempleTourPage({ id }: { id: string }) {
             ? uluwatuTourChromeFor(locale)
             : locale && id === 'istiqlal-mosque'
               ? istiqlalTourChromeFor(locale)
-              : undefined
+              : locale && id === 'wat-arun'
+                ? watArunTourChromeFor(locale)
+                : undefined
   const walkKicker = i18n?.tour.walkKicker || i18n?.chrome.walk_kicker || 'Walk'
   const crumbHome = i18n?.chrome.crumb_home ?? 'Home'
   const crumbExplore = i18n?.chrome.crumb_explore ?? 'Explore'
@@ -255,7 +262,7 @@ function TourCard({ id }: { id: keyof typeof TOURS }) {
   const { route } = useRouter()
   const locale = (route.name === 'temple' || route.name === 'temple-tour') ? route.locale : undefined
   const base = TOURS[id]
-  const i18n = locale && id === 'fushimi-inari' ? getFushimiI18n(locale) : locale && id === 'senso-ji' ? getSensoJiI18n(locale) : locale && id === 'meiji-shrine' ? getMeijiShrineI18n(locale) : locale && id === 'uluwatu' ? getUluwatuI18n(locale) : locale && id === 'istiqlal-mosque' ? getIstiqlalI18n(locale) : null
+  const i18n = locale && id === 'fushimi-inari' ? getFushimiI18n(locale) : locale && id === 'senso-ji' ? getSensoJiI18n(locale) : locale && id === 'meiji-shrine' ? getMeijiShrineI18n(locale) : locale && id === 'uluwatu' ? getUluwatuI18n(locale) : locale && id === 'istiqlal-mosque' ? getIstiqlalI18n(locale) : locale && id === 'wat-arun' ? getWatArunI18n(locale) : null
   const cardTitle = i18n?.tour.walkCardTitle ?? base.cardTitle
   const cardLede = i18n?.tour.walkCardLede ?? base.cardLede
   const walkKicker = i18n?.tour.walkKicker || i18n?.chrome.walk_kicker || 'Walk'

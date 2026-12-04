@@ -6,6 +6,7 @@ import { getSensoJiI18n, sensoJiChapterLabelFor } from './senso-ji-i18n'
 import { getMeijiShrineI18n, meijiChapterLabelFor } from './meiji-shrine-i18n'
 import { getUluwatuI18n, uluwatuChapterLabelFor } from './uluwatu-i18n'
 import { getIstiqlalI18n, istiqlalChapterLabelFor } from './istiqlal-i18n'
+import { getWatArunI18n, watArunChapterLabelFor } from './wat-arun-i18n'
 import { getTemple, regionLabel, religionLabel } from './temples'
 import type { Locale, Route, TempleChapter } from '../types'
 import { fushimiSeoFromRoute } from './fushimi-seo'
@@ -71,6 +72,7 @@ function chapterLabel(chapter: TempleChapter, locale?: Locale, templeId?: string
     if (templeId === 'meiji-shrine') return meijiChapterLabelFor(chapter, locale)
     if (templeId === 'uluwatu') return uluwatuChapterLabelFor(chapter, locale)
     if (templeId === 'istiqlal-mosque') return istiqlalChapterLabelFor(chapter, locale)
+    if (templeId === 'wat-arun') return watArunChapterLabelFor(chapter, locale)
     return chapterLabelFor(chapter, locale)
   }
   return TEMPLE_CHAPTERS.find((c) => c.id === chapter)?.label ?? chapter
@@ -253,6 +255,21 @@ export function metaForRoute(route: Route): { title: string; description: string
           ),
         }
       }
+      if (route.id === 'wat-arun') {
+        if (route.locale) {
+          const i18n = getWatArunI18n(route.locale)
+          return {
+            title: i18n.tour.documentTitle,
+            description: clip(i18n.tour.lede),
+          }
+        }
+        return {
+          title: `On foot · Wat Arun — ${BRAND}`,
+          description: clip(
+            'Stop-by-step walk at Wat Arun, Bangkok, from the Tha Tien ferry to the central prang, porcelain mosaic, temple guardians, and ubosot.',
+          ),
+        }
+      }
       return {
         title: `Page not found — ${BRAND}`,
         description: clip('That path is not on the SanctaWay atlas.'),
@@ -310,6 +327,17 @@ export function metaForRoute(route: Route): { title: string; description: string
           return { title: i18n.title, description: clip(i18n.meta || i18n.summary) }
         }
         const label = chapterLabel(chapter, route.locale, 'istiqlal-mosque')
+        return {
+          title: `${label} · ${i18n.h1} — ${BRAND}`,
+          description: clip(`${label}. ${i18n.meta || i18n.summary}`),
+        }
+      }
+      if (route.id === 'wat-arun' && route.locale) {
+        const i18n = getWatArunI18n(route.locale)
+        if (chapter === 'overview') {
+          return { title: i18n.title, description: clip(i18n.meta || i18n.summary) }
+        }
+        const label = chapterLabel(chapter, route.locale, 'wat-arun')
         return {
           title: `${label} · ${i18n.h1} — ${BRAND}`,
           description: clip(`${label}. ${i18n.meta || i18n.summary}`),

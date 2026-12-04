@@ -27,8 +27,8 @@ const SHELL = `<!doctype html>
   </body>
 </html>`
 
-test('all 7 Wat Arun packs render exact title, description, and keywords', () => {
-  assert.equal(packs.length, 7, 'should have 7 packs')
+test('all 49 Wat Arun packs render exact title, description, and keywords', () => {
+  assert.equal(packs.length, 49, 'should have 49 packs')
   const titles = new Set()
   const metas = new Set()
   for (const pack of packs) {
@@ -39,8 +39,8 @@ test('all 7 Wat Arun packs render exact title, description, and keywords', () =>
     titles.add(pack.title)
     metas.add(pack.meta)
   }
-  assert.equal(titles.size, 7)
-  assert.equal(metas.size, 7)
+  assert.equal(titles.size, 49)
+  assert.equal(metas.size, 49)
 })
 
 test('applyShell emits exact escaped title, description, and keywords for all 7 packs', () => {

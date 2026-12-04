@@ -36,7 +36,7 @@ export function pageOutputPath(distDir, pathname) {
 const ROOT = '<div id="root"></div>'
 
 /** Temples that ship the six-locale cluster plus the English default. */
-export const LOCALIZED_TEMPLES = ['fushimi-inari', 'senso-ji', 'meiji-shrine', 'istiqlal-mosque', 'uluwatu']
+export const LOCALIZED_TEMPLES = ['fushimi-inari', 'senso-ji', 'meiji-shrine', 'istiqlal-mosque', 'uluwatu', 'wat-arun']
 export const LOCALIZED_LANGS = ['ja', 'zh-hant', 'zh-hans', 'ko', 'es', 'th']
 
 /**
@@ -171,6 +171,19 @@ export function uluwatuI18nPathnames() {
     out.push(`/${locale}/temple/uluwatu/`)
     for (const chapter of chapters) out.push(`/${locale}/temple/uluwatu/${chapter}/`)
     out.push(`/${locale}/temple/uluwatu/tour/`)
+  }
+  return out
+}
+
+/** Wat Arun locale paths, written into public/sitemap.xml. */
+export function watArunI18nPathnames() {
+  const locales = ['ja', 'zh-hant', 'zh-hans', 'ko', 'es', 'th']
+  const chapters = ['visit', 'etiquette', 'getting-there', 'best-time', 'notes']
+  const out = []
+  for (const locale of locales) {
+    out.push(`/${locale}/temple/wat-arun/`)
+    for (const chapter of chapters) out.push(`/${locale}/temple/wat-arun/${chapter}/`)
+    out.push(`/${locale}/temple/wat-arun/tour/`)
   }
   return out
 }
